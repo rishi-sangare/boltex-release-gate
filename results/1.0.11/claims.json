@@ -1,0 +1,1045 @@
+{
+  "schema": "boltex-gate/result@1",
+  "suite": "claims",
+  "version": "1.0.11",
+  "platform": "any",
+  "started_at": "2026-12-27T17:45:08Z",
+  "finished_at": "2026-12-27T17:45:08Z",
+  "duration_s": 0.0,
+  "gate_commit": "1ef564f779a4ccfc92152d9c2e20739a4ebb42cd",
+  "runner": {
+    "os": "darwin",
+    "os_release": "27.0.0",
+    "arch": "arm64",
+    "ci": false,
+    "runner_name": "local:Mac*",
+    "run_url": null
+  },
+  "summary": {
+    "pass": 1,
+    "fail": 1,
+    "warn": 4,
+    "skip": 3,
+    "manual": 24,
+    "error": 0
+  },
+  "checks": [
+    {
+      "id": "claims.1.0.11.zero-loss-tab-sleep-and-restore-across-macos-windows",
+      "title": "Zero-loss tab sleep and restore across macOS, Windows, and Linux",
+      "status": "manual",
+      "asset": null,
+      "expected": "On each OS, a sleeping tab keeps its form draft and scroll position on wake, and protected tabs (localhost dev server, a page with unsaved work, a live media page) are never reloaded.",
+      "actual": {
+        "claim_status": "manual",
+        "category": "compatibility",
+        "items": {}
+      },
+      "metrics": {
+        "items": 0,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: Windows and Linux now match macOS with full form-draft and scroll-position preservation on wake.",
+        "notes: releases/1.0.11/NOTES.md line 7"
+      ],
+      "notes": "manual: Drafts and scroll kept on all three OSes; the dev server sees no second request for the protected tab. (steps: claims/registry.yaml, slug zero-loss-tab-sleep-and-restore-across-macos-windows)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.11.reopen-closed-tabs-in-their-exact-position",
+      "title": "Reopen closed tabs in their exact position",
+      "status": "manual",
+      "asset": null,
+      "expected": "Reopening closed tabs puts each back at its original index (after pinned tabs) with its container and tab group.",
+      "actual": {
+        "claim_status": "manual",
+        "category": "UI/visual",
+        "items": {}
+      },
+      "metrics": {
+        "items": 0,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: restores closed tabs right back to their original tab position while respecting pinned tabs",
+        "notes: releases/1.0.11/NOTES.md line 8"
+      ],
+      "notes": "manual: Each tab returns to its old index, tab 5 rejoins its group, tab 6 is back in Work. (steps: claims/registry.yaml, slug reopen-closed-tabs-in-their-exact-position)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.11.better-real-site-and-video-meeting-compatibility",
+      "title": "Better real-site and video meeting compatibility",
+      "status": "manual",
+      "asset": null,
+      "expected": "Rolled up from its four sub-claims.",
+      "actual": {
+        "claim_status": "manual",
+        "category": "compatibility",
+        "items": {
+          "sub-claim fixed-youtube-search-showing-youre-offline": "manual",
+          "sub-claim fixed-windows-camera-and-microphone-permission": "manual",
+          "sub-claim improved-google-meet-zoom-web-figma": "manual",
+          "sub-claim added-clear-per-tab-crash-and-load-failure": "manual"
+        }
+      },
+      "metrics": {
+        "items": 4,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 4
+      },
+      "evidence": [
+        "quote: Better real-site and video meeting compatibility",
+        "notes: releases/1.0.11/NOTES.md line 9",
+        "[manual] sub-claim fixed-youtube-search-showing-youre-offline: manual",
+        "[manual] sub-claim fixed-windows-camera-and-microphone-permission: manual",
+        "[manual] sub-claim improved-google-meet-zoom-web-figma: manual",
+        "[manual] sub-claim added-clear-per-tab-crash-and-load-failure: manual"
+      ],
+      "notes": "manual: see steps (steps: claims/registry.yaml, slug better-real-site-and-video-meeting-compatibility)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.11.fixed-youtube-search-showing-youre-offline",
+      "title": "Fixed YouTube search showing \"You're offline\" on Windows when privacy and DLP...",
+      "status": "manual",
+      "asset": null,
+      "expected": "On Windows with privacy and DLP protections on, a YouTube search returns results.",
+      "actual": {
+        "claim_status": "manual",
+        "category": "compatibility",
+        "items": {}
+      },
+      "metrics": {
+        "items": 0,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: Fixed YouTube search showing \"You're offline\" on Windows when privacy and DLP protections are enabled.",
+        "notes: releases/1.0.11/NOTES.md line 10"
+      ],
+      "notes": "manual: Results load each time; no \"You're offline\" message. (steps: claims/registry.yaml, slug fixed-youtube-search-showing-youre-offline)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.11.fixed-windows-camera-and-microphone-permission",
+      "title": "Fixed Windows camera and microphone permission prompts failing to respond cleanly on...",
+      "status": "manual",
+      "asset": null,
+      "expected": "On Windows, a camera and microphone request from a page and from a same-origin HTTPS iframe each shows a prompt that responds to Allow and Block.",
+      "actual": {
+        "claim_status": "manual",
+        "category": "compatibility",
+        "items": {}
+      },
+      "metrics": {
+        "items": 0,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: allowed same-origin HTTPS frames to request media permissions properly",
+        "notes: releases/1.0.11/NOTES.md line 11"
+      ],
+      "notes": "manual: 4 of 4 prompts respond and the page sees the matching result. (steps: claims/registry.yaml, slug fixed-windows-camera-and-microphone-permission)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.11.improved-google-meet-zoom-web-figma",
+      "title": "Improved Google Meet, Zoom Web, Figma, and WebGL app compatibility with safer...",
+      "status": "manual",
+      "asset": null,
+      "expected": "A WebGL test page renders, and Meet, Zoom Web and Figma load and keep their WebSocket connection for 5 minutes with DLP on.",
+      "actual": {
+        "claim_status": "manual",
+        "category": "compatibility",
+        "items": {}
+      },
+      "metrics": {
+        "items": 0,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: Improved Google Meet, Zoom Web, Figma, and WebGL app compatibility",
+        "notes: releases/1.0.11/NOTES.md line 12"
+      ],
+      "notes": "manual: WebGL renders; each site loads and stays connected (no reconnect banner) for 5 minutes. (steps: claims/registry.yaml, slug improved-google-meet-zoom-web-figma)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.11.added-clear-per-tab-crash-and-load-failure",
+      "title": "Added clear, per-tab crash and load-failure recovery pages (with Retry) across macOS,...",
+      "status": "manual",
+      "asset": null,
+      "expected": "A load failure shows a recovery page with Retry in that tab only; the other Split View pane keeps rendering.",
+      "actual": {
+        "claim_status": "manual",
+        "category": "compatibility",
+        "items": {}
+      },
+      "metrics": {
+        "items": 0,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: Added clear, per-tab crash and load-failure recovery pages (with Retry) across macOS, Windows, and Linux without blanking healthy Split View panes.",
+        "notes: releases/1.0.11/NOTES.md line 13"
+      ],
+      "notes": "manual: Recovery page appears, Retry loads the page, and the left pane never blanks. (steps: claims/registry.yaml, slug added-clear-per-tab-crash-and-load-failure)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.11.first-run-new-tab-and-one-click-browser-switcher",
+      "title": "First-run New Tab and one-click Browser Switcher",
+      "status": "manual",
+      "asset": null,
+      "expected": "A fresh profile shows the overview once; it can be dismissed; Import from another browser stays in Customize Studio.",
+      "actual": {
+        "claim_status": "manual",
+        "category": "UI/visual",
+        "items": {}
+      },
+      "metrics": {
+        "items": 0,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: First-time users see a quiet, dismissible overview",
+        "notes: releases/1.0.11/NOTES.md line 14"
+      ],
+      "notes": "manual: Overview shown once, gone after dismiss, import entry present. (steps: claims/registry.yaml, slug first-run-new-tab-and-one-click-browser-switcher)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.11.smoother-launch-hover-and-rendering-polish",
+      "title": "Smoother launch, hover, and rendering polish",
+      "status": "manual",
+      "asset": null,
+      "expected": "Rolled up from its three sub-claims.",
+      "actual": {
+        "claim_status": "manual",
+        "category": "UI/visual",
+        "items": {
+          "sub-claim replaced-the-brief-blank-startup-flash": "manual",
+          "sub-claim shared-toolbar-tooltips-now-use-a-gentle": "manual",
+          "sub-claim improved-webkit-sharpness-reduced-unnecessary": "manual"
+        }
+      },
+      "metrics": {
+        "items": 3,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 3
+      },
+      "evidence": [
+        "quote: Smoother launch, hover, and rendering polish",
+        "notes: releases/1.0.11/NOTES.md line 15",
+        "[manual] sub-claim replaced-the-brief-blank-startup-flash: manual",
+        "[manual] sub-claim shared-toolbar-tooltips-now-use-a-gentle: manual",
+        "[manual] sub-claim improved-webkit-sharpness-reduced-unnecessary: manual"
+      ],
+      "notes": "manual: see steps (steps: claims/registry.yaml, slug smoother-launch-hover-and-rendering-polish)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.11.replaced-the-brief-blank-startup-flash",
+      "title": "Replaced the brief blank startup flash in Light and Dark themes with a subtle embossed...",
+      "status": "manual",
+      "asset": null,
+      "expected": "In a 60 fps capture of 5 cold starts per theme, no frame after the window appears is a uniform blank fill.",
+      "actual": {
+        "claim_status": "manual",
+        "category": "UI/visual",
+        "items": {}
+      },
+      "metrics": {
+        "items": 0,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: Replaced the brief blank startup flash in Light and Dark themes",
+        "notes: releases/1.0.11/NOTES.md line 16"
+      ],
+      "notes": "manual: 0 uniform white or black frames in 10 starts; the embossed backdrop is visible instead. (steps: claims/registry.yaml, slug replaced-the-brief-blank-startup-flash)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.11.shared-toolbar-tooltips-now-use-a-gentle",
+      "title": "Shared toolbar tooltips now use a gentle 360 ms hover dwell (60 ms across adjacent...",
+      "status": "manual",
+      "asset": null,
+      "expected": "Tooltip appears 360 ms (plus or minus 2 frames at 60 fps) after hover starts, 60 ms when moving to an adjacent button, and on the same frame for keyboard focus.",
+      "actual": {
+        "claim_status": "manual",
+        "category": "UI/visual",
+        "items": {}
+      },
+      "metrics": {
+        "items": 0,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: gentle 360 ms hover dwell (60 ms across adjacent buttons, instant for keyboard focus)",
+        "notes: releases/1.0.11/NOTES.md line 17"
+      ],
+      "notes": "manual: Median 20 to 23 frames, 3 to 5 frames, and 0 to 1 frame for the three cases. (steps: claims/registry.yaml, slug shared-toolbar-tooltips-now-use-a-gentle)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.11.improved-webkit-sharpness-reduced-unnecessary",
+      "title": "Improved WebKit sharpness, reduced unnecessary glass repainting, and eliminated focus...",
+      "status": "manual",
+      "asset": null,
+      "expected": "Dragging the Split View divider or resizing the window never moves keyboard focus away from the focused text field.",
+      "actual": {
+        "claim_status": "manual",
+        "category": "UI/visual",
+        "items": {}
+      },
+      "metrics": {
+        "items": 0,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: eliminated focus theft during Split View divider dragging and window resizing",
+        "notes: releases/1.0.11/NOTES.md line 18"
+      ],
+      "notes": "manual: Every typed character lands in the original field. (steps: claims/registry.yaml, slug improved-webkit-sharpness-reduced-unnecessary)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.11.keyboard-split-view-and-container-fixes",
+      "title": "Keyboard, Split View, and container fixes",
+      "status": "manual",
+      "asset": null,
+      "expected": "Each listed shortcut works with focus inside an iframe and inside a popup window; Cmd/Ctrl+Shift+N opens a Private tab; container assignments survive a restart.",
+      "actual": {
+        "claim_status": "manual",
+        "category": "accessibility",
+        "items": {}
+      },
+      "metrics": {
+        "items": 0,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: kept essential browser shortcuts (`Cmd+W`, `Cmd+L`, `Cmd+T`, `Cmd+1..9`, `Ctrl+Tab`) working inside embedded frames and popup windows",
+        "notes: releases/1.0.11/NOTES.md line 19"
+      ],
+      "notes": "manual: 12 of 12 shortcut cells work; Private tab opens; container kept. (steps: claims/registry.yaml, slug keyboard-split-view-and-container-fixes)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.11.one-unified-dialog-everywhere",
+      "title": "One unified dialog everywhere",
+      "status": "manual",
+      "asset": null,
+      "expected": "The same Device Handoff dialog opens from all four entry points.",
+      "actual": {
+        "claim_status": "manual",
+        "category": "UI/visual",
+        "items": {}
+      },
+      "metrics": {
+        "items": 0,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: reachable from the footer, `Cmd+Opt+.` / `Ctrl+Alt+.`, browser toolbar, and system tray",
+        "notes: releases/1.0.11/NOTES.md line 22"
+      ],
+      "notes": "manual: 4 of 4 open the same dialog (same tabs and controls). (steps: claims/registry.yaml, slug one-unified-dialog-everywhere)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.11.clear-limits-and-drag-and-drop",
+      "title": "Clear limits and drag-and-drop",
+      "status": "manual",
+      "asset": null,
+      "expected": "QR accepts a 2,900-byte text and clearly rejects 3,000 bytes; send accepts 65,536 bytes and rejects 65,537 bytes and any binary file, with a clear message.",
+      "actual": {
+        "claim_status": "manual",
+        "category": "other",
+        "items": {}
+      },
+      "metrics": {
+        "items": 0,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: Share up to **2.9 KB** offline via QR code, or send and receive up to **64 KB**",
+        "notes: releases/1.0.11/NOTES.md line 23"
+      ],
+      "notes": "manual: Boundaries behave as stated; rejections name the reason; DLP screening shows for the fake secret. (steps: claims/registry.yaml, slug clear-limits-and-drag-and-drop)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.11.on-demand-receive-and-cleaner-targeting",
+      "title": "On-demand Receive and cleaner targeting",
+      "status": "manual",
+      "asset": null,
+      "expected": "Focusing and unfocusing the window 20 times causes zero requests to the handoff or sync endpoint; pressing Receive causes exactly one.",
+      "actual": {
+        "claim_status": "manual",
+        "category": "privacy/egress",
+        "items": {}
+      },
+      "metrics": {
+        "items": 0,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: Receive fetches only on demand (no automatic background polling on window focus)",
+        "notes: releases/1.0.11/NOTES.md line 24"
+      ],
+      "notes": "manual: 0 handoff fetches from focus changes, 1 from Receive. (steps: claims/registry.yaml, slug on-demand-receive-and-cleaner-targeting)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.11.delete-browsing-data-works-reliably-with-open-tabs",
+      "title": "Delete Browsing Data works reliably with open tabs",
+      "status": "manual",
+      "asset": null,
+      "expected": "With tabs open, clearing cookies for one site removes them in default and non-default containers and leaves other sites' data, and clears favicons and recently closed tabs.",
+      "actual": {
+        "claim_status": "manual",
+        "category": "privacy/egress",
+        "items": {}
+      },
+      "metrics": {
+        "items": 0,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: cleans non-default container cookies safely without wiping unrelated site data",
+        "notes: releases/1.0.11/NOTES.md line 27"
+      ],
+      "notes": "manual: a.test cookies gone in both containers; b.test cookies intact; favicons and recently closed cleared; no error. (steps: claims/registry.yaml, slug delete-browsing-data-works-reliably-with-open-tabs)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.11.stronger-private-browsing-isolation",
+      "title": "Stronger Private browsing isolation",
+      "status": "manual",
+      "asset": null,
+      "expected": "After a Private tab session with a unique canary host, the canary string appears in none of the six named places and in no file under the Boltex data directory.",
+      "actual": {
+        "claim_status": "manual",
+        "category": "privacy/egress",
+        "items": {}
+      },
+      "metrics": {
+        "items": 0,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: Private tabs no longer appear in Downloads, Launcher search, Device Handoff, startup logs, saved media-permission files, or persisted tab groups.",
+        "notes: releases/1.0.11/NOTES.md line 28"
+      ],
+      "notes": "manual: 0 hits in the UI surfaces and 0 files containing the canary. (steps: claims/registry.yaml, slug stronger-private-browsing-isolation)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.11.safer-enterprise-ai-browser-automation",
+      "title": "Safer enterprise AI browser automation",
+      "status": "skip",
+      "asset": null,
+      "expected": "The agent-connection socket (macOS and Linux) is owned by the user with mode 0600 or stricter, and the Windows named pipe ACL grants access only to the current user and SYSTEM. Results are marked sensitive.",
+      "actual": {
+        "claim_status": "untested-yet",
+        "category": "security",
+        "items": {
+          "matrix.daemon.*": "notrun"
+        }
+      },
+      "metrics": {
+        "items": 1,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 1,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: enforce strict caller verification and Windows Named Pipe permissions",
+        "notes: releases/1.0.11/NOTES.md line 29",
+        "[notrun] matrix.daemon.*: check not run yet"
+      ],
+      "notes": "check not run yet: matrix.daemon.*; manual steps in claims/registry.yaml",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.11.stronger-web-and-mcp-protections",
+      "title": "Stronger web and MCP protections",
+      "status": "skip",
+      "asset": null,
+      "expected": "-",
+      "actual": {
+        "claim_status": "not-testable",
+        "category": "security",
+        "items": {}
+      },
+      "metrics": {
+        "items": 0,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: Tightened threat-intel update signature verification, notification permission origin validation",
+        "notes: releases/1.0.11/NOTES.md line 30"
+      ],
+      "notes": "not testable black-box: Threat-intel signature checks would need a forged update served on Sparcle's update path; origin validation and automation-input scrubbing are internal. International link and filename handling is covered by the download-risk manual check in 1.0.12.",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.11.resilient-multi-device-and-org-sync",
+      "title": "Resilient multi-device and org sync",
+      "status": "manual",
+      "asset": null,
+      "expected": "After removing a device from an org sync bucket, the remaining devices keep writing; bookmarks and other-device tabs refresh on sync arrival.",
+      "actual": {
+        "claim_status": "manual",
+        "category": "other",
+        "items": {}
+      },
+      "metrics": {
+        "items": 0,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: Fixed write failures after removing a device from an organization sync bucket",
+        "notes: releases/1.0.11/NOTES.md line 33"
+      ],
+      "notes": "manual: No write errors on A; bookmark arrives on B without a manual refresh. (steps: claims/registry.yaml, slug resilient-multi-device-and-org-sync)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.11.browser-extension-hardening-chrome-edge-brave-firefox-safari",
+      "title": "Browser extension hardening (Chrome, Edge, Brave, Firefox, Safari)",
+      "status": "fail",
+      "asset": null,
+      "expected": "The release ships newer Chrome and Firefox packages than 1.0.10, bolt-extension-compat.json names them, and Firefox users are actually offered the new version (the self-hosted update manifest and the unversioned bolt-firefox.xpi both serve it). Plus the three sub-claims.",
+      "actual": {
+        "claim_status": "failed",
+        "category": "extension",
+        "items": {
+          "static.extension-version-bump": "pass",
+          "static.extension-compat": "pass",
+          "static.firefox-update-channel": "fail",
+          "integrity.extension.permissions.*": "warn",
+          "sub-claim added-firefox-and-vivaldi-support-for-open-tabs": "warn",
+          "sub-claim hardened-pairing-connections-redacted-sensitive": "warn",
+          "sub-claim updated-the-signed-universal-macos-safari": "warn"
+        }
+      },
+      "metrics": {
+        "items": 7,
+        "items_pass": 2,
+        "items_fail": 1,
+        "items_warn": 4,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: Browser extension hardening (Chrome, Edge, Brave, Firefox, Safari)",
+        "notes: releases/1.0.11/NOTES.md line 34",
+        "[pass] static.extension-version-bump: pass: extension versions {'chrome': '1.0.91', 'firefox': '1.0.91'} (previous {'chrome': '1.0.89', 'firefox': '1.0.89'})",
+        "    static.extension-version-bump: chrome: 1.0.89 in 1.0.10 -> 1.0.91 in 1.0.11",
+        "    static.extension-version-bump: firefox: 1.0.89 in 1.0.10 -> 1.0.91 in 1.0.11",
+        "[pass] static.extension-compat: pass: compat file matches the release",
+        "    static.extension-compat: bolt-extension-compat.json: {\"desktopVersion\": \"1.0.11\", \"extVersion\": \"1.0.91\", \"minExtensionVersion\": \"1.0.18\"}",
+        "    static.extension-compat: shipped extension versions: ['1.0.91']",
+        "[fail] static.firefox-update-channel: fail: Firefox users are not offered the shipped extension version through the published channel",
+        "    static.firefox-update-channel: bolt-firefox-updates.json offers ['1.0.12', '1.0.13', '1.0.15', '1.0.16', '1.0.89']; newest 1.0.89; shipped 1.0.91",
+        "    static.firefox-update-channel: bolt-firefox.xpi (1041071 bytes) is NOT the same file as bolt-firefox-1.0.91.xpi (1040675 bytes)",
+        "    static.firefox-update-channel: bolt-firefox.xpi is byte-identical to ['bolt-firefox-1.0.89.xpi']",
+        "[warn] integrity.extension.permissions.*: 2 warning(s)",
+        "    integrity.extension.permissions.chrome [any] warn: new permissions or match patterns: {\"content_scripts_matches\": [\"http://127.0.0.1:13017/*\", \"http://127.0.0.1:13018/*\", \"http://127.0.0.1:13019/*\", \"http://127. (private/results/1.0.11/integrity.json)",
+        "    integrity.extension.permissions.firefox [any] warn: new permissions or match patterns: {\"content_scripts_matches\": [\"http://127.0.0.1:13017/*\", \"http://127.0.0.1:13018/*\", \"http://127.0.0.1:13019/*\", \"http://127. (private/results/1.0.11/integrity.json)",
+        "[warn] sub-claim added-firefox-and-vivaldi-support-for-open-tabs: partly",
+        "[warn] sub-claim hardened-pairing-connections-redacted-sensitive: partly",
+        "[warn] sub-claim updated-the-signed-universal-macos-safari: partly"
+      ],
+      "notes": "failed: static.firefox-update-channel: fail: Firefox users are not offered the shipped extension version through the published channel",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.11.added-firefox-and-vivaldi-support-for-open-tabs",
+      "title": "Added Firefox and Vivaldi support for open-tabs sync and fixed cross-browser and...",
+      "status": "warn",
+      "asset": null,
+      "expected": "The shipped Firefox package loads without errors (automated); with a paired desktop, open tabs from Firefox and Vivaldi appear in Boltex and closing one closes it in the right browser (manual).",
+      "actual": {
+        "claim_status": "partly",
+        "category": "extension",
+        "items": {
+          "extension.load.firefox": "warn"
+        }
+      },
+      "metrics": {
+        "items": 1,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 1,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: Added Firefox and Vivaldi support for open-tabs sync",
+        "notes: releases/1.0.11/NOTES.md line 35",
+        "[warn] extension.load.firefox: 1 warning(s)",
+        "    extension.load.firefox [firefox] warn: [unpaired] Playwright Firefox 146 in headless; add-on installed over Firefox's remote debugging protocol on 127.0.0.1. Background console not attached (uncaught (results/1.0.11/extension.firefox.json)"
+      ],
+      "notes": "some checks passed or warned; others not run yet or not conclusive (open: extension.load.firefox)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.11.hardened-pairing-connections-redacted-sensitive",
+      "title": "Hardened pairing connections, redacted sensitive details from logs, tightened Firefox...",
+      "status": "warn",
+      "asset": null,
+      "expected": "From manifest.json: no content_scripts entry is an identical duplicate of another, and no file is listed in two entries whose match patterns overlap in the same world; the Firefox permission and host-permission sets are a subset of 1.0.10's with loopback-only hosts.",
+      "actual": {
+        "claim_status": "partly",
+        "category": "extension",
+        "items": {
+          "static.extension-duplicate-content-scripts": "warn",
+          "static.extension-permissions-narrowed": "pass"
+        }
+      },
+      "metrics": {
+        "items": 2,
+        "items_pass": 1,
+        "items_fail": 0,
+        "items_warn": 1,
+        "items_notrun": 0,
+        "items_manual": 0,
+        "extension-duplicate-content-scripts.exact_duplicates_previous.chrome": 1,
+        "extension-duplicate-content-scripts.exact_duplicates.chrome": 0,
+        "extension-duplicate-content-scripts.files_in_overlapping_entries.chrome": 8,
+        "extension-duplicate-content-scripts.exact_duplicates_previous.firefox": 1,
+        "extension-duplicate-content-scripts.exact_duplicates.firefox": 0,
+        "extension-duplicate-content-scripts.files_in_overlapping_entries.firefox": 8,
+        "extension-permissions-narrowed.permissions": 5,
+        "extension-permissions-narrowed.permissions_previous": 6,
+        "extension-permissions-narrowed.host_permissions": 44,
+        "extension-permissions-narrowed.host_permissions_previous": 48
+      },
+      "evidence": [
+        "quote: tightened Firefox and Safari origin pinning, and eliminated duplicate content-script injection",
+        "notes: releases/1.0.11/NOTES.md line 36",
+        "[warn] static.extension-duplicate-content-scripts: warn: no identical duplicate entries remain; some files are still listed in several overlapping entries (possible double injection unless the scripts guard themselves, which a black-box manifest check cannot see)",
+        "    static.extension-duplicate-content-scripts: bolt-chrome-1.0.91.zip: 18 entries, 0 exact duplicate(s); bolt-chrome-1.0.89.zip: 19 entries, 1 exact duplicate(s) [{'js': ['bolt_theme.js', 'card_integrity.js', 'bolt_toast.js', 'ambient_whisper.js'], 'times': 2}]",
+        "    static.extension-duplicate-content-scripts: bolt-chrome-1.0.91.zip: files listed in several overlapping entries: {'managed_policy.js': 3, 'bolt_theme.js': 7, 'ai_sites.js': 2, 'dlp_actions.js': 2, 'card_integrity.js': 6, 'bolt_toast.js': 4, 'bolt_fields.js': 4, 'bolt_flow.js': 2}",
+        "    static.extension-duplicate-content-scripts: bolt-firefox-1.0.91.xpi: 18 entries, 0 exact duplicate(s); bolt-firefox-1.0.89.xpi: 19 entries, 1 exact duplicate(s) [{'js': ['bolt_theme.js', 'card_integrity.js', 'bolt_toast.js', 'ambient_whisper.js'], 'times': 2}]",
+        "    static.extension-duplicate-content-scripts: bolt-firefox-1.0.91.xpi: files listed in several overlapping entries: {'managed_policy.js': 3, 'bolt_theme.js': 7, 'ai_sites.js': 2, 'dlp_actions.js': 2, 'card_integrity.js': 6, 'bolt_toast.js': 4, 'bolt_fields.js': 4, 'bolt_flow.js': 2}",
+        "[pass] static.extension-permissions-narrowed: pass: permission set narrowed, loopback-only hosts",
+        "    static.extension-permissions-narrowed: bolt-firefox-1.0.89.xpi -> bolt-firefox-1.0.91.xpi: permissions removed ['nativeMessaging'], added []",
+        "    static.extension-permissions-narrowed: host_permissions 48 -> 44: removed 4, added 0",
+        "    static.extension-permissions-narrowed: non-loopback host permissions: []"
+      ],
+      "notes": "some checks passed or warned; others not run yet or not conclusive (open: static.extension-duplicate-content-scripts); not testable black-box: Pairing hardening and log redaction live in the extension code, which this gate does not read. A runtime count of injections per page (extension suite) would settle the duplicate question for scripts that guard themselves.",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.11.updated-the-signed-universal-macos-safari",
+      "title": "Updated the signed universal macOS Safari extension with full enterprise managed...",
+      "status": "warn",
+      "asset": null,
+      "expected": "The Safari extension appex is a universal (arm64 + x86_64) binary signed by the release Team ID and differs from 1.0.10's (from Sparcle's published allowlist manifest, confirmed by the gate's own codesign check of the extracted app).",
+      "actual": {
+        "claim_status": "partly",
+        "category": "extension",
+        "items": {
+          "static.safari-appex-signed-universal": "pass",
+          "integrity.codesign.darwin-*": "pass"
+        }
+      },
+      "metrics": {
+        "items": 2,
+        "items_pass": 2,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: Updated the signed universal macOS Safari extension with full enterprise managed policy support.",
+        "notes: releases/1.0.11/NOTES.md line 37",
+        "[pass] static.safari-appex-signed-universal: pass: vendor manifest: appex is universal, team-signed and updated",
+        "    static.safari-appex-signed-universal: aarch64: Contents/PlugIns/Bolt Extension.appex/Contents/MacOS/Bolt Extension arch=universal (x86_64 arm64) signing_id=app.sparcle.bolt.safari.extension team=4VSW7NBZ2S (release team 4VSW7NBZ2S); sha256 changed vs 1.0.10",
+        "    static.safari-appex-signed-universal: x86_64: Contents/PlugIns/Bolt Extension.appex/Contents/MacOS/Bolt Extension arch=universal (x86_64 arm64) signing_id=app.sparcle.bolt.safari.extension team=4VSW7NBZ2S (release team 4VSW7NBZ2S); sha256 changed vs 1.0.10",
+        "[pass] integrity.codesign.darwin-*: 5 passed",
+        "    integrity.codesign.darwin-aarch64.app [darwin-aarch64] pass (results/1.0.11/integrity.darwin-aarch64.json)",
+        "    integrity.codesign.darwin-aarch64.binaries [darwin-aarch64] pass (results/1.0.11/integrity.darwin-aarch64.json)",
+        "    integrity.codesign.darwin-aarch64.entitlements [darwin-aarch64] pass (results/1.0.11/integrity.darwin-aarch64.json)",
+        "    integrity.codesign.darwin-aarch64.pkg [darwin-aarch64] pass (results/1.0.11/integrity.darwin-aarch64.json)",
+        "    integrity.codesign.darwin-aarch64.updater-bundle [darwin-aarch64] pass (results/1.0.11/integrity.darwin-aarch64.json)"
+      ],
+      "notes": "all automated checks passed; manual part pending",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.11.fixed-signing-out-and-switching-google-accounts",
+      "title": "Fixed signing out and switching Google accounts on desktop.",
+      "status": "manual",
+      "asset": null,
+      "expected": "Signing out of one test Google account and into another works without a stale account.",
+      "actual": {
+        "claim_status": "manual",
+        "category": "other",
+        "items": {}
+      },
+      "metrics": {
+        "items": 0,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: Fixed signing out and switching Google accounts on desktop.",
+        "notes: releases/1.0.11/NOTES.md line 40"
+      ],
+      "notes": "manual: B is shown everywhere; no trace of A in account menus. (steps: claims/registry.yaml, slug fixed-signing-out-and-switching-google-accounts)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.11.fixed-kept-sensitive-clips-count-not-updating",
+      "title": "Fixed Kept Sensitive Clips count not updating immediately after Keep or Stop Keeping...",
+      "status": "manual",
+      "asset": null,
+      "expected": "The count changes on the same screen right after Keep and Stop Keeping.",
+      "actual": {
+        "claim_status": "manual",
+        "category": "UI/visual",
+        "items": {}
+      },
+      "metrics": {
+        "items": 0,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: Fixed Kept Sensitive Clips count not updating immediately after Keep or Stop Keeping actions.",
+        "notes: releases/1.0.11/NOTES.md line 41"
+      ],
+      "notes": "manual: Count updates immediately both times. (steps: claims/registry.yaml, slug fixed-kept-sensitive-clips-count-not-updating)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.11.fixed-dark-mode-cancel-button-contrast",
+      "title": "Fixed dark-mode Cancel button contrast in the Edit Content dialog.",
+      "status": "manual",
+      "asset": null,
+      "expected": "The Cancel label to button background contrast ratio in dark mode is at least 4.5:1 (WCAG 2.1 AA for normal text).",
+      "actual": {
+        "claim_status": "manual",
+        "category": "accessibility",
+        "items": {}
+      },
+      "metrics": {
+        "items": 0,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: Fixed dark-mode Cancel button contrast in the Edit Content dialog.",
+        "notes: releases/1.0.11/NOTES.md line 42"
+      ],
+      "notes": "manual: Ratio at least 4.5:1. (steps: claims/registry.yaml, slug fixed-dark-mode-cancel-button-contrast)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.11.isolated-background-ai-rate-limit-cooldowns",
+      "title": "Isolated background AI rate-limit cooldowns so they no longer block interactive chat...",
+      "status": "skip",
+      "asset": null,
+      "expected": "-",
+      "actual": {
+        "claim_status": "not-testable",
+        "category": "other",
+        "items": {}
+      },
+      "metrics": {
+        "items": 0,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: Isolated background AI rate-limit cooldowns so they no longer block interactive chat responses",
+        "notes: releases/1.0.11/NOTES.md line 43"
+      ],
+      "notes": "not testable black-box: Reproducing it needs a provider to rate-limit background calls. We do not push third-party AI APIs into rate limits, and the cooldown logic is internal.",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.11.fixed-filter-pill-wrapping-in-messages-ask",
+      "title": "Fixed filter pill wrapping in Messages, \"Ask AI\" button overflow on Priority cards,...",
+      "status": "manual",
+      "asset": null,
+      "expected": "At 1280 px and 1920 px widths, no filter pill wraps, Ask AI stays inside its card, and clock and hint do not overlap.",
+      "actual": {
+        "claim_status": "manual",
+        "category": "UI/visual",
+        "items": {}
+      },
+      "metrics": {
+        "items": 0,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: Fixed filter pill wrapping in Messages, \"Ask AI\" button overflow on Priority cards, and clock and hint overlap in Quiet View.",
+        "notes: releases/1.0.11/NOTES.md line 44"
+      ],
+      "notes": "manual: No wrap, overflow or overlap in 6 screenshots. (steps: claims/registry.yaml, slug fixed-filter-pill-wrapping-in-messages-ask)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.11.cleaned-up-cross-surface-leaks-across-browser",
+      "title": "Cleaned up cross-surface leaks across Browser New Tab, Customize Studio, Bookmarks...",
+      "status": "manual",
+      "asset": null,
+      "expected": "None of the six surfaces shows elements from another surface.",
+      "actual": {
+        "claim_status": "manual",
+        "category": "UI/visual",
+        "items": {}
+      },
+      "metrics": {
+        "items": 0,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: Cleaned up cross-surface leaks across Browser New Tab, Customize Studio, Bookmarks Bar, Private container badge, Local HTML \"View source\", and Global Zen.",
+        "notes: releases/1.0.11/NOTES.md line 45"
+      ],
+      "notes": "manual: 0 leaked elements across the six surfaces. (steps: claims/registry.yaml, slug cleaned-up-cross-surface-leaks-across-browser)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.11.upgrade-in-place",
+      "title": "Update in place from `1.0.10` on macOS, Windows, and Linux. All local Vault data,...",
+      "status": "warn",
+      "asset": null,
+      "expected": "On each platform: install 1.0.10, seed fixture Vault items and settings, update in place to 1.0.11, and every seeded item and setting reads back identical. Statically, every updater manifest names 1.0.11, points at this release and carries the published .sig.",
+      "actual": {
+        "claim_status": "partly",
+        "category": "upgrade",
+        "items": {
+          "matrix.upgrade.data-survives": "notrun",
+          "static.updater-manifests-current": "pass"
+        }
+      },
+      "metrics": {
+        "items": 2,
+        "items_pass": 1,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 1,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: Update in place from `1.0.10` on macOS, Windows, and Linux. All local Vault data, settings, and connected accounts carry over unchanged.",
+        "notes: releases/1.0.11/NOTES.md line 49",
+        "[notrun] matrix.upgrade.data-survives: check not run yet",
+        "[pass] static.updater-manifests-current: pass: 4 of 4 updater manifests point at this release with matching signatures",
+        "    static.updater-manifests-current: latest-enterprise-darwin-aarch64.json [darwin-aarch64]: version 1.0.11, url -> Bolt-Enterprise-1.0.11-aarch64-apple-darwin.app.tar.gz (in this release), signature equals Bolt-Enterprise-1.0.11-aarch64-apple-darwin.app.tar.gz.sig",
+        "    static.updater-manifests-current: latest-enterprise-darwin-x86_64.json [darwin-x86_64]: version 1.0.11, url -> Bolt-Enterprise-1.0.11-x86_64-apple-darwin.app.tar.gz (in this release), signature equals Bolt-Enterprise-1.0.11-x86_64-apple-darwin.app.tar.gz.sig",
+        "    static.updater-manifests-current: latest-enterprise-linux-x86_64.json [linux-x86_64]: version 1.0.11, url -> Bolt-Enterprise-1.0.11-x86_64-unknown-linux-gnu.AppImage (in this release), signature equals Bolt-Enterprise-1.0.11-x86_64-unknown-linux-gnu.AppImage.sig",
+        "    static.updater-manifests-current: latest-enterprise-windows-x86_64.json [windows-x86_64]: version 1.0.11, url -> Bolt-Enterprise-1.0.11-x86_64-pc-windows-msvc.exe (in this release), signature equals Bolt-Enterprise-1.0.11-x86_64-pc-windows-msvc.exe.sig",
+        "    static.updater-manifests-current: latest-enterprise-windows-x86_64.json [windows-x86_64-nsis]: version 1.0.11, url -> Bolt-Enterprise-1.0.11-x86_64-pc-windows-msvc.exe (in this release), signature equals Bolt-Enterprise-1.0.11-x86_64-pc-windows-msvc.exe.sig",
+        "    static.updater-manifests-current: latest-enterprise-windows-x86_64.json [windows-x86_64-msi]: version 1.0.11, url -> Bolt-Enterprise-1.0.11-x86_64-pc-windows-msvc.msi (in this release), signature equals Bolt-Enterprise-1.0.11-x86_64-pc-windows-msvc.msi.sig"
+      ],
+      "notes": "some checks passed or warned; others not run yet or not conclusive (open: matrix.upgrade.data-survives)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.11.meta.coverage",
+      "title": "Release-note claim coverage",
+      "status": "pass",
+      "asset": null,
+      "expected": "every claim in NOTES.md has a curated registry entry",
+      "actual": {
+        "needs_curation": false,
+        "uncurated": [],
+        "registry_slugs_not_in_notes": [],
+        "by_category": {
+          "UI/visual": {
+            "manual": 10
+          },
+          "accessibility": {
+            "manual": 2
+          },
+          "compatibility": {
+            "manual": 6
+          },
+          "extension": {
+            "partly": 3,
+            "failed": 1
+          },
+          "other": {
+            "manual": 3,
+            "not-testable": 1
+          },
+          "privacy/egress": {
+            "manual": 3
+          },
+          "security": {
+            "untested-yet": 1,
+            "not-testable": 1
+          },
+          "upgrade": {
+            "partly": 1
+          }
+        }
+      },
+      "metrics": {
+        "claims": 32,
+        "curated": 32,
+        "with_automated_check": 6,
+        "manual_only": 24,
+        "not_testable_only": 2,
+        "status_verified": 0,
+        "status_failed": 1,
+        "status_partly": 4,
+        "status_untested_yet": 1,
+        "status_manual": 24,
+        "status_not_testable": 2
+      },
+      "evidence": [
+        "claims/auto/1.0.11.json",
+        "claims/registry.yaml"
+      ],
+      "notes": "32 claims curated: 6 with an automated check, 24 manual only, 2 not testable black-box",
+      "sensitive": false,
+      "duration_ms": null
+    }
+  ]
+}

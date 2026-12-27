@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "boltex-gate/release@1",
+  "title": "One Boltex release, as published on GitHub",
+  "type": "object",
+  "required": ["schema", "tag", "version", "published_at", "assets"],
+  "properties": {
+    "schema": {"const": "boltex-gate/release@1"},
+    "tag": {"type": "string"},
+    "version": {"type": "string"},
+    "previous": {"type": ["string", "null"]},
+    "published_at": {"type": "string"},
+    "html_url": {"type": "string"},
+    "notes_sha256": {"type": "string"},
+    "extension_versions": {"type": "object"},
+    "asset_count": {"type": "integer"},
+    "total_bytes": {"type": "integer"},
+    "assets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "size", "url", "kind", "platform"],
+        "properties": {
+          "name": {"type": "string"},
+          "size": {"type": "integer"},
+          "url": {"type": "string"},
+          "kind": {"enum": ["desktop-installer", "updater-bundle", "cli", "extension", "tauri-sig", "minisig", "sigstore-bundle", "checksums", "sbom", "updater-manifest", "extension-compat", "firefox-update-manifest", "script", "doc", "allowlist", "other"]},
+          "platform": {"type": "string"},
+          "format": {"type": ["string", "null"]},
+          "signature_of": {"type": ["string", "null"]},
+          "signature_asset": {"type": ["string", "null"]},
+          "sha256_published": {"type": ["string", "null"]},
+          "sha256_github": {"type": ["string", "null"]}
+        }
+      }
+    }
+  }
+}

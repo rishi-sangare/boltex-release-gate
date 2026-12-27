@@ -1,0 +1,27 @@
+# Security findings and anything sensitive. Never commit.
+private/
+docs/APPLICATION-DRAFT.md
+
+# Downloaded release bytes (untrusted, large)
+cache/
+.cache/
+*.dmg
+*.pkg
+*.msi
+*.AppImage
+*.deb
+*.app.tar.gz
+
+# Tooling
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+playwright-report/
+test-results/
+.DS_Store
+dashboard/dist/
+
+# Agent worktrees
+.claude/

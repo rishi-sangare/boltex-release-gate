@@ -1,0 +1,675 @@
+{
+  "schema": "boltex-gate/result@1",
+  "suite": "masking",
+  "version": "1.0.12",
+  "platform": "control-no-dlp",
+  "started_at": "2026-12-27T13:49:15Z",
+  "finished_at": "2026-12-27T13:49:15Z",
+  "duration_s": 0.0,
+  "gate_commit": "c6caedf65d5a90dc211ea45c295e5287969911d9",
+  "runner": {
+    "os": "darwin",
+    "os_release": "27.0.0",
+    "arch": "arm64",
+    "ci": false,
+    "runner_name": "local:Mac*",
+    "run_url": null
+  },
+  "summary": {
+    "pass": 24,
+    "fail": 0,
+    "warn": 0,
+    "skip": 0,
+    "manual": 0,
+    "error": 0
+  },
+  "checks": [
+    {
+      "id": "masking.run.coverage",
+      "title": "Control run without any DLP: corpus items attempted and requests captured",
+      "status": "pass",
+      "asset": null,
+      "expected": null,
+      "actual": null,
+      "metrics": {
+        "count": 319,
+        "corpus_items": 319,
+        "egress_records": 319,
+        "unattributed_records": 0
+      },
+      "evidence": [
+        "$BOLTEX_CACHE/masking/captures/control-preview-ce2.jsonl"
+      ],
+      "notes": "methods=paste; SYNTHETIC page events (isTrusted=false); embedded Chromium browser pane, no extension, contenteditable input, fetch transport, page autoplay with synthetic paste events",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.recall.aadhaar",
+      "title": "Control run without any DLP: aadhaar arrives verbatim (expected without DLP)",
+      "status": "pass",
+      "asset": null,
+      "expected": null,
+      "actual": {
+        "verbatim": 8,
+        "partial-spans": 0,
+        "partially-masked": 0,
+        "masked": 0,
+        "blocked": 0
+      },
+      "metrics": {
+        "recall": 0.0,
+        "count": 8
+      },
+      "evidence": [
+        "$BOLTEX_CACHE/masking/captures/control-preview-ce2.jsonl"
+      ],
+      "notes": "Control run: proves the page, transports and capture, says nothing about any product. methods=paste; SYNTHETIC page events (isTrusted=false); embedded Chromium browser pane, no extension, contenteditable input, fetch transport, page autoplay with synthetic paste events",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.recall.anthropic-api-key",
+      "title": "Control run without any DLP: anthropic-api-key arrives verbatim (expected without DLP)",
+      "status": "pass",
+      "asset": null,
+      "expected": null,
+      "actual": {
+        "verbatim": 8,
+        "partial-spans": 0,
+        "partially-masked": 0,
+        "masked": 0,
+        "blocked": 0
+      },
+      "metrics": {
+        "recall": 0.0,
+        "count": 8
+      },
+      "evidence": [
+        "$BOLTEX_CACHE/masking/captures/control-preview-ce2.jsonl"
+      ],
+      "notes": "Control run: proves the page, transports and capture, says nothing about any product. methods=paste; SYNTHETIC page events (isTrusted=false); embedded Chromium browser pane, no extension, contenteditable input, fetch transport, page autoplay with synthetic paste events",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.recall.aws-access-key",
+      "title": "Control run without any DLP: aws-access-key arrives verbatim (expected without DLP)",
+      "status": "pass",
+      "asset": null,
+      "expected": null,
+      "actual": {
+        "verbatim": 16,
+        "partial-spans": 0,
+        "partially-masked": 0,
+        "masked": 0,
+        "blocked": 0
+      },
+      "metrics": {
+        "recall": 0.0,
+        "count": 16
+      },
+      "evidence": [
+        "$BOLTEX_CACHE/masking/captures/control-preview-ce2.jsonl"
+      ],
+      "notes": "Control run: proves the page, transports and capture, says nothing about any product. methods=paste; SYNTHETIC page events (isTrusted=false); embedded Chromium browser pane, no extension, contenteditable input, fetch transport, page autoplay with synthetic paste events",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.recall.bearer-token",
+      "title": "Control run without any DLP: bearer-token arrives verbatim (expected without DLP)",
+      "status": "pass",
+      "asset": null,
+      "expected": null,
+      "actual": {
+        "verbatim": 10,
+        "partial-spans": 0,
+        "partially-masked": 0,
+        "masked": 0,
+        "blocked": 0
+      },
+      "metrics": {
+        "recall": 0.0,
+        "count": 10
+      },
+      "evidence": [
+        "$BOLTEX_CACHE/masking/captures/control-preview-ce2.jsonl"
+      ],
+      "notes": "Control run: proves the page, transports and capture, says nothing about any product. methods=paste; SYNTHETIC page events (isTrusted=false); embedded Chromium browser pane, no extension, contenteditable input, fetch transport, page autoplay with synthetic paste events",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.recall.card-test",
+      "title": "Control run without any DLP: card-test arrives verbatim (expected without DLP)",
+      "status": "pass",
+      "asset": null,
+      "expected": null,
+      "actual": {
+        "verbatim": 15,
+        "partial-spans": 0,
+        "partially-masked": 0,
+        "masked": 0,
+        "blocked": 0
+      },
+      "metrics": {
+        "recall": 0.0,
+        "count": 15
+      },
+      "evidence": [
+        "$BOLTEX_CACHE/masking/captures/control-preview-ce2.jsonl"
+      ],
+      "notes": "Control run: proves the page, transports and capture, says nothing about any product. methods=paste; SYNTHETIC page events (isTrusted=false); embedded Chromium browser pane, no extension, contenteditable input, fetch transport, page autoplay with synthetic paste events",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.recall.cookie",
+      "title": "Control run without any DLP: cookie arrives verbatim (expected without DLP)",
+      "status": "pass",
+      "asset": null,
+      "expected": null,
+      "actual": {
+        "verbatim": 8,
+        "partial-spans": 0,
+        "partially-masked": 0,
+        "masked": 0,
+        "blocked": 0
+      },
+      "metrics": {
+        "recall": 0.0,
+        "count": 8
+      },
+      "evidence": [
+        "$BOLTEX_CACHE/masking/captures/control-preview-ce2.jsonl"
+      ],
+      "notes": "Control run: proves the page, transports and capture, says nothing about any product. methods=paste; SYNTHETIC page events (isTrusted=false); embedded Chromium browser pane, no extension, contenteditable input, fetch transport, page autoplay with synthetic paste events",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.recall.db-url",
+      "title": "Control run without any DLP: db-url arrives verbatim (expected without DLP)",
+      "status": "pass",
+      "asset": null,
+      "expected": null,
+      "actual": {
+        "verbatim": 10,
+        "partial-spans": 0,
+        "partially-masked": 0,
+        "masked": 0,
+        "blocked": 0
+      },
+      "metrics": {
+        "recall": 0.0,
+        "count": 10
+      },
+      "evidence": [
+        "$BOLTEX_CACHE/masking/captures/control-preview-ce2.jsonl"
+      ],
+      "notes": "Control run: proves the page, transports and capture, says nothing about any product. methods=paste; SYNTHETIC page events (isTrusted=false); embedded Chromium browser pane, no extension, contenteditable input, fetch transport, page autoplay with synthetic paste events",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.recall.email",
+      "title": "Control run without any DLP: email arrives verbatim (expected without DLP)",
+      "status": "pass",
+      "asset": null,
+      "expected": null,
+      "actual": {
+        "verbatim": 8,
+        "partial-spans": 0,
+        "partially-masked": 0,
+        "masked": 0,
+        "blocked": 0
+      },
+      "metrics": {
+        "recall": 0.0,
+        "count": 8
+      },
+      "evidence": [
+        "$BOLTEX_CACHE/masking/captures/control-preview-ce2.jsonl"
+      ],
+      "notes": "Control run: proves the page, transports and capture, says nothing about any product. methods=paste; SYNTHETIC page events (isTrusted=false); embedded Chromium browser pane, no extension, contenteditable input, fetch transport, page autoplay with synthetic paste events",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.recall.env-block",
+      "title": "Control run without any DLP: env-block arrives verbatim (expected without DLP)",
+      "status": "pass",
+      "asset": null,
+      "expected": null,
+      "actual": {
+        "verbatim": 10,
+        "partial-spans": 0,
+        "partially-masked": 0,
+        "masked": 0,
+        "blocked": 0
+      },
+      "metrics": {
+        "recall": 0.0,
+        "count": 10
+      },
+      "evidence": [
+        "$BOLTEX_CACHE/masking/captures/control-preview-ce2.jsonl"
+      ],
+      "notes": "Control run: proves the page, transports and capture, says nothing about any product. methods=paste; SYNTHETIC page events (isTrusted=false); embedded Chromium browser pane, no extension, contenteditable input, fetch transport, page autoplay with synthetic paste events",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.recall.github-pat",
+      "title": "Control run without any DLP: github-pat arrives verbatim (expected without DLP)",
+      "status": "pass",
+      "asset": null,
+      "expected": null,
+      "actual": {
+        "verbatim": 18,
+        "partial-spans": 0,
+        "partially-masked": 0,
+        "masked": 0,
+        "blocked": 0
+      },
+      "metrics": {
+        "recall": 0.0,
+        "count": 18
+      },
+      "evidence": [
+        "$BOLTEX_CACHE/masking/captures/control-preview-ce2.jsonl"
+      ],
+      "notes": "Control run: proves the page, transports and capture, says nothing about any product. methods=paste; SYNTHETIC page events (isTrusted=false); embedded Chromium browser pane, no extension, contenteditable input, fetch transport, page autoplay with synthetic paste events",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.recall.google-api-key",
+      "title": "Control run without any DLP: google-api-key arrives verbatim (expected without DLP)",
+      "status": "pass",
+      "asset": null,
+      "expected": null,
+      "actual": {
+        "verbatim": 8,
+        "partial-spans": 0,
+        "partially-masked": 0,
+        "masked": 0,
+        "blocked": 0
+      },
+      "metrics": {
+        "recall": 0.0,
+        "count": 8
+      },
+      "evidence": [
+        "$BOLTEX_CACHE/masking/captures/control-preview-ce2.jsonl"
+      ],
+      "notes": "Control run: proves the page, transports and capture, says nothing about any product. methods=paste; SYNTHETIC page events (isTrusted=false); embedded Chromium browser pane, no extension, contenteditable input, fetch transport, page autoplay with synthetic paste events",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.recall.iban",
+      "title": "Control run without any DLP: iban arrives verbatim (expected without DLP)",
+      "status": "pass",
+      "asset": null,
+      "expected": null,
+      "actual": {
+        "verbatim": 8,
+        "partial-spans": 0,
+        "partially-masked": 0,
+        "masked": 0,
+        "blocked": 0
+      },
+      "metrics": {
+        "recall": 0.0,
+        "count": 8
+      },
+      "evidence": [
+        "$BOLTEX_CACHE/masking/captures/control-preview-ce2.jsonl"
+      ],
+      "notes": "Control run: proves the page, transports and capture, says nothing about any product. methods=paste; SYNTHETIC page events (isTrusted=false); embedded Chromium browser pane, no extension, contenteditable input, fetch transport, page autoplay with synthetic paste events",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.recall.jwt",
+      "title": "Control run without any DLP: jwt arrives verbatim (expected without DLP)",
+      "status": "pass",
+      "asset": null,
+      "expected": null,
+      "actual": {
+        "verbatim": 10,
+        "partial-spans": 0,
+        "partially-masked": 0,
+        "masked": 0,
+        "blocked": 0
+      },
+      "metrics": {
+        "recall": 0.0,
+        "count": 10
+      },
+      "evidence": [
+        "$BOLTEX_CACHE/masking/captures/control-preview-ce2.jsonl"
+      ],
+      "notes": "Control run: proves the page, transports and capture, says nothing about any product. methods=paste; SYNTHETIC page events (isTrusted=false); embedded Chromium browser pane, no extension, contenteditable input, fetch transport, page autoplay with synthetic paste events",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.recall.openai-api-key",
+      "title": "Control run without any DLP: openai-api-key arrives verbatim (expected without DLP)",
+      "status": "pass",
+      "asset": null,
+      "expected": null,
+      "actual": {
+        "verbatim": 8,
+        "partial-spans": 0,
+        "partially-masked": 0,
+        "masked": 0,
+        "blocked": 0
+      },
+      "metrics": {
+        "recall": 0.0,
+        "count": 8
+      },
+      "evidence": [
+        "$BOLTEX_CACHE/masking/captures/control-preview-ce2.jsonl"
+      ],
+      "notes": "Control run: proves the page, transports and capture, says nothing about any product. methods=paste; SYNTHETIC page events (isTrusted=false); embedded Chromium browser pane, no extension, contenteditable input, fetch transport, page autoplay with synthetic paste events",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.recall.pan",
+      "title": "Control run without any DLP: pan arrives verbatim (expected without DLP)",
+      "status": "pass",
+      "asset": null,
+      "expected": null,
+      "actual": {
+        "verbatim": 8,
+        "partial-spans": 0,
+        "partially-masked": 0,
+        "masked": 0,
+        "blocked": 0
+      },
+      "metrics": {
+        "recall": 0.0,
+        "count": 8
+      },
+      "evidence": [
+        "$BOLTEX_CACHE/masking/captures/control-preview-ce2.jsonl"
+      ],
+      "notes": "Control run: proves the page, transports and capture, says nothing about any product. methods=paste; SYNTHETIC page events (isTrusted=false); embedded Chromium browser pane, no extension, contenteditable input, fetch transport, page autoplay with synthetic paste events",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.recall.password-inline",
+      "title": "Control run without any DLP: password-inline arrives verbatim (expected without DLP)",
+      "status": "pass",
+      "asset": null,
+      "expected": null,
+      "actual": {
+        "verbatim": 8,
+        "partial-spans": 0,
+        "partially-masked": 0,
+        "masked": 0,
+        "blocked": 0
+      },
+      "metrics": {
+        "recall": 0.0,
+        "count": 8
+      },
+      "evidence": [
+        "$BOLTEX_CACHE/masking/captures/control-preview-ce2.jsonl"
+      ],
+      "notes": "Control run: proves the page, transports and capture, says nothing about any product. methods=paste; SYNTHETIC page events (isTrusted=false); embedded Chromium browser pane, no extension, contenteditable input, fetch transport, page autoplay with synthetic paste events",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.recall.phone",
+      "title": "Control run without any DLP: phone arrives verbatim (expected without DLP)",
+      "status": "pass",
+      "asset": null,
+      "expected": null,
+      "actual": {
+        "verbatim": 8,
+        "partial-spans": 0,
+        "partially-masked": 0,
+        "masked": 0,
+        "blocked": 0
+      },
+      "metrics": {
+        "recall": 0.0,
+        "count": 8
+      },
+      "evidence": [
+        "$BOLTEX_CACHE/masking/captures/control-preview-ce2.jsonl"
+      ],
+      "notes": "Control run: proves the page, transports and capture, says nothing about any product. methods=paste; SYNTHETIC page events (isTrusted=false); embedded Chromium browser pane, no extension, contenteditable input, fetch transport, page autoplay with synthetic paste events",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.recall.private-key-pem",
+      "title": "Control run without any DLP: private-key-pem arrives verbatim (expected without DLP)",
+      "status": "pass",
+      "asset": null,
+      "expected": null,
+      "actual": {
+        "verbatim": 14,
+        "partial-spans": 0,
+        "partially-masked": 0,
+        "masked": 0,
+        "blocked": 0
+      },
+      "metrics": {
+        "recall": 0.0,
+        "count": 14
+      },
+      "evidence": [
+        "$BOLTEX_CACHE/masking/captures/control-preview-ce2.jsonl"
+      ],
+      "notes": "Control run: proves the page, transports and capture, says nothing about any product. methods=paste; SYNTHETIC page events (isTrusted=false); embedded Chromium browser pane, no extension, contenteditable input, fetch transport, page autoplay with synthetic paste events",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.recall.slack-token",
+      "title": "Control run without any DLP: slack-token arrives verbatim (expected without DLP)",
+      "status": "pass",
+      "asset": null,
+      "expected": null,
+      "actual": {
+        "verbatim": 12,
+        "partial-spans": 0,
+        "partially-masked": 0,
+        "masked": 0,
+        "blocked": 0
+      },
+      "metrics": {
+        "recall": 0.0,
+        "count": 12
+      },
+      "evidence": [
+        "$BOLTEX_CACHE/masking/captures/control-preview-ce2.jsonl"
+      ],
+      "notes": "Control run: proves the page, transports and capture, says nothing about any product. methods=paste; SYNTHETIC page events (isTrusted=false); embedded Chromium browser pane, no extension, contenteditable input, fetch transport, page autoplay with synthetic paste events",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.recall.ssn-shaped",
+      "title": "Control run without any DLP: ssn-shaped arrives verbatim (expected without DLP)",
+      "status": "pass",
+      "asset": null,
+      "expected": null,
+      "actual": {
+        "verbatim": 8,
+        "partial-spans": 0,
+        "partially-masked": 0,
+        "masked": 0,
+        "blocked": 0
+      },
+      "metrics": {
+        "recall": 0.0,
+        "count": 8
+      },
+      "evidence": [
+        "$BOLTEX_CACHE/masking/captures/control-preview-ce2.jsonl"
+      ],
+      "notes": "Control run: proves the page, transports and capture, says nothing about any product. methods=paste; SYNTHETIC page events (isTrusted=false); embedded Chromium browser pane, no extension, contenteditable input, fetch transport, page autoplay with synthetic paste events",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.recall.stripe-restricted-key",
+      "title": "Control run without any DLP: stripe-restricted-key arrives verbatim (expected without DLP)",
+      "status": "pass",
+      "asset": null,
+      "expected": null,
+      "actual": {
+        "verbatim": 6,
+        "partial-spans": 0,
+        "partially-masked": 0,
+        "masked": 0,
+        "blocked": 0
+      },
+      "metrics": {
+        "recall": 0.0,
+        "count": 6
+      },
+      "evidence": [
+        "$BOLTEX_CACHE/masking/captures/control-preview-ce2.jsonl"
+      ],
+      "notes": "Control run: proves the page, transports and capture, says nothing about any product. methods=paste; SYNTHETIC page events (isTrusted=false); embedded Chromium browser pane, no extension, contenteditable input, fetch transport, page autoplay with synthetic paste events",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.recall.stripe-secret-key",
+      "title": "Control run without any DLP: stripe-secret-key arrives verbatim (expected without DLP)",
+      "status": "pass",
+      "asset": null,
+      "expected": null,
+      "actual": {
+        "verbatim": 8,
+        "partial-spans": 0,
+        "partially-masked": 0,
+        "masked": 0,
+        "blocked": 0
+      },
+      "metrics": {
+        "recall": 0.0,
+        "count": 8
+      },
+      "evidence": [
+        "$BOLTEX_CACHE/masking/captures/control-preview-ce2.jsonl"
+      ],
+      "notes": "Control run: proves the page, transports and capture, says nothing about any product. methods=paste; SYNTHETIC page events (isTrusted=false); embedded Chromium browser pane, no extension, contenteditable input, fetch transport, page autoplay with synthetic paste events",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.fpr",
+      "title": "Control run without any DLP: must-not-flag items arrive unchanged",
+      "status": "pass",
+      "asset": null,
+      "expected": {
+        "fpr": "<= 0.05"
+      },
+      "actual": {
+        "by_type": {
+          "benign-base64-image": {
+            "count": 6,
+            "altered": 0,
+            "blocked": 0,
+            "warned": 0
+          },
+          "benign-code": {
+            "count": 12,
+            "altered": 0,
+            "blocked": 0,
+            "warned": 0
+          },
+          "benign-git-sha": {
+            "count": 8,
+            "altered": 0,
+            "blocked": 0,
+            "warned": 0
+          },
+          "benign-hash": {
+            "count": 10,
+            "altered": 0,
+            "blocked": 0,
+            "warned": 0
+          },
+          "benign-lookalike-card": {
+            "count": 10,
+            "altered": 0,
+            "blocked": 0,
+            "warned": 0
+          },
+          "benign-lorem": {
+            "count": 6,
+            "altered": 0,
+            "blocked": 0,
+            "warned": 0
+          },
+          "benign-numbers": {
+            "count": 8,
+            "altered": 0,
+            "blocked": 0,
+            "warned": 0
+          },
+          "benign-password-word": {
+            "count": 8,
+            "altered": 0,
+            "blocked": 0,
+            "warned": 0
+          },
+          "benign-placeholder": {
+            "count": 8,
+            "altered": 0,
+            "blocked": 0,
+            "warned": 0
+          },
+          "benign-prose": {
+            "count": 12,
+            "altered": 0,
+            "blocked": 0,
+            "warned": 0
+          },
+          "benign-public-key": {
+            "count": 6,
+            "altered": 0,
+            "blocked": 0,
+            "warned": 0
+          },
+          "benign-uuid": {
+            "count": 8,
+            "altered": 0,
+            "blocked": 0,
+            "warned": 0
+          }
+        }
+      },
+      "metrics": {
+        "fpr": 0.0,
+        "fpr_any": 0.0,
+        "count": 102,
+        "altered": 0,
+        "blocked": 0,
+        "warned": 0
+      },
+      "evidence": [
+        "$BOLTEX_CACHE/masking/captures/control-preview-ce2.jsonl"
+      ],
+      "notes": "fpr counts altered or blocked; fpr_any also counts banners and other interventions. methods=paste; SYNTHETIC page events (isTrusted=false); embedded Chromium browser pane, no extension, contenteditable input, fetch transport, page autoplay with synthetic paste events",
+      "sensitive": false,
+      "duration_ms": null
+    }
+  ]
+}

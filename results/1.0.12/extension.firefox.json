@@ -1,0 +1,314 @@
+{
+  "schema": "boltex-gate/result@1",
+  "suite": "extension",
+  "version": "1.0.12",
+  "platform": "firefox",
+  "started_at": "2026-12-27T17:51:12Z",
+  "finished_at": "2026-12-27T17:51:12Z",
+  "duration_s": 0.0,
+  "gate_commit": "d25f0722f5e59dc50292d1ce27f4cda9dd91fb83",
+  "runner": {
+    "os": "linux",
+    "os_release": "7.0.0-1018-aws",
+    "arch": "x86_64",
+    "ci": true,
+    "runner_name": "GitHub Actions 1000001338",
+    "run_url": "https://github.com/rishi-sangare/boltex-release-gate/actions/runs/52147518665"
+  },
+  "summary": {
+    "pass": 5,
+    "fail": 0,
+    "warn": 2,
+    "skip": 0,
+    "manual": 0,
+    "error": 0
+  },
+  "checks": [
+    {
+      "id": "extension.load.firefox",
+      "title": "Firefox add-on installs, its pages are served, no uncaught errors in 10 s",
+      "status": "warn",
+      "asset": "bolt-firefox-1.0.95.xpi",
+      "expected": {
+        "addon_id": "bolt@sparcle.app",
+        "uncaught_errors": 0
+      },
+      "actual": {
+        "pairing": "unpaired",
+        "addon_id": "bolt@sparcle.app",
+        "manifest_version": "1.0.95",
+        "browser_mode": "headless",
+        "installed_from": "the shipped .xpi, as a temporary add-on (RDP installTemporaryAddon)",
+        "background_console": "not attached",
+        "options_page_served": true,
+        "options_text_chars": 986,
+        "problem": null,
+        "extension_tabs_open_after_install": [],
+        "uncaught": []
+      },
+      "metrics": {
+        "install_ms": 5930,
+        "uncaught_errors": 0,
+        "console_errors": 0,
+        "console_messages": 0
+      },
+      "evidence": [
+        "extension/test-results/gate/1.0.12/load-firefox/console.json (local, not committed)"
+      ],
+      "notes": "[unpaired] Playwright Firefox 146 in headless; add-on installed over Firefox's remote debugging protocol on 127.0.0.1. Background console not attached (uncaught errors there are counted only when attached). A temporary add-on skips signature checks, so this does not test the Mozilla signature; that is the integrity suite's job.",
+      "sensitive": false,
+      "duration_ms": 18929
+    },
+    {
+      "id": "extension.newtab.firefox",
+      "title": "Extension New Tab paints in Firefox (median of 5 cold opens)",
+      "status": "pass",
+      "asset": "bolt-firefox-1.0.95.xpi",
+      "expected": {
+        "overrides_newtab": "newtab.html",
+        "paints": true
+      },
+      "actual": {
+        "pairing": "unpaired",
+        "browser_mode": "headless",
+        "offline": false,
+        "opened_via": "the browser's own open-tab command (BrowserCommands.openTab) through the parent process",
+        "newtab_is_extension_runs": "5/5",
+        "harness_failed_runs": 0,
+        "newtab_page": "newtab.html",
+        "backdrop_runs": "5/5",
+        "launcher_input_visible_runs": "0/5",
+        "visible_text_first_run": "17:49 | Sun, December 27 | Reconnecting to Boltex...",
+        "problems": [],
+        "uncaught_errors": 0
+      },
+      "metrics": {
+        "runs": 5,
+        "newtab_first_paint_ms_median": null,
+        "newtab_fcp_ms_median": 1573,
+        "newtab_dom_content_loaded_ms_median": 79,
+        "newtab_load_ms_median": 86,
+        "newtab_tab_found_ms_median": 194
+      },
+      "evidence": [
+        "results/1.0.12/extension-screens/firefox-newtab.png",
+        "extension/test-results/gate/1.0.12/newtab-firefox/samples.json (local, not committed)"
+      ],
+      "notes": "[unpaired] Each run: fresh profile, add-on installed, 1 s wait, open a new tab with the browser's own command, read the page 6 s later. Times are from the new tab document clock (0 = navigation start). Frame-by-frame timing (backdrop on frame 1) is Chrome-only: scripts cannot be injected into Firefox extension pages before they load. ",
+      "sensitive": false,
+      "duration_ms": 47858
+    },
+    {
+      "id": "extension.newtab.offline.firefox",
+      "title": "Extension New Tab paints in Firefox with the network offline (median of 5 cold opens)",
+      "status": "pass",
+      "asset": "bolt-firefox-1.0.95.xpi",
+      "expected": {
+        "overrides_newtab": "newtab.html",
+        "paints": true
+      },
+      "actual": {
+        "pairing": "unpaired",
+        "browser_mode": "headless",
+        "offline": true,
+        "opened_via": "the browser's own open-tab command (BrowserCommands.openTab) through the parent process",
+        "newtab_is_extension_runs": "5/5",
+        "harness_failed_runs": 0,
+        "newtab_page": "newtab.html",
+        "backdrop_runs": "5/5",
+        "launcher_input_visible_runs": "0/5",
+        "visible_text_first_run": "17:50 | Sun, December 27 | Reconnecting to Boltex...",
+        "problems": [],
+        "uncaught_errors": 0
+      },
+      "metrics": {
+        "runs": 5,
+        "newtab_first_paint_ms_median": null,
+        "newtab_fcp_ms_median": 1574,
+        "newtab_dom_content_loaded_ms_median": 76,
+        "newtab_load_ms_median": 80,
+        "newtab_tab_found_ms_median": 186
+      },
+      "evidence": [
+        "results/1.0.12/extension-screens/firefox-newtab-offline.png",
+        "extension/test-results/gate/1.0.12/newtab-firefox/samples-offline.json (local, not committed)"
+      ],
+      "notes": "[unpaired] Each run: fresh profile, add-on installed, 1 s wait, open a new tab with the browser's own command, read the page 6 s later. Times are from the new tab document clock (0 = navigation start). Frame-by-frame timing (backdrop on frame 1) is Chrome-only: scripts cannot be injected into Firefox extension pages before they load. Offline = context.setOffline(true).",
+      "sensitive": false,
+      "duration_ms": 47970
+    },
+    {
+      "id": "extension.options.firefox",
+      "title": "options page opens and renders without uncaught errors (Firefox)",
+      "status": "pass",
+      "asset": "bolt-firefox-1.0.95.xpi",
+      "expected": {
+        "renders": true,
+        "uncaught_errors": 0
+      },
+      "actual": {
+        "pairing": "unpaired",
+        "page": "options.html",
+        "reached_via": "manifest options_ui.page (open_in_tab)",
+        "browser_mode": "headless",
+        "title": "Boltex Extension Settings",
+        "text_chars": 986,
+        "text_excerpt": "Boltex Settings | Configure how Boltex connects and opens. Changes save automatically. | Saved | Connection | ALWAYS ON | Boltex URL | Test | Cannot reach server over HTTPS | Boltex is not running. Masking and DLP are paused until you open Boltex. | Pair this extension | OR | Paste & pair | Default: localhost:13018. If you omit the scheme, Boltex uses https://. Plaintext http:// on loopback is only used automatically after pairing pins Boltex's cryptographic identity. | Launch Mode",
+        "headings": [
+          "Boltex Settings"
+        ],
+        "buttons": [
+          "Test",
+          "Pair this extension",
+          "Paste & pair",
+          "Sign in this browser",
+          "Re-pair",
+          "Unpair",
+          "Cancel",
+          "Unpair"
+        ],
+        "uncaught": [],
+        "problem": null
+      },
+      "metrics": {
+        "text_chars": 986,
+        "uncaught_errors": 0,
+        "console_errors": 0
+      },
+      "evidence": [
+        "results/1.0.12/extension-screens/firefox-options.png"
+      ],
+      "notes": "[unpaired] Reached via manifest options_ui.page (open_in_tab). What an unpaired user sees: Boltex Settings | Configure how Boltex connects and opens. Changes save automatically. | Saved | Connection | ALWAYS ON | Boltex URL | Test | Cannot reach server over HTTPS",
+      "sensitive": false,
+      "duration_ms": 14479
+    },
+    {
+      "id": "extension.sidepanel.firefox",
+      "title": "sidepanel page opens and renders without uncaught errors (Firefox)",
+      "status": "pass",
+      "asset": "bolt-firefox-1.0.95.xpi",
+      "expected": {
+        "renders": true,
+        "uncaught_errors": 0
+      },
+      "actual": {
+        "pairing": "unpaired",
+        "page": "sidepanel.html",
+        "reached_via": "manifest sidebar_action.default_panel, opened as a tab",
+        "browser_mode": "headless",
+        "title": "Boltex Sidebar",
+        "text_chars": 143,
+        "text_excerpt": "Can't connect to Boltex | Make sure the Boltex desktop app is running or check your connection settings. | https://localhost:13018 | Retry | Settings",
+        "headings": [
+          "Can't connect to Boltex"
+        ],
+        "buttons": [
+          "Retry",
+          "Settings"
+        ],
+        "uncaught": [],
+        "problem": null
+      },
+      "metrics": {
+        "text_chars": 143,
+        "uncaught_errors": 0,
+        "console_errors": 0
+      },
+      "evidence": [
+        "results/1.0.12/extension-screens/firefox-sidepanel.png"
+      ],
+      "notes": "[unpaired] Reached via manifest sidebar_action.default_panel, opened as a tab. What an unpaired user sees: Can't connect to Boltex | Make sure the Boltex desktop app is running or check your connection settings. | https://localhost:13018 | Retry | Settings",
+      "sensitive": false,
+      "duration_ms": 14479
+    },
+    {
+      "id": "extension.popup.firefox",
+      "title": "popup page opens and renders without uncaught errors (Firefox)",
+      "status": "pass",
+      "asset": "bolt-firefox-1.0.95.xpi",
+      "expected": {
+        "renders": true,
+        "uncaught_errors": 0
+      },
+      "actual": {
+        "pairing": "unpaired",
+        "page": "popup.html",
+        "reached_via": "popup.html in the package, not wired to the toolbar action; opened by URL",
+        "browser_mode": "headless",
+        "title": "Boltex",
+        "text_chars": 142,
+        "text_excerpt": "Boltex | Boltex is not responding | Reload the extension or restart the browser, then try again. | + Add | Generate | Open Boltex | Copy connection report",
+        "headings": [],
+        "buttons": [
+          "+ Add",
+          "Generate",
+          "Open Boltex",
+          "Copy connection report"
+        ],
+        "uncaught": [],
+        "problem": null
+      },
+      "metrics": {
+        "text_chars": 142,
+        "uncaught_errors": 0,
+        "console_errors": 0
+      },
+      "evidence": [
+        "results/1.0.12/extension-screens/firefox-popup.png"
+      ],
+      "notes": "[unpaired] Reached via popup.html in the package, not wired to the toolbar action; opened by URL. What an unpaired user sees: Boltex | Boltex is not responding | Reload the extension or restart the browser, then try again. | + Add | Generate | Open Boltex | Copy connection report",
+      "sensitive": false,
+      "duration_ms": 14479
+    },
+    {
+      "id": "extension.newtab.vs-previous.firefox",
+      "title": "New tab timing compared with 1.0.11 (same suite, same machine type)",
+      "status": "warn",
+      "asset": null,
+      "expected": "not slower than the previous release",
+      "actual": {
+        "pairing": "unpaired",
+        "metrics": {
+          "newtab_fcp_ms_median": {
+            "1.0.11": 129,
+            "1.0.12": 1573
+          },
+          "newtab_text_opaque_ms_median": {
+            "1.0.11": null,
+            "1.0.12": null
+          },
+          "newtab_first_paint_ms_median": {
+            "1.0.11": null,
+            "1.0.12": null
+          },
+          "newtab_load_wall_ms_median": {
+            "1.0.11": null,
+            "1.0.12": null
+          }
+        },
+        "on_screen": {
+          "1.0.11": "Loading Boltex...",
+          "1.0.12": "17:49 | Sun, December 27 | Reconnecting to Boltex..."
+        },
+        "previous_runner": "GitHub Actions 1000001304"
+      },
+      "metrics": {
+        "newtab_fcp_ms_median_prev": 129,
+        "newtab_fcp_ms_median": 1573,
+        "newtab_text_opaque_ms_median_prev": null,
+        "newtab_text_opaque_ms_median": null,
+        "newtab_first_paint_ms_median_prev": null,
+        "newtab_first_paint_ms_median": null,
+        "newtab_load_wall_ms_median_prev": null,
+        "newtab_load_wall_ms_median": null
+      },
+      "evidence": [
+        "results/1.0.11/extension.firefox.json",
+        "results/1.0.12/extension.firefox.json"
+      ],
+      "notes": "[unpaired] slower than the previous release: newtab_fcp_ms_median 129 -> 1573. Compare with what each new tab shows (on_screen): the pages differ, so a later first visible text can mean different content, not a slower page. Only meaningful when both runs came from the same kind of machine.",
+      "sensitive": false,
+      "duration_ms": null
+    }
+  ]
+}

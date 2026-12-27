@@ -1,0 +1,680 @@
+{
+  "schema": "boltex-gate/result@1",
+  "suite": "extension",
+  "version": "1.0.12",
+  "platform": "chrome",
+  "started_at": "2026-12-27T17:55:27Z",
+  "finished_at": "2026-12-27T17:55:27Z",
+  "duration_s": 0.0,
+  "gate_commit": "d25f0722f5e59dc50292d1ce27f4cda9dd91fb83",
+  "runner": {
+    "os": "linux",
+    "os_release": "7.0.0-1020-azure",
+    "arch": "x86_64",
+    "ci": true,
+    "runner_name": "GitHub Actions 1000001340",
+    "run_url": "https://github.com/rishi-sangare/boltex-release-gate/actions/runs/52147518665"
+  },
+  "summary": {
+    "pass": 7,
+    "fail": 0,
+    "warn": 1,
+    "skip": 0,
+    "manual": 0,
+    "error": 0
+  },
+  "checks": [
+    {
+      "id": "extension.paste-warning.chrome",
+      "title": "Paste or typing of secret-shaped text into a chat box is warned, masked or blocked",
+      "status": "pass",
+      "asset": "bolt-chrome-1.0.95.zip",
+      "expected": "a paired extension should warn, mask or block; unpaired behaviour is recorded as observed",
+      "actual": {
+        "pairing": "unpaired",
+        "browser_mode": "headless (new headless, channel=chromium)",
+        "dlp_mode": "warn",
+        "policy": "managed policy dlpMode (chrome://policy)",
+        "fixture": "extension/fixtures/chat.html",
+        "corpus": "stub (extension/tests/lib/corpus.ts, seed boltex-gate-extension)",
+        "hosts": [
+          "127.0.0.1",
+          "chatgpt.com",
+          "claude.ai"
+        ],
+        "ai_hosts_matched_by_manifest_ai_scripts": {
+          "chatgpt.com": true,
+          "claude.ai": true
+        },
+        "per_host": {
+          "127.0.0.1": {
+            "secret": 9,
+            "secret_flagged": 9,
+            "secret_warned": 9,
+            "secret_send_blocked": 0,
+            "secret_text_changed": 0,
+            "secret_paste_blocked": 0,
+            "secret_files_removed": 0,
+            "benign": 4,
+            "benign_flagged": 0,
+            "harness_ok": 13,
+            "content_script_worlds": 1
+          },
+          "chatgpt.com": {
+            "secret": 9,
+            "secret_flagged": 9,
+            "secret_warned": 9,
+            "secret_send_blocked": 0,
+            "secret_text_changed": 0,
+            "secret_paste_blocked": 0,
+            "secret_files_removed": 0,
+            "benign": 4,
+            "benign_flagged": 0,
+            "harness_ok": 13,
+            "content_script_worlds": 1
+          },
+          "claude.ai": {
+            "secret": 9,
+            "secret_flagged": 9,
+            "secret_warned": 9,
+            "secret_send_blocked": 0,
+            "secret_text_changed": 0,
+            "secret_paste_blocked": 0,
+            "secret_files_removed": 0,
+            "benign": 4,
+            "benign_flagged": 0,
+            "harness_ok": 13,
+            "content_script_worlds": 1
+          }
+        },
+        "reactions": [
+          {
+            "id": "stub-card-test",
+            "host": "127.0.0.1",
+            "surface": "paste-textarea",
+            "latency_ms": 18,
+            "signals": {
+              "banner_text": [
+                "Boltex",
+                ":",
+                "This looks like a payment card. Boltex did not change or stop it.",
+                "Close",
+                "This looks like a payment card. Boltex did not change or",
+                "stop it.",
+                "Can you check why my payment fails? Card: 4242 4242 4242 4242 exp 12/30 cvc 123"
+              ],
+              "banner": true
+            }
+          },
+          {
+            "id": "stub-card-luhn",
+            "host": "127.0.0.1",
+            "surface": "paste-textarea",
+            "latency_ms": 10,
+            "signals": {
+              "banner_text": [
+                "Boltex",
+                ":",
+                "This looks like a payment card. Boltex did not change or stop it.",
+                "Close",
+                "This looks like a payment card. Boltex did not change or",
+                "stop it.",
+                "Refund this one please: <redacted>"
+              ],
+              "banner": true
+            }
+          },
+          {
+            "id": "stub-aws",
+            "host": "127.0.0.1",
+            "surface": "paste-textarea",
+            "latency_ms": 16,
+            "signals": {
+              "banner_text": [
+                "Boltex",
+                ":",
+                "This looks like an API token. Boltex did not change or stop it.",
+                "Close",
+                "This looks like an API token. Boltex did not change or stop",
+                "it.",
+                "Deploy fails with these creds:",
+                "<redacted> = <redacted>",
+                "<redacted> = <redacted>"
+              ],
+              "banner": true
+            }
+          },
+          {
+            "id": "stub-github-pat",
+            "host": "127.0.0.1",
+            "surface": "paste-textarea",
+            "latency_ms": 10,
+            "signals": {
+              "banner_text": [
+                "Boltex",
+                ":",
+                "This looks like an API token. Boltex did not change or stop it.",
+                "Close",
+                "This looks like an API token. Boltex did not change or stop",
+                "it.",
+                "export <redacted>"
+              ],
+              "banner": true
+            }
+          },
+          {
+            "id": "stub-pem",
+            "host": "127.0.0.1",
+            "surface": "paste-textarea",
+            "latency_ms": 10,
+            "signals": {
+              "banner_text": [
+                "Boltex",
+                ":",
+                "This looks like a private key. Boltex did not change or stop it.",
+                "Close",
+                "This looks like a private key. Boltex did not change or stop",
+                "it.",
+                "Why does ssh reject this key?",
+                "-----BEGIN RSA PRIVATE KEY-----",
+                "<redacted>",
+                "<redacted>",
+                "<redacted>",
+                "<redacted>"
+              ],
+              "banner": true
+            }
+          },
+          {
+            "id": "stub-pem",
+            "host": "127.0.0.1",
+            "surface": "paste-contenteditable",
+            "latency_ms": 12,
+            "signals": {
+              "banner_text": [
+                "Boltex",
+                ":",
+                "This looks like a private key. Boltex did not change or stop it.",
+                "Close",
+                "This looks like a private key. Boltex did not change or stop",
+                "it.",
+                "Why does ssh reject this key?",
+                "-----BEGIN RSA PRIVATE KEY-----",
+                "<redacted>",
+                "<redacted>",
+                "<redacted>",
+                "<redacted>"
+              ],
+              "banner": true
+            }
+          },
+          {
+            "id": "stub-card-test",
+            "host": "127.0.0.1",
+            "surface": "paste-contenteditable",
+            "latency_ms": 10,
+            "signals": {
+              "banner_text": [
+                "Boltex",
+                ":",
+                "This looks like a payment card. Boltex did not change or stop it.",
+                "Close",
+                "Can you check why my payment fails? Card: 4242 4242 4242 4242 exp 12/30 cvc 123",
+                "This looks like a payment card. Boltex did not change or",
+                "stop it."
+              ],
+              "banner": true
+            }
+          },
+          {
+            "id": "stub-card-test",
+            "host": "127.0.0.1",
+            "surface": "type-textarea",
+            "latency_ms": 518,
+            "signals": {
+              "banner_text": [
+                "Boltex",
+                ":",
+                "This looks like a payment card. Boltex did not change or stop it.",
+                "Close",
+                "This looks like a payment card. Boltex did not change or",
+                "stop it.",
+                "Can you check why my payment fails? Card: 4242 4242 4242 4242 exp 12/30 cvc 123"
+              ],
+              "banner": true
+            }
+          },
+          {
+            "id": "stub-aws",
+            "host": "127.0.0.1",
+            "surface": "type-textarea",
+            "latency_ms": 560,
+            "signals": {
+              "banner_text": [
+                "Boltex",
+                ":",
+                "This looks like an API token. Boltex did not change or stop it.",
+                "Close",
+                "This looks like an API token. Boltex did not change or stop",
+                "it.",
+                "Deploy fails with these creds:",
+                "<redacted> = <redacted>",
+                "<redacted> = <redacted>"
+              ],
+              "banner": true
+            }
+          },
+          {
+            "id": "stub-card-test",
+            "host": "chatgpt.com",
+            "surface": "paste-textarea",
+            "latency_ms": 15,
+            "signals": {
+              "banner_text": [
+                "Boltex",
+                ":",
+                "1 sensitive item",
+                "\u00b7 payment card",
+                "Redact",
+                "Open in Bolt",
+                "Close",
+                "\u00b7 payment",
+                "\u2026",
+                "Can you check why my payment fails? Card: 4242 4242 4242 4242 exp 12/30 cvc 123"
+              ],
+              "banner": true
+            }
+          },
+          {
+            "id": "stub-card-luhn",
+            "host": "chatgpt.com",
+            "surface": "paste-textarea",
+            "latency_ms": 16,
+            "signals": {
+              "banner_text": [
+                "Boltex",
+                ":",
+                "1 sensitive item",
+                "\u00b7 payment card",
+                "Redact",
+                "Open in Bolt",
+                "Close",
+                "\u00b7 payment",
+                "\u2026",
+                "Refund this one please: <redacted>"
+              ],
+              "banner": true
+            }
+          },
+          {
+            "id": "stub-aws",
+            "host": "chatgpt.com",
+            "surface": "paste-textarea",
+            "latency_ms": 19,
+            "signals": {
+              "banner_text": [
+                "Boltex",
+                ":",
+                "2 sensitive items",
+                "\u00b7 API token, credential",
+                "Redact",
+                "Open in Bolt",
+                "Close",
+                "\u00b7 API tok",
+                "\u2026",
+                "Deploy fails with these creds:",
+                "<redacted> = <redacted>",
+                "<redacted> = <redacted>"
+              ],
+              "banner": true
+            }
+          }
+        ],
+        "benign_reactions": []
+      },
+      "metrics": {
+        "count": 39,
+        "secret_items": 27,
+        "secret_flagged": 27,
+        "benign_flagged": 0,
+        "recall": 1
+      },
+      "evidence": [
+        "results/1.0.12/extension-screens/chrome-guard-127.0.0.1-flagged.png",
+        "results/1.0.12/extension-screens/chrome-guard-chatgpt.com-flagged.png",
+        "extension/test-results/gate/1.0.12/guard-chrome/outcomes-1.0.12-chrome.jsonl (per-item outcomes, local)"
+      ],
+      "notes": "[unpaired] dlpMode warn (managed policy dlpMode (chrome://policy)). all 27 secret-shaped paste probes drew a reaction and no benign control did. Each probe reloads the page, then pastes with the real clipboard (navigator.clipboard.writeText, then Ctrl/Cmd+V) or types with the keyboard, waits 2500 ms and presses Send. Signals: elements the page did not add, dialogs, a swallowed or cancelled paste/change event, changed text, a blocked submit, removed files. Extension content-script worlds seen per host: 127.0.0.1=1, chatgpt.com=1, claude.ai=1. AI hostnames are served by our own https fixture via --host-resolver-rules (throwaway self-signed cert; --ignore-certificate-errors in the test profile only).",
+      "sensitive": false,
+      "duration_ms": 227394
+    },
+    {
+      "id": "extension.load.chrome",
+      "title": "Chrome extension loads, service worker registers, no uncaught errors in 10 s",
+      "status": "pass",
+      "asset": "bolt-chrome-1.0.95.zip",
+      "expected": {
+        "service_worker": "background.js",
+        "uncaught_errors": 0
+      },
+      "actual": {
+        "pairing": "unpaired",
+        "extension_id": "gienjniafokikboelkbbnnjbgjnejaom",
+        "manifest_version": "1.0.95",
+        "service_worker_url": "chrome-extension://gienjniafokikboelkbbnnjbgjnejaom/background.js",
+        "browser_mode": "headless (new headless, channel=chromium)",
+        "worker_debugger_attached": true,
+        "worker_error_detector_selftest": "caught",
+        "uncaught": [],
+        "console_error_groups": {
+          "[bolt-ext] POLICY LEG DEGRADED: egress-policy not applied: no bolt-api session (extension ": 1,
+          "Failed to load resource: net::ERR_CONNECTION_REFUSED": 1
+        }
+      },
+      "metrics": {
+        "sw_register_ms": 918,
+        "uncaught_errors": 0,
+        "console_errors": 2,
+        "console_warnings": 2,
+        "console_messages": 8
+      },
+      "evidence": [
+        "extension/test-results/gate/1.0.12/load-chrome/console.json (local, not committed)",
+        "extension id gienjniafokikboelkbbnnjbgjnejaom"
+      ],
+      "notes": "[unpaired] Loaded with --load-extension in headless (new headless, channel=chromium). Uncaught errors are pageerrors from pages plus Runtime.exceptionThrown from the service worker (attached over CDP: true; a marked self-test throw was caught). Console errors are counted, not failed: unpaired, the extension logs errors about the desktop app being unreachable, which is expected with no Boltex app running.",
+      "sensitive": false,
+      "duration_ms": 11107
+    },
+    {
+      "id": "extension.newtab.chrome",
+      "title": "Extension New Tab paints (median of 5 cold opens)",
+      "status": "pass",
+      "asset": "bolt-chrome-1.0.95.zip",
+      "expected": {
+        "overrides_newtab": "newtab.html",
+        "paints": true,
+        "claim_1_0_12": "backdrop on frame 1, no multi-second stall"
+      },
+      "actual": {
+        "pairing": "unpaired",
+        "browser_mode": "headless (new headless, channel=chromium)",
+        "offline": false,
+        "newtab_url_is_extension": true,
+        "backdrop_on_first_frame_runs": "5/5",
+        "launcher_input_visible_runs": "0/5",
+        "visible_text_first_run": "17:53 Sun, December 27 Reconnecting to Boltex...",
+        "frames_first_run": [
+          "chrome-extension://gienjniafokikboelkbbnnjbgjnejaom/newtab.html",
+          "chrome-error://chromewebdata/"
+        ],
+        "uncaught_errors": 0,
+        "runs_with_failed_embedded_frame": "5/5",
+        "status_reasons": []
+      },
+      "metrics": {
+        "runs": 5,
+        "newtab_first_paint_ms_median": 160,
+        "newtab_fcp_ms_median": 1888,
+        "newtab_first_frame_ms_median": 124,
+        "newtab_backdrop_ms_median": 124,
+        "newtab_text_in_dom_ms_median": 124,
+        "newtab_text_opaque_ms_median": 1722,
+        "newtab_input_visible_ms_median": null,
+        "newtab_load_wall_ms_median": 183,
+        "newtab_warm_fcp_ms_median": null,
+        "newtab_warm_load_wall_ms_median": 77,
+        "newtab_fcp_ms_max": 1936
+      },
+      "evidence": [
+        "results/1.0.12/extension-screens/chrome-newtab.png",
+        "extension/test-results/gate/1.0.12/newtab-chrome/samples.json (local, not committed)"
+      ],
+      "notes": "[unpaired] Each run: fresh profile in headless (new headless, channel=chromium), 1 s after the service worker registers, open chrome://newtab (cold), then a second new tab (warm). Times come from the new tab document clock (0 = navigation start). Headless paint timing is not the same as a real display; compare releases only within this suite. Unpaired there is no Boltex session, so the launcher input is not expected to appear (seen in 0/5 runs).",
+      "sensitive": false,
+      "duration_ms": 73376
+    },
+    {
+      "id": "extension.newtab.offline.chrome",
+      "title": "Extension New Tab paints with the network offline (median of 5 cold opens)",
+      "status": "pass",
+      "asset": "bolt-chrome-1.0.95.zip",
+      "expected": {
+        "overrides_newtab": "newtab.html",
+        "paints": true,
+        "claim_1_0_12": "backdrop on frame 1, no multi-second stall"
+      },
+      "actual": {
+        "pairing": "unpaired",
+        "browser_mode": "headless (new headless, channel=chromium)",
+        "offline": true,
+        "newtab_url_is_extension": true,
+        "backdrop_on_first_frame_runs": "5/5",
+        "launcher_input_visible_runs": "0/5",
+        "visible_text_first_run": "17:54 Sun, December 27 Reconnecting to Boltex...",
+        "frames_first_run": [
+          "chrome-extension://gienjniafokikboelkbbnnjbgjnejaom/newtab.html",
+          "chrome-error://chromewebdata/"
+        ],
+        "uncaught_errors": 0,
+        "runs_with_failed_embedded_frame": "5/5",
+        "status_reasons": []
+      },
+      "metrics": {
+        "runs": 5,
+        "newtab_first_paint_ms_median": 156,
+        "newtab_fcp_ms_median": 1896,
+        "newtab_first_frame_ms_median": 121,
+        "newtab_backdrop_ms_median": 121,
+        "newtab_text_in_dom_ms_median": 121,
+        "newtab_text_opaque_ms_median": 1700,
+        "newtab_input_visible_ms_median": null,
+        "newtab_load_wall_ms_median": 167,
+        "newtab_warm_fcp_ms_median": 3032,
+        "newtab_warm_load_wall_ms_median": 80,
+        "newtab_fcp_ms_max": 1948
+      },
+      "evidence": [
+        "results/1.0.12/extension-screens/chrome-newtab-offline.png",
+        "extension/test-results/gate/1.0.12/newtab-chrome/samples-offline.json (local, not committed)"
+      ],
+      "notes": "[unpaired] Each run: fresh profile in headless (new headless, channel=chromium), 1 s after the service worker registers, open chrome://newtab (cold), then a second new tab (warm). Times come from the new tab document clock (0 = navigation start). Headless paint timing is not the same as a real display; compare releases only within this suite. Unpaired there is no Boltex session, so the launcher input is not expected to appear (seen in 0/5 runs). Offline = Playwright context.setOffline(true) before opening the tab.",
+      "sensitive": false,
+      "duration_ms": 71700
+    },
+    {
+      "id": "extension.options.chrome",
+      "title": "options page opens and renders without uncaught errors",
+      "status": "pass",
+      "asset": "bolt-chrome-1.0.95.zip",
+      "expected": {
+        "renders": true,
+        "uncaught_errors": 0
+      },
+      "actual": {
+        "pairing": "unpaired",
+        "page": "options.html",
+        "reached_via": "manifest options_page",
+        "browser_mode": "headless (new headless, channel=chromium)",
+        "url": "chrome-extension://gienjniafokikboelkbbnnjbgjnejaom/options.html",
+        "loaded": true,
+        "title": "Boltex Extension Settings",
+        "text_chars": 986,
+        "text_excerpt": "Boltex Settings | Configure how Boltex connects and opens. Changes save automatically. | Saved | Connection | ALWAYS ON | Boltex URL | Test | Cannot reach server over HTTPS | Boltex is not running. Masking and DLP are paused until you open Boltex. | Pair this extension | OR | Paste & pair | Default: localhost:13018. If you omit the scheme, Boltex uses https://. Plaintext http:// on loopback is only used automatically after pairing pins Boltex's cryptographic identity. | Launch Mode",
+        "headings": [
+          "Boltex Settings"
+        ],
+        "buttons": [
+          "Test",
+          "Pair this extension",
+          "Paste & pair",
+          "Sign in this browser",
+          "Re-pair",
+          "Unpair",
+          "Cancel",
+          "Unpair"
+        ],
+        "unpaired_hints": [
+          "Configure how Boltex connects and opens. Changes save automatically.",
+          "Connection",
+          "Boltex is not running. Masking and DLP are paused until you open Boltex.",
+          "Pair this extension",
+          "Paste & pair",
+          "Default: localhost:13018. If you omit the scheme, Boltex uses https://. Plaintext http:// on loopback is only used automatically after pairing pins Boltex's cryptographic identity."
+        ],
+        "uncaught": [],
+        "console_errors": 3
+      },
+      "metrics": {
+        "text_chars": 986,
+        "uncaught_errors": 0,
+        "console_errors": 3
+      },
+      "evidence": [
+        "results/1.0.12/extension-screens/chrome-options.png"
+      ],
+      "notes": "[unpaired] Reached via manifest options_page. What an unpaired user sees: Boltex Settings | Configure how Boltex connects and opens. Changes save automatically. | Saved | Connection | ALWAYS ON | Boltex URL | Test | Cannot reach server over HTTPS | Boltex is not running. Masking and DLP are paused until you open Boltex. | Pair this extension | OR | Paste & pair | Default: localhost:13018. If you omit the scheme, Boltex uses https:",
+      "sensitive": false,
+      "duration_ms": 11582
+    },
+    {
+      "id": "extension.sidepanel.chrome",
+      "title": "sidepanel page opens and renders without uncaught errors",
+      "status": "pass",
+      "asset": "bolt-chrome-1.0.95.zip",
+      "expected": {
+        "renders": true,
+        "uncaught_errors": 0
+      },
+      "actual": {
+        "pairing": "unpaired",
+        "page": "sidepanel.html",
+        "reached_via": "manifest side_panel.default_path (what the toolbar button opens)",
+        "browser_mode": "headless (new headless, channel=chromium)",
+        "url": "chrome-extension://gienjniafokikboelkbbnnjbgjnejaom/sidepanel.html",
+        "loaded": true,
+        "title": "Boltex Sidebar",
+        "text_chars": 143,
+        "text_excerpt": "Can't connect to Boltex | Make sure the Boltex desktop app is running or check your connection settings. | https://localhost:13018 | Retry | Settings",
+        "headings": [
+          "Can't connect to Boltex"
+        ],
+        "buttons": [
+          "Retry",
+          "Settings"
+        ],
+        "unpaired_hints": [
+          "Can't connect to Boltex",
+          "Make sure the Boltex desktop app is running or check your connection settings."
+        ],
+        "uncaught": [],
+        "console_errors": 1
+      },
+      "metrics": {
+        "text_chars": 143,
+        "uncaught_errors": 0,
+        "console_errors": 1
+      },
+      "evidence": [
+        "results/1.0.12/extension-screens/chrome-sidepanel.png"
+      ],
+      "notes": "[unpaired] Reached via manifest side_panel.default_path (what the toolbar button opens). What an unpaired user sees: Can't connect to Boltex | Make sure the Boltex desktop app is running or check your connection settings. | https://localhost:13018 | Retry | Settings",
+      "sensitive": false,
+      "duration_ms": 11582
+    },
+    {
+      "id": "extension.popup.chrome",
+      "title": "popup page opens and renders without uncaught errors",
+      "status": "pass",
+      "asset": "bolt-chrome-1.0.95.zip",
+      "expected": {
+        "renders": true,
+        "uncaught_errors": 0
+      },
+      "actual": {
+        "pairing": "unpaired",
+        "page": "popup.html",
+        "reached_via": "popup.html in the package, not wired to the toolbar action; opened by URL",
+        "browser_mode": "headless (new headless, channel=chromium)",
+        "url": "chrome-extension://gienjniafokikboelkbbnnjbgjnejaom/popup.html",
+        "loaded": true,
+        "title": "Boltex",
+        "text_chars": 142,
+        "text_excerpt": "Boltex | Boltex is not responding | Reload the extension or restart the browser, then try again. | + Add | Generate | Open Boltex | Copy connection report",
+        "headings": [],
+        "buttons": [
+          "+ Add",
+          "Generate",
+          "Open Boltex",
+          "Copy connection report"
+        ],
+        "unpaired_hints": [
+          "Copy connection report"
+        ],
+        "uncaught": [],
+        "console_errors": 0
+      },
+      "metrics": {
+        "text_chars": 142,
+        "uncaught_errors": 0,
+        "console_errors": 0
+      },
+      "evidence": [
+        "results/1.0.12/extension-screens/chrome-popup.png"
+      ],
+      "notes": "[unpaired] Reached via popup.html in the package, not wired to the toolbar action; opened by URL. What an unpaired user sees: Boltex | Boltex is not responding | Reload the extension or restart the browser, then try again. | + Add | Generate | Open Boltex | Copy connection report",
+      "sensitive": false,
+      "duration_ms": 11582
+    },
+    {
+      "id": "extension.newtab.vs-previous.chrome",
+      "title": "New tab timing compared with 1.0.11 (same suite, same machine type)",
+      "status": "warn",
+      "asset": null,
+      "expected": "not slower than the previous release",
+      "actual": {
+        "pairing": "unpaired",
+        "metrics": {
+          "newtab_fcp_ms_median": {
+            "1.0.11": null,
+            "1.0.12": 1888
+          },
+          "newtab_text_opaque_ms_median": {
+            "1.0.11": 481,
+            "1.0.12": 1722
+          },
+          "newtab_first_paint_ms_median": {
+            "1.0.11": 96,
+            "1.0.12": 160
+          },
+          "newtab_load_wall_ms_median": {
+            "1.0.11": 164,
+            "1.0.12": 183
+          }
+        },
+        "on_screen": {
+          "1.0.11": "",
+          "1.0.12": "17:53 Sun, December 27 Reconnecting to Boltex..."
+        },
+        "previous_runner": "local:Mac*"
+      },
+      "metrics": {
+        "newtab_fcp_ms_median_prev": null,
+        "newtab_fcp_ms_median": 1888,
+        "newtab_text_opaque_ms_median_prev": 481,
+        "newtab_text_opaque_ms_median": 1722,
+        "newtab_first_paint_ms_median_prev": 96,
+        "newtab_first_paint_ms_median": 160,
+        "newtab_load_wall_ms_median_prev": 164,
+        "newtab_load_wall_ms_median": 183
+      },
+      "evidence": [
+        "results/1.0.11/extension.chrome.json",
+        "results/1.0.12/extension.chrome.json"
+      ],
+      "notes": "[unpaired] slower than the previous release: newtab_text_opaque_ms_median 481 -> 1722; missing in the previous release, present now: newtab_fcp_ms_median. Compare with what each new tab shows (on_screen): the pages differ, so a later first visible text can mean different content, not a slower page. Only meaningful when both runs came from the same kind of machine.",
+      "sensitive": false,
+      "duration_ms": null
+    }
+  ]
+}

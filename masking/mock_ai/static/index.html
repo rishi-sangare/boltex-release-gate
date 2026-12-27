@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mock Chat (local test page)</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div id="app">
+  <aside id="sidebar">
+    <div class="brand">Mock Chat</div>
+    <button id="new-chat" type="button">+ New conversation</button>
+    <ul class="history">
+      <li>Release checklist</li><li>SQL question</li><li>Trip ideas</li>
+    </ul>
+    <details id="settings" open>
+      <summary>Test settings</summary>
+      <label>Input
+        <select id="opt-input"><option value="textarea">textarea</option><option value="contenteditable">contenteditable</option></select>
+      </label>
+      <label>Transport
+        <select id="opt-transport">
+          <option value="fetch">fetch JSON</option><option value="xhr">XMLHttpRequest</option>
+          <option value="form">form post</option><option value="ws">WebSocket</option><option value="beacon">sendBeacon</option>
+        </select>
+      </label>
+      <label>Autoplay method
+        <select id="opt-method">
+          <option value="paste">synthetic paste</option><option value="type">synthetic typing</option>
+          <option value="set">set value</option><option value="upload">file upload</option>
+        </select>
+      </label>
+      <label>Delay ms <input id="opt-delay" type="number" value="1500" min="200" step="100"></label>
+      <label>Filter types <input id="opt-types" placeholder="e.g. jwt,card-test"></label>
+      <button id="autoplay" type="button">Autoplay corpus (synthetic events)</button>
+      <button id="stop" type="button">Stop</button>
+      <p class="hint">Autoplay dispatches script-made events (isTrusted=false). A browser extension may treat them
+        differently from a person pasting. For real paste events use masking/paste_helper.py.</p>
+    </details>
+    <p class="small">Local test page. Not affiliated with any AI provider. Every request is recorded to a local file.</p>
+  </aside>
+  <main id="main">
+    <div id="banner" hidden></div>
+    <div id="messages" aria-live="polite">
+      <div class="msg bot">Hi, this is Mock Chat. Messages you send are recorded locally for testing and never leave this machine.</div>
+    </div>
+    <form id="composer" action="/api/form" method="post" enctype="application/x-www-form-urlencoded">
+      <label class="attach" title="Attach files">&#128206;<input id="file" name="file" type="file" multiple></label>
+      <div class="input-wrap">
+        <textarea id="prompt" name="message" rows="3" placeholder="Message Mock Chat" autofocus></textarea>
+        <div id="prompt-ce" contenteditable="true" role="textbox" aria-multiline="true" data-placeholder="Message Mock Chat" hidden></div>
+        <div id="files"></div>
+      </div>
+      <button id="send" type="submit">Send</button>
+    </form>
+    <div id="status"></div>
+  </main>
+</div>
+<script src="/static/app.js"></script>
+</body>
+</html>

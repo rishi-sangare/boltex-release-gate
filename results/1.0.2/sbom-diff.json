@@ -1,0 +1,128 @@
+{
+  "schema": "boltex-gate/sbom-diff@1",
+  "version": "1.0.2",
+  "previous": "1.0.1",
+  "sbom": "bolt-1.0.2.cdx.json",
+  "sbom_sha256": "2f7a20991aca1b8a14611b3706db87857fe57dc9d21cfaf859036cbf9ee6559b",
+  "previous_sbom": "bolt-1.0.1.cdx.json",
+  "counts": {
+    "components_old": 2708,
+    "components_new": 2708,
+    "packages_old": 2142,
+    "packages_new": 2142,
+    "added": 0,
+    "removed": 0,
+    "version_changed": 10,
+    "license_changed": 0
+  },
+  "ecosystems_new": {
+    "(no purl: file)": 23,
+    "(no purl: library)": 213,
+    "cargo": 1637,
+    "github": 31,
+    "golang": 1,
+    "npm": 799,
+    "pypi": 4
+  },
+  "added_by_ecosystem": {},
+  "removed_by_ecosystem": {},
+  "changed_by_ecosystem": {
+    "(no purl: library)": 8,
+    "npm": 2
+  },
+  "added": [],
+  "removed": [],
+  "version_changed": [
+    {
+      "package": "library:bolt",
+      "from": [
+        "1.0.1"
+      ],
+      "to": [
+        "1.0.2"
+      ]
+    },
+    {
+      "package": "library:bolt-admin-core",
+      "from": [
+        "1.0.1"
+      ],
+      "to": [
+        "1.0.2"
+      ]
+    },
+    {
+      "package": "library:bolt-api",
+      "from": [
+        "1.0.1"
+      ],
+      "to": [
+        "1.0.2"
+      ]
+    },
+    {
+      "package": "library:bolt-api-core",
+      "from": [
+        "1.0.1"
+      ],
+      "to": [
+        "1.0.2"
+      ]
+    },
+    {
+      "package": "library:bolt-audit-proof",
+      "from": [
+        "1.0.1"
+      ],
+      "to": [
+        "1.0.2"
+      ]
+    },
+    {
+      "package": "library:bolt-gateway-core",
+      "from": [
+        "1.0.1"
+      ],
+      "to": [
+        "1.0.2"
+      ]
+    },
+    {
+      "package": "library:bolt-mcp-import",
+      "from": [
+        "1.0.1"
+      ],
+      "to": [
+        "1.0.2"
+      ]
+    },
+    {
+      "package": "library:bolt-prompt-guard",
+      "from": [
+        "1.0.1"
+      ],
+      "to": [
+        "1.0.2"
+      ]
+    },
+    {
+      "package": "pkg:npm/bolt",
+      "from": [
+        "1.0.1"
+      ],
+      "to": [
+        "1.0.2"
+      ]
+    },
+    {
+      "package": "pkg:npm/bolt-pwa",
+      "from": [
+        "1.0.1"
+      ],
+      "to": [
+        "1.0.2"
+      ]
+    }
+  ],
+  "license_changed": []
+}

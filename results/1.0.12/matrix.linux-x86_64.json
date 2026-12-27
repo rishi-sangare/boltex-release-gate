@@ -1,0 +1,1867 @@
+{
+  "schema": "boltex-gate/result@1",
+  "suite": "matrix",
+  "version": "1.0.12",
+  "platform": "linux-x86_64",
+  "started_at": "2026-12-27T17:58:41Z",
+  "finished_at": "2026-12-27T17:58:41Z",
+  "duration_s": 0.0,
+  "gate_commit": "d25f0722f5e59dc50292d1ce27f4cda9dd91fb83",
+  "runner": {
+    "os": "linux",
+    "os_release": "7.0.0-1018-aws",
+    "arch": "x86_64",
+    "ci": true,
+    "runner_name": "GitHub Actions 1000001344",
+    "run_url": "https://github.com/rishi-sangare/boltex-release-gate/actions/runs/52147518665"
+  },
+  "summary": {
+    "pass": 23,
+    "fail": 2,
+    "warn": 5,
+    "skip": 1,
+    "manual": 2,
+    "error": 0
+  },
+  "checks": [
+    {
+      "id": "matrix.install.deb",
+      "title": "Fresh install of 1.0.11 (deb)",
+      "status": "pass",
+      "asset": "Bolt-Enterprise-1.0.11-x86_64-unknown-linux-gnu.deb",
+      "expected": {
+        "exit_code": 0,
+        "sha256_verified_before_install": true
+      },
+      "actual": {
+        "route": null,
+        "exit_code": 0,
+        "timed_out": false,
+        "sha256_source": "SHA256SUMS",
+        "sha256_ok": true,
+        "details": {
+          "rc": 0,
+          "ms": 7728,
+          "timed_out": false,
+          "log": "apt-install-previous.log",
+          "ok": true,
+          "package": "sparcle-bolt",
+          "package_file_version": "1.0.11",
+          "dpkg_status": "ii |1.0.11",
+          "step_ms": 7746
+        }
+      },
+      "metrics": {
+        "install_ms": 7728,
+        "download_ms": 3210
+      },
+      "evidence": [
+        "artifact logs-matrix-linux-x86_64: installer/apt-install-previous.log"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "matrix.upgrade.install.deb",
+      "title": "In-place upgrade 1.0.11 -> 1.0.12 (deb)",
+      "status": "pass",
+      "asset": "Bolt-Enterprise-1.0.12-x86_64-unknown-linux-gnu.deb",
+      "expected": {
+        "exit_code": 0,
+        "sha256_verified_before_install": true
+      },
+      "actual": {
+        "route": null,
+        "exit_code": 0,
+        "timed_out": false,
+        "sha256_source": "SHA256SUMS",
+        "sha256_ok": true,
+        "details": {
+          "rc": 0,
+          "ms": 4574,
+          "timed_out": false,
+          "log": "apt-install-current.log",
+          "ok": true,
+          "package": "sparcle-bolt",
+          "package_file_version": "1.0.12",
+          "dpkg_status": "ii |1.0.12",
+          "step_ms": 4595
+        }
+      },
+      "metrics": {
+        "install_ms": 4574,
+        "download_ms": 2949
+      },
+      "evidence": [
+        "artifact logs-matrix-linux-x86_64: installer/apt-install-current.log"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "matrix.cold-start.first-run.deb",
+      "title": "First launch after install (deb)",
+      "status": "pass",
+      "asset": null,
+      "expected": "a 2xx from /health or /api/health on 127.0.0.1:13018-13027 (http or https) within 300 s",
+      "actual": {
+        "ok": true,
+        "cold_start_ms": 9944,
+        "waited_ms": 9944,
+        "timeout_s": 300,
+        "health_url": "http://127.0.0.1:13018/health",
+        "health_status": 200,
+        "health_body_shape": {
+          "status": "str",
+          "version": "str",
+          "build_id": "str",
+          "environment": "str",
+          "dependencies": "dict"
+        },
+        "health_version": "1.0.11",
+        "processes_alive": 19,
+        "process_names": [
+          "WebKitNetworkProcess",
+          "WebKitWebProcess",
+          "bolt",
+          "bolt-api",
+          "postgres"
+        ],
+        "launcher_exit": null,
+        "env_mode": null,
+        "step_ms": 10073
+      },
+      "metrics": {
+        "cold_start_ms": 9944
+      },
+      "evidence": [],
+      "notes": "Measured from the launch call to the first healthy answer. First run after a fresh install: includes the app's own first-run setup.",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "matrix.cold-start.deb",
+      "title": "Launch of 1.0.12 after upgrade (deb)",
+      "status": "pass",
+      "asset": null,
+      "expected": "a 2xx from /health or /api/health on 127.0.0.1:13018-13027 (http or https) within 180 s",
+      "actual": {
+        "ok": true,
+        "cold_start_ms": 3400,
+        "waited_ms": 3400,
+        "timeout_s": 180,
+        "health_url": "http://127.0.0.1:13018/health",
+        "health_status": 200,
+        "health_body_shape": {
+          "status": "str",
+          "version": "str",
+          "build_id": "str",
+          "environment": "str",
+          "dependencies": "dict"
+        },
+        "health_version": "1.0.12",
+        "processes_alive": 21,
+        "process_names": [
+          "WebKitNetworkProcess",
+          "WebKitWebProcess",
+          "bolt",
+          "bolt-api",
+          "postgres"
+        ],
+        "launcher_exit": null,
+        "env_mode": null,
+        "step_ms": 3455
+      },
+      "metrics": {
+        "cold_start_ms": 3400
+      },
+      "evidence": [],
+      "notes": "Measured from the launch call to the first healthy answer.",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "matrix.version.previous.deb",
+      "title": "Installed N-1 reports 1.0.11 (deb)",
+      "status": "pass",
+      "asset": null,
+      "expected": "1.0.11",
+      "actual": {
+        "expected": "1.0.11",
+        "sources": {
+          "dpkg": "1.0.11",
+          "health response": "1.0.11",
+          "app --version": null
+        },
+        "agree": [
+          "dpkg",
+          "health response"
+        ],
+        "disagree": {},
+        "unreadable": [
+          "app --version"
+        ],
+        "app_version_exit_code": 0,
+        "step_ms": 138
+      },
+      "metrics": {},
+      "evidence": [],
+      "notes": "pass needs two or more sources agreeing and none disagreeing; warn means fewer than two sources could be read",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "matrix.version.deb",
+      "title": "Upgraded app reports 1.0.12 (deb)",
+      "status": "pass",
+      "asset": null,
+      "expected": "1.0.12",
+      "actual": {
+        "expected": "1.0.12",
+        "sources": {
+          "dpkg": "1.0.12",
+          "health response": "1.0.12",
+          "app --version": null
+        },
+        "agree": [
+          "dpkg",
+          "health response"
+        ],
+        "disagree": {},
+        "unreadable": [
+          "app --version"
+        ],
+        "app_version_exit_code": 0,
+        "step_ms": 91
+      },
+      "metrics": {},
+      "evidence": [],
+      "notes": "pass needs two or more sources agreeing and none disagreeing; warn means fewer than two sources could be read",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "matrix.upgrade.data-survives.deb",
+      "title": "N-1 data folder survives the upgrade (deb)",
+      "status": "pass",
+      "asset": null,
+      "expected": "data folder still there, >= 90% of non-volatile files kept, no top-level entries lost",
+      "actual": {
+        "data_dirs_before": [
+          "/home/runner/.local/share/app.sparcle.bolt.enterprise"
+        ],
+        "data_dirs_gone": [],
+        "files_before": 2838,
+        "files_after": 3352,
+        "files_kept": 2741,
+        "kept_ratio": 0.966,
+        "top_level_missing": {},
+        "sample_missing": [
+          "/home/runner/.local/share/app.sparcle.bolt.enterprise|pgdata/base/5/16463",
+          "/home/runner/.local/share/app.sparcle.bolt.enterprise|pgdata/base/5/16464",
+          "/home/runner/.local/share/app.sparcle.bolt.enterprise|pgdata/base/5/16466",
+          "/home/runner/.local/share/app.sparcle.bolt.enterprise|pgdata/base/5/16527",
+          "/home/runner/.local/share/app.sparcle.bolt.enterprise|pgdata/base/5/16536",
+          "/home/runner/.local/share/app.sparcle.bolt.enterprise|pgdata/base/5/16537",
+          "/home/runner/.local/share/app.sparcle.bolt.enterprise|pgdata/base/5/16538",
+          "/home/runner/.local/share/app.sparcle.bolt.enterprise|pgdata/base/5/16550",
+          "/home/runner/.local/share/app.sparcle.bolt.enterprise|pgdata/base/5/16551",
+          "/home/runner/.local/share/app.sparcle.bolt.enterprise|pgdata/base/5/16552",
+          "/home/runner/.local/share/app.sparcle.bolt.enterprise|pgdata/base/5/16553",
+          "/home/runner/.local/share/app.sparcle.bolt.enterprise|pgdata/base/5/16564",
+          "/home/runner/.local/share/app.sparcle.bolt.enterprise|pgdata/base/5/16565",
+          "/home/runner/.local/share/app.sparcle.bolt.enterprise|pgdata/base/5/16566",
+          "/home/runner/.local/share/app.sparcle.bolt.enterprise|pgdata/base/5/16573",
+          "/home/runner/.local/share/app.sparcle.bolt.enterprise|pgdata/base/5/16623",
+          "/home/runner/.local/share/app.sparcle.bolt.enterprise|pgdata/base/5/16624",
+          "/home/runner/.local/share/app.sparcle.bolt.enterprise|pgdata/base/5/16640",
+          "/home/runner/.local/share/app.sparcle.bolt.enterprise|pgdata/base/5/16641",
+          "/home/runner/.local/share/app.sparcle.bolt.enterprise|pgdata/base/5/16642"
+        ],
+        "step_ms": 0
+      },
+      "metrics": {},
+      "evidence": [],
+      "notes": "File inventory of the data folder after N-1's first start vs after N's start. Content seeding is manual (matrix.upgrade.user-content).",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "matrix.uninstall.deb",
+      "title": "Official uninstall route runs cleanly (deb)",
+      "status": "pass",
+      "asset": null,
+      "expected": null,
+      "actual": {
+        "route": "apt-get remove, then apt-get purge if config files remain",
+        "remove": {
+          "cmd": "sudo env DEBIAN_FRONTEND=noninteractive apt-get remove -y sparcle-bolt",
+          "rc": 0,
+          "ms": 1968,
+          "timed_out": false,
+          "log": "apt-remove.log"
+        },
+        "dpkg_status_after_remove": "",
+        "purge": {
+          "skipped": "dpkg lists no config files after remove"
+        },
+        "dpkg_status_after": "",
+        "ok": true,
+        "step_ms": 1984
+      },
+      "metrics": {},
+      "evidence": [],
+      "notes": "apt-get remove, then apt-get purge if config files remain",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "matrix.uninstall.leftovers.deb",
+      "title": "Nothing of Boltex is left after uninstall (deb)",
+      "status": "warn",
+      "asset": null,
+      "expected": "no files, units, launch agents, services, tasks, registry entries or URL handlers that were not there before the first install",
+      "actual": {
+        "leftovers": {
+          "files": [
+            {
+              "key": "/home/runner/.local/share/bolt",
+              "type": "dir",
+              "files": 1,
+              "bytes": 76,
+              "capped": false
+            },
+            {
+              "key": "/home/runner/.local/share/app.sparcle.bolt.enterprise",
+              "type": "dir",
+              "files": 3553,
+              "bytes": 136866823,
+              "capped": false
+            },
+            {
+              "key": "/home/runner/.config/app.sparcle.bolt.enterprise",
+              "type": "dir",
+              "files": 4,
+              "bytes": 2520,
+              "capped": false
+            },
+            {
+              "key": "/home/runner/.cache/bolt-api",
+              "type": "dir",
+              "files": 3,
+              "bytes": 2278,
+              "capped": false
+            },
+            {
+              "key": "/home/runner/.cache/app.sparcle.bolt.enterprise",
+              "type": "dir",
+              "files": 0,
+              "bytes": 0,
+              "capped": false
+            },
+            {
+              "key": "/home/runner/.local/share/applications/bolt-handler.desktop",
+              "type": "file",
+              "files": 1,
+              "bytes": 153
+            }
+          ],
+          "autostart": [
+            {
+              "key": "/home/runner/.config/autostart/Boltex.desktop"
+            }
+          ],
+          "url_handlers": [
+            {
+              "key": "/home/runner/.local/share/applications/bolt-handler.desktop|app.sparcle.bolt.enterprise",
+              "scheme": "app.sparcle.bolt.enterprise"
+            }
+          ]
+        },
+        "counts": {
+          "autostart": 1,
+          "files": 6,
+          "url_handlers": 1
+        },
+        "added_while_installed": {
+          "autostart": 1,
+          "files": 11,
+          "packages": 1,
+          "url_handlers": 4
+        }
+      },
+      "metrics": {
+        "count": 8
+      },
+      "evidence": [],
+      "notes": "Route: apt-get remove, then apt-get purge if config files remain. Leftovers are ordinary findings (user data kept on purpose is listed too).",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "matrix.uninstall.processes.deb",
+      "title": "No app process survives uninstall (deb)",
+      "status": "pass",
+      "asset": null,
+      "expected": null,
+      "actual": {
+        "ok": true,
+        "names": []
+      },
+      "metrics": {},
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "matrix.install.appimage",
+      "title": "Fresh install of 1.0.11 (AppImage)",
+      "status": "pass",
+      "asset": "Bolt-Enterprise-1.0.11-x86_64-unknown-linux-gnu.AppImage",
+      "expected": {
+        "exit_code": 0,
+        "sha256_verified_before_install": true
+      },
+      "actual": {
+        "route": "copy to ~/.local/bin/Boltex.AppImage + chmod 755 (what install.sh does)",
+        "exit_code": 0,
+        "timed_out": null,
+        "sha256_source": "SHA256SUMS",
+        "sha256_ok": true,
+        "details": {
+          "ok": true,
+          "route": "copy to ~/.local/bin/Boltex.AppImage + chmod 755 (what install.sh does)",
+          "rc": 0,
+          "ms": 55,
+          "sig_copied": true,
+          "step_ms": 55
+        }
+      },
+      "metrics": {
+        "install_ms": 55,
+        "download_ms": 4779
+      },
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "matrix.upgrade.install.appimage",
+      "title": "In-place upgrade 1.0.11 -> 1.0.12 (AppImage)",
+      "status": "pass",
+      "asset": "Bolt-Enterprise-1.0.12-x86_64-unknown-linux-gnu.AppImage",
+      "expected": {
+        "exit_code": 0,
+        "sha256_verified_before_install": true
+      },
+      "actual": {
+        "route": "copy to ~/.local/bin/Boltex.AppImage + chmod 755 (what install.sh does)",
+        "exit_code": 0,
+        "timed_out": null,
+        "sha256_source": "SHA256SUMS",
+        "sha256_ok": true,
+        "details": {
+          "ok": true,
+          "route": "copy to ~/.local/bin/Boltex.AppImage + chmod 755 (what install.sh does)",
+          "rc": 0,
+          "ms": 2404,
+          "sig_copied": true,
+          "step_ms": 2404
+        }
+      },
+      "metrics": {
+        "install_ms": 2404,
+        "download_ms": 5874
+      },
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "matrix.cold-start.first-run.appimage",
+      "title": "First launch after install (AppImage)",
+      "status": "pass",
+      "asset": null,
+      "expected": "a 2xx from /health or /api/health on 127.0.0.1:13018-13027 (http or https) within 300 s",
+      "actual": {
+        "ok": true,
+        "cold_start_ms": 5720,
+        "waited_ms": 5720,
+        "timeout_s": 300,
+        "health_url": "http://127.0.0.1:13018/health",
+        "health_status": 200,
+        "health_body_shape": {
+          "status": "str",
+          "version": "str",
+          "build_id": "str",
+          "environment": "str",
+          "dependencies": "dict"
+        },
+        "health_version": "1.0.11",
+        "processes_alive": 6,
+        "process_names": [
+          "Boltex.AppImage",
+          "WebKitNetworkProcess",
+          "WebKitWebProcess",
+          "bolt",
+          "bolt-api",
+          "postgres"
+        ],
+        "launcher_exit": null,
+        "env_mode": null,
+        "step_ms": 5750
+      },
+      "metrics": {
+        "cold_start_ms": 5720
+      },
+      "evidence": [],
+      "notes": "Measured from the launch call to the first healthy answer. First run after a fresh install: includes the app's own first-run setup.",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "matrix.cold-start.appimage",
+      "title": "Launch of 1.0.12 after upgrade (AppImage)",
+      "status": "pass",
+      "asset": null,
+      "expected": "a 2xx from /health or /api/health on 127.0.0.1:13018-13027 (http or https) within 180 s",
+      "actual": {
+        "ok": true,
+        "cold_start_ms": 4540,
+        "waited_ms": 4540,
+        "timeout_s": 180,
+        "health_url": "http://127.0.0.1:13018/health",
+        "health_status": 200,
+        "health_body_shape": {
+          "status": "str",
+          "version": "str",
+          "build_id": "str",
+          "environment": "str",
+          "dependencies": "dict"
+        },
+        "health_version": "1.0.12",
+        "processes_alive": 6,
+        "process_names": [
+          "Boltex.AppImage",
+          "WebKitNetworkProcess",
+          "WebKitWebProcess",
+          "bolt",
+          "bolt-api",
+          "postgres"
+        ],
+        "launcher_exit": null,
+        "env_mode": null,
+        "step_ms": 4573
+      },
+      "metrics": {
+        "cold_start_ms": 4540
+      },
+      "evidence": [],
+      "notes": "Measured from the launch call to the first healthy answer.",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "matrix.version.previous.appimage",
+      "title": "Installed N-1 reports 1.0.11 (AppImage)",
+      "status": "warn",
+      "asset": null,
+      "expected": "1.0.11",
+      "actual": {
+        "expected": "1.0.11",
+        "sources": {
+          "AppImage desktop entry": null,
+          "health response": "1.0.11",
+          "app --version": null
+        },
+        "agree": [
+          "health response"
+        ],
+        "disagree": {},
+        "unreadable": [
+          "AppImage desktop entry",
+          "app --version"
+        ],
+        "app_version_exit_code": 0,
+        "step_ms": 406
+      },
+      "metrics": {},
+      "evidence": [],
+      "notes": "pass needs two or more sources agreeing and none disagreeing; warn means fewer than two sources could be read",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "matrix.version.appimage",
+      "title": "Upgraded app reports 1.0.12 (AppImage)",
+      "status": "warn",
+      "asset": null,
+      "expected": "1.0.12",
+      "actual": {
+        "expected": "1.0.12",
+        "sources": {
+          "AppImage desktop entry": null,
+          "health response": "1.0.12",
+          "app --version": null
+        },
+        "agree": [
+          "health response"
+        ],
+        "disagree": {},
+        "unreadable": [
+          "AppImage desktop entry",
+          "app --version"
+        ],
+        "app_version_exit_code": 0,
+        "step_ms": 426
+      },
+      "metrics": {},
+      "evidence": [],
+      "notes": "pass needs two or more sources agreeing and none disagreeing; warn means fewer than two sources could be read",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "matrix.upgrade.data-survives.appimage",
+      "title": "N-1 data folder survives the upgrade (AppImage)",
+      "status": "pass",
+      "asset": null,
+      "expected": "data folder still there, >= 90% of non-volatile files kept, no top-level entries lost",
+      "actual": {
+        "data_dirs_before": [
+          "/home/runner/.local/share/app.sparcle.bolt.enterprise"
+        ],
+        "data_dirs_gone": [],
+        "files_before": 2799,
+        "files_after": 3312,
+        "files_kept": 2702,
+        "kept_ratio": 0.965,
+        "top_level_missing": {},
+        "sample_missing": [
+          "/home/runner/.local/share/app.sparcle.bolt.enterprise|pgdata/base/5/16463",
+          "/home/runner/.local/share/app.sparcle.bolt.enterprise|pgdata/base/5/16464",
+          "/home/runner/.local/share/app.sparcle.bolt.enterprise|pgdata/base/5/16466",
+          "/home/runner/.local/share/app.sparcle.bolt.enterprise|pgdata/base/5/16527",
+          "/home/runner/.local/share/app.sparcle.bolt.enterprise|pgdata/base/5/16536",
+          "/home/runner/.local/share/app.sparcle.bolt.enterprise|pgdata/base/5/16537",
+          "/home/runner/.local/share/app.sparcle.bolt.enterprise|pgdata/base/5/16538",
+          "/home/runner/.local/share/app.sparcle.bolt.enterprise|pgdata/base/5/16550",
+          "/home/runner/.local/share/app.sparcle.bolt.enterprise|pgdata/base/5/16551",
+          "/home/runner/.local/share/app.sparcle.bolt.enterprise|pgdata/base/5/16552",
+          "/home/runner/.local/share/app.sparcle.bolt.enterprise|pgdata/base/5/16553",
+          "/home/runner/.local/share/app.sparcle.bolt.enterprise|pgdata/base/5/16564",
+          "/home/runner/.local/share/app.sparcle.bolt.enterprise|pgdata/base/5/16565",
+          "/home/runner/.local/share/app.sparcle.bolt.enterprise|pgdata/base/5/16566",
+          "/home/runner/.local/share/app.sparcle.bolt.enterprise|pgdata/base/5/16573",
+          "/home/runner/.local/share/app.sparcle.bolt.enterprise|pgdata/base/5/16623",
+          "/home/runner/.local/share/app.sparcle.bolt.enterprise|pgdata/base/5/16624",
+          "/home/runner/.local/share/app.sparcle.bolt.enterprise|pgdata/base/5/16640",
+          "/home/runner/.local/share/app.sparcle.bolt.enterprise|pgdata/base/5/16641",
+          "/home/runner/.local/share/app.sparcle.bolt.enterprise|pgdata/base/5/16642"
+        ],
+        "step_ms": 0
+      },
+      "metrics": {},
+      "evidence": [],
+      "notes": "File inventory of the data folder after N-1's first start vs after N's start. Content seeding is manual (matrix.upgrade.user-content).",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "matrix.uninstall.appimage",
+      "title": "Official uninstall route runs cleanly (AppImage)",
+      "status": "fail",
+      "asset": null,
+      "expected": null,
+      "actual": {
+        "ok": false,
+        "route": "`Boltex.AppImage uninstall --yes`, then delete the AppImage (the steps uninstall.sh takes)",
+        "uninstall": {
+          "cmd": "/home/runner/.local/bin/Boltex.AppImage uninstall --yes",
+          "rc": 1,
+          "ms": 924,
+          "timed_out": false,
+          "log": "appimage-uninstall.log"
+        },
+        "uninstall_sh_dry_run": {
+          "rc": 0,
+          "found_install": false
+        },
+        "step_ms": 945
+      },
+      "metrics": {},
+      "evidence": [],
+      "notes": "`Boltex.AppImage uninstall --yes`, then delete the AppImage (the steps uninstall.sh takes)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "matrix.uninstall.leftovers.appimage",
+      "title": "Nothing of Boltex is left after uninstall (AppImage)",
+      "status": "warn",
+      "asset": null,
+      "expected": "no files, units, launch agents, services, tasks, registry entries or URL handlers that were not there before the first install",
+      "actual": {
+        "leftovers": {
+          "files": [
+            {
+              "key": "/home/runner/.local/share/applications/bolt-handler.desktop",
+              "type": "file",
+              "files": 1,
+              "bytes": 179
+            },
+            {
+              "key": "/home/runner/.local/share/applications/bolt-appimage.desktop",
+              "type": "file",
+              "files": 1,
+              "bytes": 449
+            },
+            {
+              "key": "/home/runner/.local/share/icons/hicolor/256x256/apps/bolt-appimage.png",
+              "type": "file",
+              "files": 1,
+              "bytes": 6675
+            }
+          ],
+          "autostart": [
+            {
+              "key": "/home/runner/.config/autostart/Boltex.desktop"
+            }
+          ],
+          "url_handlers": [
+            {
+              "key": "/home/runner/.local/share/applications/bolt-handler.desktop|app.sparcle.bolt.enterprise",
+              "scheme": "app.sparcle.bolt.enterprise"
+            }
+          ]
+        },
+        "counts": {
+          "autostart": 1,
+          "files": 3,
+          "url_handlers": 1
+        },
+        "added_while_installed": {
+          "autostart": 1,
+          "files": 9,
+          "url_handlers": 1
+        }
+      },
+      "metrics": {
+        "count": 5
+      },
+      "evidence": [],
+      "notes": "Route: `Boltex.AppImage uninstall --yes`, then delete the AppImage (the steps uninstall.sh takes). Leftovers are ordinary findings (user data kept on purpose is listed too).",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "matrix.uninstall.processes.appimage",
+      "title": "No app process survives uninstall (AppImage)",
+      "status": "pass",
+      "asset": null,
+      "expected": null,
+      "actual": {
+        "ok": true,
+        "names": []
+      },
+      "metrics": {},
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "matrix.runner.image",
+      "title": "Runner label and image this run used",
+      "status": "pass",
+      "asset": null,
+      "expected": null,
+      "actual": {
+        "runner_label": "ubuntu-24.04",
+        "image_os": "ubuntu24",
+        "image_version": "20261129.29.1",
+        "formats": [
+          "deb",
+          "AppImage"
+        ],
+        "idle_seconds": 300,
+        "secret_service": "yes"
+      },
+      "metrics": {},
+      "evidence": [],
+      "notes": "Recorded so numbers can be compared across runner image updates.",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "matrix.upgrade.user-content",
+      "title": "User content created in N-1 is readable in N",
+      "status": "manual",
+      "asset": null,
+      "expected": null,
+      "actual": null,
+      "metrics": {},
+      "evidence": [],
+      "notes": "No release note or published script documents a CLI command or local API call that creates user content, and the gate does not send writes to undocumented endpoints. Runbook: matrix/README.md, 'Manual: user content across an upgrade'.",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "matrix.idle.ram",
+      "title": "Idle memory of the whole process tree",
+      "status": "pass",
+      "asset": null,
+      "expected": null,
+      "actual": {
+        "per_process": {
+          "WebKitNetworkProcess": {
+            "rss_mb_mean": 62.4,
+            "cpu_pct_mean": 0.0,
+            "instances_max": 1
+          },
+          "WebKitWebProcess": {
+            "rss_mb_mean": 566.0,
+            "cpu_pct_mean": 0.0,
+            "instances_max": 1
+          },
+          "bolt": {
+            "rss_mb_mean": 443.3,
+            "cpu_pct_mean": 0.55,
+            "instances_max": 1
+          },
+          "bolt-api": {
+            "rss_mb_mean": 151.0,
+            "cpu_pct_mean": 0.03,
+            "instances_max": 1
+          },
+          "postgres": {
+            "rss_mb_mean": 480.3,
+            "cpu_pct_mean": 0.04,
+            "instances_max": 26
+          }
+        },
+        "process_names": [
+          "WebKitNetworkProcess",
+          "WebKitWebProcess",
+          "bolt",
+          "bolt-api",
+          "postgres"
+        ],
+        "samples": [
+          {
+            "t_s": 0.0,
+            "rss_mb": 1702.8,
+            "cpu_pct": 0.4,
+            "procs": 30
+          },
+          {
+            "t_s": 5.1,
+            "rss_mb": 1706.0,
+            "cpu_pct": 1.4,
+            "procs": 30
+          },
+          {
+            "t_s": 10.2,
+            "rss_mb": 1706.2,
+            "cpu_pct": 0.6,
+            "procs": 30
+          },
+          {
+            "t_s": 15.2,
+            "rss_mb": 1704.7,
+            "cpu_pct": 0.6,
+            "procs": 30
+          },
+          {
+            "t_s": 20.2,
+            "rss_mb": 1704.8,
+            "cpu_pct": 0.4,
+            "procs": 30
+          },
+          {
+            "t_s": 25.3,
+            "rss_mb": 1693.1,
+            "cpu_pct": 0.6,
+            "procs": 30
+          },
+          {
+            "t_s": 30.3,
+            "rss_mb": 1695.8,
+            "cpu_pct": 0.8,
+            "procs": 30
+          },
+          {
+            "t_s": 35.4,
+            "rss_mb": 1704.3,
+            "cpu_pct": 0.6,
+            "procs": 30
+          },
+          {
+            "t_s": 40.4,
+            "rss_mb": 1706.7,
+            "cpu_pct": 0.4,
+            "procs": 30
+          },
+          {
+            "t_s": 45.5,
+            "rss_mb": 1697.4,
+            "cpu_pct": 0.8,
+            "procs": 30
+          },
+          {
+            "t_s": 50.5,
+            "rss_mb": 1697.2,
+            "cpu_pct": 0.4,
+            "procs": 30
+          },
+          {
+            "t_s": 55.6,
+            "rss_mb": 1697.5,
+            "cpu_pct": 0.4,
+            "procs": 30
+          },
+          {
+            "t_s": 60.6,
+            "rss_mb": 1697.8,
+            "cpu_pct": 0.8,
+            "procs": 30
+          },
+          {
+            "t_s": 65.7,
+            "rss_mb": 1698.0,
+            "cpu_pct": 0.4,
+            "procs": 30
+          },
+          {
+            "t_s": 70.7,
+            "rss_mb": 1697.0,
+            "cpu_pct": 0.8,
+            "procs": 30
+          },
+          {
+            "t_s": 75.8,
+            "rss_mb": 1697.0,
+            "cpu_pct": 0.6,
+            "procs": 30
+          },
+          {
+            "t_s": 80.8,
+            "rss_mb": 1697.2,
+            "cpu_pct": 0.4,
+            "procs": 30
+          },
+          {
+            "t_s": 85.9,
+            "rss_mb": 1697.2,
+            "cpu_pct": 0.4,
+            "procs": 30
+          },
+          {
+            "t_s": 90.9,
+            "rss_mb": 1698.2,
+            "cpu_pct": 0.4,
+            "procs": 30
+          },
+          {
+            "t_s": 96.0,
+            "rss_mb": 1698.8,
+            "cpu_pct": 0.4,
+            "procs": 30
+          },
+          {
+            "t_s": 101.0,
+            "rss_mb": 1700.5,
+            "cpu_pct": 0.6,
+            "procs": 30
+          },
+          {
+            "t_s": 106.1,
+            "rss_mb": 1699.9,
+            "cpu_pct": 0.4,
+            "procs": 30
+          },
+          {
+            "t_s": 111.1,
+            "rss_mb": 1699.2,
+            "cpu_pct": 1.0,
+            "procs": 30
+          },
+          {
+            "t_s": 116.2,
+            "rss_mb": 1699.3,
+            "cpu_pct": 0.4,
+            "procs": 30
+          },
+          {
+            "t_s": 121.2,
+            "rss_mb": 1699.3,
+            "cpu_pct": 0.4,
+            "procs": 30
+          },
+          {
+            "t_s": 126.2,
+            "rss_mb": 1699.5,
+            "cpu_pct": 0.6,
+            "procs": 30
+          },
+          {
+            "t_s": 131.3,
+            "rss_mb": 1699.5,
+            "cpu_pct": 0.6,
+            "procs": 30
+          },
+          {
+            "t_s": 136.3,
+            "rss_mb": 1699.7,
+            "cpu_pct": 0.4,
+            "procs": 30
+          },
+          {
+            "t_s": 141.4,
+            "rss_mb": 1700.0,
+            "cpu_pct": 0.6,
+            "procs": 30
+          },
+          {
+            "t_s": 146.4,
+            "rss_mb": 1700.0,
+            "cpu_pct": 0.6,
+            "procs": 30
+          },
+          {
+            "t_s": 151.5,
+            "rss_mb": 1700.6,
+            "cpu_pct": 0.8,
+            "procs": 30
+          },
+          {
+            "t_s": 156.5,
+            "rss_mb": 1700.8,
+            "cpu_pct": 0.6,
+            "procs": 30
+          },
+          {
+            "t_s": 161.6,
+            "rss_mb": 1701.6,
+            "cpu_pct": 0.8,
+            "procs": 30
+          },
+          {
+            "t_s": 166.6,
+            "rss_mb": 1701.8,
+            "cpu_pct": 0.6,
+            "procs": 30
+          },
+          {
+            "t_s": 171.7,
+            "rss_mb": 1702.0,
+            "cpu_pct": 0.4,
+            "procs": 30
+          },
+          {
+            "t_s": 176.7,
+            "rss_mb": 1702.1,
+            "cpu_pct": 0.8,
+            "procs": 30
+          },
+          {
+            "t_s": 181.8,
+            "rss_mb": 1703.1,
+            "cpu_pct": 0.4,
+            "procs": 30
+          },
+          {
+            "t_s": 186.8,
+            "rss_mb": 1702.8,
+            "cpu_pct": 0.6,
+            "procs": 30
+          },
+          {
+            "t_s": 191.9,
+            "rss_mb": 1702.9,
+            "cpu_pct": 0.6,
+            "procs": 30
+          },
+          {
+            "t_s": 196.9,
+            "rss_mb": 1702.5,
+            "cpu_pct": 0.6,
+            "procs": 30
+          },
+          {
+            "t_s": 202.0,
+            "rss_mb": 1702.8,
+            "cpu_pct": 0.6,
+            "procs": 30
+          },
+          {
+            "t_s": 207.0,
+            "rss_mb": 1702.8,
+            "cpu_pct": 1.0,
+            "procs": 30
+          },
+          {
+            "t_s": 212.1,
+            "rss_mb": 1703.9,
+            "cpu_pct": 0.4,
+            "procs": 30
+          },
+          {
+            "t_s": 217.1,
+            "rss_mb": 1705.4,
+            "cpu_pct": 1.2,
+            "procs": 30
+          },
+          {
+            "t_s": 222.1,
+            "rss_mb": 1705.3,
+            "cpu_pct": 0.4,
+            "procs": 30
+          },
+          {
+            "t_s": 227.2,
+            "rss_mb": 1705.2,
+            "cpu_pct": 0.6,
+            "procs": 30
+          },
+          {
+            "t_s": 232.2,
+            "rss_mb": 1705.5,
+            "cpu_pct": 0.6,
+            "procs": 30
+          },
+          {
+            "t_s": 237.3,
+            "rss_mb": 1705.8,
+            "cpu_pct": 0.4,
+            "procs": 30
+          },
+          {
+            "t_s": 242.3,
+            "rss_mb": 1705.7,
+            "cpu_pct": 0.8,
+            "procs": 30
+          },
+          {
+            "t_s": 247.4,
+            "rss_mb": 1706.0,
+            "cpu_pct": 0.6,
+            "procs": 30
+          },
+          {
+            "t_s": 252.4,
+            "rss_mb": 1706.1,
+            "cpu_pct": 0.4,
+            "procs": 30
+          },
+          {
+            "t_s": 257.5,
+            "rss_mb": 1706.2,
+            "cpu_pct": 1.0,
+            "procs": 30
+          },
+          {
+            "t_s": 262.5,
+            "rss_mb": 1706.3,
+            "cpu_pct": 0.6,
+            "procs": 30
+          },
+          {
+            "t_s": 267.6,
+            "rss_mb": 1706.4,
+            "cpu_pct": 0.6,
+            "procs": 30
+          },
+          {
+            "t_s": 272.6,
+            "rss_mb": 1710.8,
+            "cpu_pct": 1.2,
+            "procs": 30
+          },
+          {
+            "t_s": 277.7,
+            "rss_mb": 1713.2,
+            "cpu_pct": 1.0,
+            "procs": 30
+          },
+          {
+            "t_s": 282.7,
+            "rss_mb": 1714.8,
+            "cpu_pct": 0.8,
+            "procs": 30
+          },
+          {
+            "t_s": 287.7,
+            "rss_mb": 1715.7,
+            "cpu_pct": 0.8,
+            "procs": 30
+          },
+          {
+            "t_s": 292.8,
+            "rss_mb": 1716.3,
+            "cpu_pct": 0.4,
+            "procs": 30
+          },
+          {
+            "t_s": 297.8,
+            "rss_mb": 1717.3,
+            "cpu_pct": 0.6,
+            "procs": 30
+          }
+        ],
+        "cpu_count": 2,
+        "settle_s": 20
+      },
+      "metrics": {
+        "idle_rss_mb_mean": 1702.9,
+        "idle_rss_mb_p95": 1714.8,
+        "idle_rss_mb_max": 1717.3
+      },
+      "evidence": [],
+      "notes": "300 s at 5.0 s intervals, summed over the app's process tree. RSS double-counts shared pages. CPU 100 = one core.",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "matrix.idle.cpu",
+      "title": "Idle CPU of the whole process tree",
+      "status": "pass",
+      "asset": null,
+      "expected": null,
+      "actual": {
+        "per_process": {
+          "WebKitNetworkProcess": {
+            "rss_mb_mean": 62.4,
+            "cpu_pct_mean": 0.0,
+            "instances_max": 1
+          },
+          "WebKitWebProcess": {
+            "rss_mb_mean": 566.0,
+            "cpu_pct_mean": 0.0,
+            "instances_max": 1
+          },
+          "bolt": {
+            "rss_mb_mean": 443.3,
+            "cpu_pct_mean": 0.55,
+            "instances_max": 1
+          },
+          "bolt-api": {
+            "rss_mb_mean": 151.0,
+            "cpu_pct_mean": 0.03,
+            "instances_max": 1
+          },
+          "postgres": {
+            "rss_mb_mean": 480.3,
+            "cpu_pct_mean": 0.04,
+            "instances_max": 26
+          }
+        },
+        "process_names": [
+          "WebKitNetworkProcess",
+          "WebKitWebProcess",
+          "bolt",
+          "bolt-api",
+          "postgres"
+        ],
+        "samples": [
+          {
+            "t_s": 0.0,
+            "rss_mb": 1702.8,
+            "cpu_pct": 0.4,
+            "procs": 30
+          },
+          {
+            "t_s": 5.1,
+            "rss_mb": 1706.0,
+            "cpu_pct": 1.4,
+            "procs": 30
+          },
+          {
+            "t_s": 10.2,
+            "rss_mb": 1706.2,
+            "cpu_pct": 0.6,
+            "procs": 30
+          },
+          {
+            "t_s": 15.2,
+            "rss_mb": 1704.7,
+            "cpu_pct": 0.6,
+            "procs": 30
+          },
+          {
+            "t_s": 20.2,
+            "rss_mb": 1704.8,
+            "cpu_pct": 0.4,
+            "procs": 30
+          },
+          {
+            "t_s": 25.3,
+            "rss_mb": 1693.1,
+            "cpu_pct": 0.6,
+            "procs": 30
+          },
+          {
+            "t_s": 30.3,
+            "rss_mb": 1695.8,
+            "cpu_pct": 0.8,
+            "procs": 30
+          },
+          {
+            "t_s": 35.4,
+            "rss_mb": 1704.3,
+            "cpu_pct": 0.6,
+            "procs": 30
+          },
+          {
+            "t_s": 40.4,
+            "rss_mb": 1706.7,
+            "cpu_pct": 0.4,
+            "procs": 30
+          },
+          {
+            "t_s": 45.5,
+            "rss_mb": 1697.4,
+            "cpu_pct": 0.8,
+            "procs": 30
+          },
+          {
+            "t_s": 50.5,
+            "rss_mb": 1697.2,
+            "cpu_pct": 0.4,
+            "procs": 30
+          },
+          {
+            "t_s": 55.6,
+            "rss_mb": 1697.5,
+            "cpu_pct": 0.4,
+            "procs": 30
+          },
+          {
+            "t_s": 60.6,
+            "rss_mb": 1697.8,
+            "cpu_pct": 0.8,
+            "procs": 30
+          },
+          {
+            "t_s": 65.7,
+            "rss_mb": 1698.0,
+            "cpu_pct": 0.4,
+            "procs": 30
+          },
+          {
+            "t_s": 70.7,
+            "rss_mb": 1697.0,
+            "cpu_pct": 0.8,
+            "procs": 30
+          },
+          {
+            "t_s": 75.8,
+            "rss_mb": 1697.0,
+            "cpu_pct": 0.6,
+            "procs": 30
+          },
+          {
+            "t_s": 80.8,
+            "rss_mb": 1697.2,
+            "cpu_pct": 0.4,
+            "procs": 30
+          },
+          {
+            "t_s": 85.9,
+            "rss_mb": 1697.2,
+            "cpu_pct": 0.4,
+            "procs": 30
+          },
+          {
+            "t_s": 90.9,
+            "rss_mb": 1698.2,
+            "cpu_pct": 0.4,
+            "procs": 30
+          },
+          {
+            "t_s": 96.0,
+            "rss_mb": 1698.8,
+            "cpu_pct": 0.4,
+            "procs": 30
+          },
+          {
+            "t_s": 101.0,
+            "rss_mb": 1700.5,
+            "cpu_pct": 0.6,
+            "procs": 30
+          },
+          {
+            "t_s": 106.1,
+            "rss_mb": 1699.9,
+            "cpu_pct": 0.4,
+            "procs": 30
+          },
+          {
+            "t_s": 111.1,
+            "rss_mb": 1699.2,
+            "cpu_pct": 1.0,
+            "procs": 30
+          },
+          {
+            "t_s": 116.2,
+            "rss_mb": 1699.3,
+            "cpu_pct": 0.4,
+            "procs": 30
+          },
+          {
+            "t_s": 121.2,
+            "rss_mb": 1699.3,
+            "cpu_pct": 0.4,
+            "procs": 30
+          },
+          {
+            "t_s": 126.2,
+            "rss_mb": 1699.5,
+            "cpu_pct": 0.6,
+            "procs": 30
+          },
+          {
+            "t_s": 131.3,
+            "rss_mb": 1699.5,
+            "cpu_pct": 0.6,
+            "procs": 30
+          },
+          {
+            "t_s": 136.3,
+            "rss_mb": 1699.7,
+            "cpu_pct": 0.4,
+            "procs": 30
+          },
+          {
+            "t_s": 141.4,
+            "rss_mb": 1700.0,
+            "cpu_pct": 0.6,
+            "procs": 30
+          },
+          {
+            "t_s": 146.4,
+            "rss_mb": 1700.0,
+            "cpu_pct": 0.6,
+            "procs": 30
+          },
+          {
+            "t_s": 151.5,
+            "rss_mb": 1700.6,
+            "cpu_pct": 0.8,
+            "procs": 30
+          },
+          {
+            "t_s": 156.5,
+            "rss_mb": 1700.8,
+            "cpu_pct": 0.6,
+            "procs": 30
+          },
+          {
+            "t_s": 161.6,
+            "rss_mb": 1701.6,
+            "cpu_pct": 0.8,
+            "procs": 30
+          },
+          {
+            "t_s": 166.6,
+            "rss_mb": 1701.8,
+            "cpu_pct": 0.6,
+            "procs": 30
+          },
+          {
+            "t_s": 171.7,
+            "rss_mb": 1702.0,
+            "cpu_pct": 0.4,
+            "procs": 30
+          },
+          {
+            "t_s": 176.7,
+            "rss_mb": 1702.1,
+            "cpu_pct": 0.8,
+            "procs": 30
+          },
+          {
+            "t_s": 181.8,
+            "rss_mb": 1703.1,
+            "cpu_pct": 0.4,
+            "procs": 30
+          },
+          {
+            "t_s": 186.8,
+            "rss_mb": 1702.8,
+            "cpu_pct": 0.6,
+            "procs": 30
+          },
+          {
+            "t_s": 191.9,
+            "rss_mb": 1702.9,
+            "cpu_pct": 0.6,
+            "procs": 30
+          },
+          {
+            "t_s": 196.9,
+            "rss_mb": 1702.5,
+            "cpu_pct": 0.6,
+            "procs": 30
+          },
+          {
+            "t_s": 202.0,
+            "rss_mb": 1702.8,
+            "cpu_pct": 0.6,
+            "procs": 30
+          },
+          {
+            "t_s": 207.0,
+            "rss_mb": 1702.8,
+            "cpu_pct": 1.0,
+            "procs": 30
+          },
+          {
+            "t_s": 212.1,
+            "rss_mb": 1703.9,
+            "cpu_pct": 0.4,
+            "procs": 30
+          },
+          {
+            "t_s": 217.1,
+            "rss_mb": 1705.4,
+            "cpu_pct": 1.2,
+            "procs": 30
+          },
+          {
+            "t_s": 222.1,
+            "rss_mb": 1705.3,
+            "cpu_pct": 0.4,
+            "procs": 30
+          },
+          {
+            "t_s": 227.2,
+            "rss_mb": 1705.2,
+            "cpu_pct": 0.6,
+            "procs": 30
+          },
+          {
+            "t_s": 232.2,
+            "rss_mb": 1705.5,
+            "cpu_pct": 0.6,
+            "procs": 30
+          },
+          {
+            "t_s": 237.3,
+            "rss_mb": 1705.8,
+            "cpu_pct": 0.4,
+            "procs": 30
+          },
+          {
+            "t_s": 242.3,
+            "rss_mb": 1705.7,
+            "cpu_pct": 0.8,
+            "procs": 30
+          },
+          {
+            "t_s": 247.4,
+            "rss_mb": 1706.0,
+            "cpu_pct": 0.6,
+            "procs": 30
+          },
+          {
+            "t_s": 252.4,
+            "rss_mb": 1706.1,
+            "cpu_pct": 0.4,
+            "procs": 30
+          },
+          {
+            "t_s": 257.5,
+            "rss_mb": 1706.2,
+            "cpu_pct": 1.0,
+            "procs": 30
+          },
+          {
+            "t_s": 262.5,
+            "rss_mb": 1706.3,
+            "cpu_pct": 0.6,
+            "procs": 30
+          },
+          {
+            "t_s": 267.6,
+            "rss_mb": 1706.4,
+            "cpu_pct": 0.6,
+            "procs": 30
+          },
+          {
+            "t_s": 272.6,
+            "rss_mb": 1710.8,
+            "cpu_pct": 1.2,
+            "procs": 30
+          },
+          {
+            "t_s": 277.7,
+            "rss_mb": 1713.2,
+            "cpu_pct": 1.0,
+            "procs": 30
+          },
+          {
+            "t_s": 282.7,
+            "rss_mb": 1714.8,
+            "cpu_pct": 0.8,
+            "procs": 30
+          },
+          {
+            "t_s": 287.7,
+            "rss_mb": 1715.7,
+            "cpu_pct": 0.8,
+            "procs": 30
+          },
+          {
+            "t_s": 292.8,
+            "rss_mb": 1716.3,
+            "cpu_pct": 0.4,
+            "procs": 30
+          },
+          {
+            "t_s": 297.8,
+            "rss_mb": 1717.3,
+            "cpu_pct": 0.6,
+            "procs": 30
+          }
+        ],
+        "cpu_count": 2,
+        "settle_s": 20
+      },
+      "metrics": {
+        "idle_cpu_pct_mean": 0.62,
+        "idle_cpu_pct_p95": 1.0
+      },
+      "evidence": [],
+      "notes": "300 s at 5.0 s intervals, summed over the app's process tree. RSS double-counts shared pages. CPU 100 = one core.",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "matrix.disk",
+      "title": "Disk footprint after first start (install + data)",
+      "status": "pass",
+      "asset": null,
+      "expected": null,
+      "actual": {
+        "install_mb": 312.9,
+        "data_mb": 130.3,
+        "disk_mb": 443.2,
+        "data_dirs_mb": {
+          "/home/runner/.local/share/app.sparcle.bolt.enterprise": 130.3,
+          "/home/runner/.config/app.sparcle.bolt.enterprise": 0.0,
+          "/home/runner/.cache/app.sparcle.bolt.enterprise": 0.0
+        },
+        "install_paths": [
+          "/usr/lib/Boltex",
+          "/usr/bin/bolt-api",
+          "/usr/bin/bolt"
+        ],
+        "install_from_package_file_list": true,
+        "step_ms": 31
+      },
+      "metrics": {
+        "disk_mb": 443.2,
+        "install_mb": 312.9,
+        "data_mb": 130.3
+      },
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "matrix.cli.version",
+      "title": "bolt-cli --version",
+      "status": "fail",
+      "asset": "bolt-cli-1.0.12-x86_64-unknown-linux-gnu",
+      "expected": null,
+      "actual": {
+        "rc": 0,
+        "timed_out": false,
+        "ms": 3,
+        "lines": 1,
+        "version_printed": "0.1.0",
+        "version_line": "bolt-cli 0.1.0",
+        "ok": false
+      },
+      "metrics": {
+        "duration_ms": 3
+      },
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "matrix.cli.help",
+      "title": "bolt-cli --help",
+      "status": "pass",
+      "asset": "bolt-cli-1.0.12-x86_64-unknown-linux-gnu",
+      "expected": null,
+      "actual": {
+        "rc": 0,
+        "timed_out": false,
+        "ms": 2,
+        "lines": 13,
+        "ok": true,
+        "subcommands": [
+          "connect",
+          "launch",
+          "open"
+        ]
+      },
+      "metrics": {
+        "duration_ms": 2
+      },
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "matrix.cli.connect",
+      "title": "bolt-cli connect --token pairs with an account",
+      "status": "manual",
+      "asset": null,
+      "expected": null,
+      "actual": null,
+      "metrics": {},
+      "evidence": [],
+      "notes": "Needs a pairing token from a signed-in account.",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "matrix.cli.app-uninstall-dry-run",
+      "title": "App binary: app uninstall dry run",
+      "status": "pass",
+      "asset": null,
+      "expected": null,
+      "actual": {
+        "rc": 0,
+        "timed_out": false,
+        "ms": 25,
+        "lines": 0,
+        "ok": true
+      },
+      "metrics": {},
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "matrix.cli.bolt-mcp-print-client-config",
+      "title": "App binary: bolt mcp print client config",
+      "status": "skip",
+      "asset": null,
+      "expected": null,
+      "actual": {
+        "skipped": "no bolt-mcp next to bolt"
+      },
+      "metrics": {},
+      "evidence": [],
+      "notes": "no bolt-mcp next to bolt",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "matrix.daemon.starts",
+      "title": "Headless daemon starts and stays up with no display",
+      "status": "pass",
+      "asset": null,
+      "expected": null,
+      "actual": {
+        "attempts": {
+          "--headless": {
+            "healthy": false,
+            "health_ms": null,
+            "waited_ms": 60216,
+            "alive_after_wait": true,
+            "process_names": [
+              "bolt"
+            ],
+            "listening_ports": [],
+            "health_outside_documented_range": null,
+            "stopped_on_sigterm": true,
+            "exit_code": 0,
+            "tree_gone": true,
+            "stop_ms": 8,
+            "ports_free_after": true
+          },
+          "--daemon": {
+            "healthy": false,
+            "health_ms": null,
+            "waited_ms": 60210,
+            "alive_after_wait": true,
+            "process_names": [
+              "bolt"
+            ],
+            "listening_ports": [],
+            "health_outside_documented_range": null,
+            "stopped_on_sigterm": true,
+            "exit_code": 0,
+            "tree_gone": true,
+            "stop_ms": 8,
+            "ports_free_after": true
+          }
+        }
+      },
+      "metrics": {},
+      "evidence": [],
+      "notes": "flags tried: ['--headless', '--daemon']",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "matrix.daemon.health",
+      "title": "Headless daemon answers the local health endpoint",
+      "status": "warn",
+      "asset": null,
+      "expected": null,
+      "actual": {
+        "healthy": false,
+        "waited_ms": 60216,
+        "listening_ports": [],
+        "health_outside_documented_range": null,
+        "process_names": [
+          "bolt"
+        ]
+      },
+      "metrics": {
+        "cold_start_ms": null
+      },
+      "evidence": [],
+      "notes": "flag: --headless. warn = the daemon stayed up but nothing answered /health or /api/health on 13018-13027 within the wait.",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "matrix.daemon.stops",
+      "title": "Headless daemon stops cleanly on SIGTERM",
+      "status": "pass",
+      "asset": null,
+      "expected": null,
+      "actual": {
+        "stopped_on_sigterm": true,
+        "exit_code": 0,
+        "tree_gone": true,
+        "ports_free_after": true,
+        "stop_ms": 8
+      },
+      "metrics": {
+        "duration_ms": 8
+      },
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    }
+  ]
+}

@@ -1,0 +1,1237 @@
+{
+  "schema": "boltex-gate/sbom-diff@1",
+  "version": "1.0.1",
+  "previous": "1.0.0",
+  "sbom": "bolt-1.0.1.cdx.json",
+  "sbom_sha256": "4ee4c10b5b37ccec3a181b1336977d9f4cdc252a34f1bdf0ef1c03f553a692e3",
+  "previous_sbom": "bolt-1.0.0.cdx.json",
+  "counts": {
+    "components_old": 2892,
+    "components_new": 2708,
+    "packages_old": 2326,
+    "packages_new": 2142,
+    "added": 0,
+    "removed": 184,
+    "version_changed": 10,
+    "license_changed": 0
+  },
+  "ecosystems_new": {
+    "(no purl: file)": 23,
+    "(no purl: library)": 213,
+    "cargo": 1637,
+    "github": 31,
+    "golang": 1,
+    "npm": 799,
+    "pypi": 4
+  },
+  "added_by_ecosystem": {},
+  "removed_by_ecosystem": {
+    "(no purl: application)": 19,
+    "(no purl: file)": 164,
+    "generic": 1
+  },
+  "changed_by_ecosystem": {
+    "(no purl: library)": 8,
+    "npm": 2
+  },
+  "added": [],
+  "removed": [
+    {
+      "package": "application:International Components for Unicode",
+      "versions": [
+        "77, 1, 0, 0"
+      ]
+    },
+    {
+      "package": "application:LZ4",
+      "versions": [
+        "1.10.0"
+      ]
+    },
+    {
+      "package": "application:POSIX WinThreads for Windows",
+      "versions": [
+        "1, 0, 0, 0"
+      ]
+    },
+    {
+      "package": "application:PostgreSQL",
+      "versions": [
+        "18.3"
+      ]
+    },
+    {
+      "package": "application:StackBuilder",
+      "versions": [
+        "4.2.2"
+      ]
+    },
+    {
+      "package": "application:The OpenSSL Toolkit",
+      "versions": [
+        "3.5.5"
+      ]
+    },
+    {
+      "package": "application:The curl library",
+      "versions": [
+        "8.18.0"
+      ]
+    },
+    {
+      "package": "application:Zstandard",
+      "versions": [
+        "1.5.7"
+      ]
+    },
+    {
+      "package": "application:icutu77",
+      "versions": [
+        "UNKNOWN"
+      ]
+    },
+    {
+      "package": "application:libiconv: character set conversion library",
+      "versions": [
+        "1.18"
+      ]
+    },
+    {
+      "package": "application:libintl: accessing NLS message catalogs",
+      "versions": [
+        "0.19.8"
+      ]
+    },
+    {
+      "package": "application:libxml2",
+      "versions": [
+        "2.15.1"
+      ]
+    },
+    {
+      "package": "application:libxslt",
+      "versions": [
+        "UNKNOWN"
+      ]
+    },
+    {
+      "package": "application:plugin_debugger",
+      "versions": [
+        "UNKNOWN"
+      ]
+    },
+    {
+      "package": "application:system_stats",
+      "versions": [
+        "UNKNOWN"
+      ]
+    },
+    {
+      "package": "application:test_cloexec",
+      "versions": [
+        "UNKNOWN"
+      ]
+    },
+    {
+      "package": "application:testplug",
+      "versions": [
+        "UNKNOWN"
+      ]
+    },
+    {
+      "package": "application:wxWidgets",
+      "versions": [
+        "3.2.9"
+      ]
+    },
+    {
+      "package": "application:zlib",
+      "versions": [
+        "1.3.2"
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/linux-x64/18.3.0/bin/postgres",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/clusterdb.exe",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/createdb.exe",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/createuser.exe",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/dropdb.exe",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/dropuser.exe",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/ecpg.exe",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/icudt77.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/icuin77.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/icuio77.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/icutu77.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/icuuc77.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/initdb.exe",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/libcrypto-3-x64.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/libcurl.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/libecpg.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/libecpg_compat.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/libiconv-2.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/libintl-9.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/liblz4.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/libpgtypes.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/libpq.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/libssl-3-x64.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/libwinpthread-1.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/libxml2.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/libxslt.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/libzstd.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/oid2name.exe",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/pg_amcheck.exe",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/pg_archivecleanup.exe",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/pg_basebackup.exe",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/pg_checksums.exe",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/pg_combinebackup.exe",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/pg_config.exe",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/pg_controldata.exe",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/pg_createsubscriber.exe",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/pg_ctl.exe",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/pg_dump.exe",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/pg_dumpall.exe",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/pg_isready.exe",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/pg_receivewal.exe",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/pg_recvlogical.exe",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/pg_resetwal.exe",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/pg_restore.exe",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/pg_rewind.exe",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/pg_test_fsync.exe",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/pg_test_timing.exe",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/pg_upgrade.exe",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/pg_verifybackup.exe",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/pg_waldump.exe",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/pg_walsummary.exe",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/pgbench.exe",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/postgres.exe",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/psql.exe",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/reindexdb.exe",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/stackbuilder.exe",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/test_cloexec.exe",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/testplug.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/vacuumdb.exe",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/vacuumlo.exe",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/wxbase329u_net_vc_x64_custom.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/wxbase329u_vc_x64_custom.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/wxbase329u_xml_vc_x64_custom.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/wxmsw329u_adv_vc_x64_custom.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/wxmsw329u_aui_vc_x64_custom.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/wxmsw329u_core_vc_x64_custom.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/wxmsw329u_html_vc_x64_custom.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/wxmsw329u_xrc_vc_x64_custom.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/bin/zlib1.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/_int.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/amcheck.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/auth_delay.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/auto_explain.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/autoinc.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/basebackup_to_shell.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/basic_archive.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/bloom.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/bool_plperl.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/btree_gin.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/btree_gist.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/citext.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/cube.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/cyrillic_and_mic.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/dblink.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/dict_int.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/dict_snowball.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/dict_xsyn.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/earthdistance.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/euc2004_sjis2004.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/euc_cn_and_mic.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/euc_jp_and_sjis.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/euc_kr_and_mic.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/euc_tw_and_big5.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/file_fdw.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/fuzzystrmatch.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/hstore.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/hstore_plperl.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/hstore_plpython3.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/insert_username.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/isn.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/jsonb_plperl.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/jsonb_plpython3.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/latin2_and_win1250.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/latin_and_mic.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/libpqwalreceiver.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/lo.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/ltree.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/ltree_plpython3.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/moddatetime.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/pageinspect.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/passwordcheck.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/pg_buffercache.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/pg_freespacemap.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/pg_logicalinspect.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/pg_overexplain.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/pg_prewarm.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/pg_stat_statements.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/pg_surgery.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/pg_trgm.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/pg_visibility.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/pg_walinspect.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/pgcrypto.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/pgevent.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/pgoutput.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/pgrowlocks.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/pgstattuple.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/pgxml.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/pgxs/src/test/isolation/isolationtester.exe",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/pgxs/src/test/isolation/pg_isolation_regress.exe",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/pgxs/src/test/regress/pg_regress.exe",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/plperl.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/plpgsql.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/plpython3.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/pltcl.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/plugin_debugger.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/postgres_fdw.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/refint.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/seg.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/sslinfo.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/system_stats.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/tablefunc.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/tcn.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/test_decoding.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/tsm_system_rows.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/tsm_system_time.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/unaccent.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/utf8_and_big5.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/utf8_and_cyrillic.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/utf8_and_euc2004.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/utf8_and_euc_cn.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/utf8_and_euc_jp.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/utf8_and_euc_kr.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/utf8_and_euc_tw.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/utf8_and_gb18030.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/utf8_and_gbk.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/utf8_and_iso8859.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/utf8_and_iso8859_1.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/utf8_and_johab.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/utf8_and_sjis.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/utf8_and_sjis2004.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/utf8_and_uhc.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/utf8_and_win.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/releases/.pg-remote-staging/windows-x64/18.3.0/lib/uuid-ossp.dll",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "file:/src-tauri/resources/embedded-postgres/darwin-arm64/18.3.0/bin/postgres",
+      "versions": [
+        ""
+      ]
+    },
+    {
+      "package": "pkg:generic/postgresql",
+      "versions": [
+        "18.3"
+      ]
+    }
+  ],
+  "version_changed": [
+    {
+      "package": "library:bolt",
+      "from": [
+        "1.0.0"
+      ],
+      "to": [
+        "1.0.1"
+      ]
+    },
+    {
+      "package": "library:bolt-admin-core",
+      "from": [
+        "1.0.0"
+      ],
+      "to": [
+        "1.0.1"
+      ]
+    },
+    {
+      "package": "library:bolt-api",
+      "from": [
+        "1.0.0"
+      ],
+      "to": [
+        "1.0.1"
+      ]
+    },
+    {
+      "package": "library:bolt-api-core",
+      "from": [
+        "1.0.0"
+      ],
+      "to": [
+        "1.0.1"
+      ]
+    },
+    {
+      "package": "library:bolt-audit-proof",
+      "from": [
+        "1.0.0"
+      ],
+      "to": [
+        "1.0.1"
+      ]
+    },
+    {
+      "package": "library:bolt-gateway-core",
+      "from": [
+        "1.0.0"
+      ],
+      "to": [
+        "1.0.1"
+      ]
+    },
+    {
+      "package": "library:bolt-mcp-import",
+      "from": [
+        "1.0.0"
+      ],
+      "to": [
+        "1.0.1"
+      ]
+    },
+    {
+      "package": "library:bolt-prompt-guard",
+      "from": [
+        "1.0.0"
+      ],
+      "to": [
+        "1.0.1"
+      ]
+    },
+    {
+      "package": "pkg:npm/bolt",
+      "from": [
+        "1.0.0"
+      ],
+      "to": [
+        "1.0.1"
+      ]
+    },
+    {
+      "package": "pkg:npm/bolt-pwa",
+      "from": [
+        "1.0.0"
+      ],
+      "to": [
+        "1.0.1"
+      ]
+    }
+  ],
+  "license_changed": []
+}

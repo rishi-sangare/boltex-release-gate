@@ -1,0 +1,281 @@
+{
+  "schema": "boltex-gate/claims-auto@1",
+  "release": "1.0.4",
+  "notes_path": "releases/1.0.4/NOTES.md",
+  "notes_sha256": "5e4c73086b334dacc39ed9d99e55d7a36e2bc73682ba718435b39f40257c9ae9",
+  "extractor_version": 1,
+  "summary": "Boltex by Sparcle 1.0.4 and the Boltex browser extension 1.0.72 bring full browser tab management, a redesigned split-width Zen Tray with universal 1-click launches, the in-app Boltex Apps Gallery with bundled Expense Tracker (`=expenses`), guided enterprise control-plane onboarding, low-disk database resilience, and Pass 13–14 security hardening alongside Windows, Linux, Settings, and Search fixes.",
+  "sections": [
+    "New features",
+    "Security and compliance",
+    "Fixes",
+    "Upgrading"
+  ],
+  "claims": [
+    {
+      "slug": "browser-tab-management-overhaul",
+      "release": "1.0.4",
+      "section": "New features",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Browser tab management overhaul",
+      "text": "Pinned tabs now anchor cleanly to the front of a two-zone strip (`Pinned | Regular`) with accurate per-tab pinning, pointer-drag tab reordering, inline non-occluding right-click tab actions, middle-click close, next-to-opener placement, horizontal overflow auto-scroll, and keyboard tab shortcuts (`Cmd/Ctrl+1..9`, `Ctrl+Tab`, `Cmd+Ctrl+Shift+T`).",
+      "quote": "**Browser tab management overhaul.** Pinned tabs now anchor cleanly to the front of a two-zone strip (`Pinned | Regular`) with accurate per-tab pinning, pointer-drag tab reordering, inline non-occluding right-click tab actions, middle-click close, next-to-opener placement, horizontal overflow auto-scroll, and keyboard tab shortcuts (`Cmd/Ctrl+1..9`, `Ctrl+Tab`, `Cmd+Ctrl+Shift+T`).",
+      "sentences": [
+        "Pinned tabs now anchor cleanly to the front of a two-zone strip (`Pinned | Regular`) with accurate per-tab pinning, pointer-drag tab reordering, inline non-occluding right-click tab actions, middle-click close, next-to-opener placement, horizontal overflow auto-scroll, and keyboard tab shortcuts (`Cmd/Ctrl+1..9`, `Ctrl+Tab`, `Cmd+Ctrl+Shift+T`)."
+      ],
+      "line": 6,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "zen-bottom-tray-overhaul-and-universal-1-click-launch",
+      "release": "1.0.4",
+      "section": "New features",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Zen Bottom Tray overhaul & universal 1-click launch",
+      "text": "Dynamically allocates remaining tray width to inline Note chips on the left of the `|` divider while keeping pinned shortcuts right-aligned next to the compact `^` customize toggle, eliminates edge/corner hover oscillation, reveals `×` unpin controls strictly in edit mode, and launches **any** pinned scope, utility, Boltex app, saved query, or `=web` browser directly in one click.",
+      "quote": "**Zen Bottom Tray overhaul & universal 1-click launch.** Dynamically allocates remaining tray width to inline Note chips on the left of the `|` divider while keeping pinned shortcuts right-aligned next to the compact `^` customize toggle, eliminates edge/corner hover oscillation, reveals `×` unpin controls strictly in edit mode, and launches **any** pinned scope, utility, Boltex app, saved query, or `=web` browser directly in one click.",
+      "sentences": [
+        "Dynamically allocates remaining tray width to inline Note chips on the left of the `|` divider while keeping pinned shortcuts right-aligned next to the compact `^` customize toggle, eliminates edge/corner hover oscillation, reveals `×` unpin controls strictly in edit mode, and launches **any** pinned scope, utility, Boltex app, saved query, or `=web` browser directly in one click."
+      ],
+      "line": 7,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "in-app-boltex-apps-gallery-and-bundled-expense-tracker",
+      "release": "1.0.4",
+      "section": "New features",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "In-app Boltex Apps Gallery & bundled Expense Tracker (`=expenses`)",
+      "text": "Discover and install SHA-256-pinned curated apps directly inside Boltex with permission badges and actionable YAML validation banners, plus the audited offline-first Expense Tracker (`=expenses`).",
+      "quote": "**In-app Boltex Apps Gallery & bundled Expense Tracker (`=expenses`).** Discover and install SHA-256-pinned curated apps directly inside Boltex with permission badges and actionable YAML validation banners, plus the audited offline-first Expense Tracker (`=expenses`).",
+      "sentences": [
+        "Discover and install SHA-256-pinned curated apps directly inside Boltex with permission badges and actionable YAML validation banners, plus the audited offline-first Expense Tracker (`=expenses`)."
+      ],
+      "line": 8,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "guided-enterprise-setup-live-pii-probe-and-storage-health",
+      "release": "1.0.4",
+      "section": "New features",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Guided enterprise setup, live PII probe & storage health",
+      "text": "Adds a 5-step onboarding checklist in Enterprise Admin, inline \"Verify Live PII Masking\" and Coding Agent Connect health cards, a low-disk database circuit breaker with bounded retention compaction, and a Settings Storage & Health view.",
+      "quote": "**Guided enterprise setup, live PII probe & storage health.** Adds a 5-step onboarding checklist in Enterprise Admin, inline \"Verify Live PII Masking\" and Coding Agent Connect health cards, a low-disk database circuit breaker with bounded retention compaction, and a Settings Storage & Health view.",
+      "sentences": [
+        "Adds a 5-step onboarding checklist in Enterprise Admin, inline \"Verify Live PII Masking\" and Coding Agent Connect health cards, a low-disk database circuit breaker with bounded retention compaction, and a Settings Storage & Health view."
+      ],
+      "line": 9,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "windows-installer-reparse-point-and-legacy-purge-hardening",
+      "release": "1.0.4",
+      "section": "Security and compliance",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Windows installer reparse-point & legacy purge hardening",
+      "text": "Hardened Windows preinstall checks against directory junctions/reparse points with fail-closed attribute verification and safe recursive cleanup of orphaned legacy folders.",
+      "quote": "**Windows installer reparse-point & legacy purge hardening.** Hardened Windows preinstall checks against directory junctions/reparse points with fail-closed attribute verification and safe recursive cleanup of orphaned legacy folders.",
+      "sentences": [
+        "Hardened Windows preinstall checks against directory junctions/reparse points with fail-closed attribute verification and safe recursive cleanup of orphaned legacy folders."
+      ],
+      "line": 13,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "endpoint-command-acknowledgment-binding-and-anti-replay",
+      "release": "1.0.4",
+      "section": "Security and compliance",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Endpoint command acknowledgment binding & anti-replay",
+      "text": "Enforced target device and user binding, command expiry and clock-skew validation, and deduplicated acknowledgments alongside Agent Gateway DLP and token-binding hardening.",
+      "quote": "**Endpoint command acknowledgment binding & anti-replay.** Enforced target device and user binding, command expiry and clock-skew validation, and deduplicated acknowledgments alongside Agent Gateway DLP and token-binding hardening.",
+      "sentences": [
+        "Enforced target device and user binding, command expiry and clock-skew validation, and deduplicated acknowledgments alongside Agent Gateway DLP and token-binding hardening."
+      ],
+      "line": 14,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "masked-otp-and-68-digit-code-protection-1-0-72",
+      "release": "1.0.4",
+      "section": "Security and compliance",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Masked OTP & 6–8 digit code protection (`1.0.72`)",
+      "text": "Excluded one-time-code fields (including masked password inputs) from login password capture and rejected 6–8 digit verification codes across both browser extension (`1.0.72`) and native login capture.",
+      "quote": "**Masked OTP & 6–8 digit code protection (`1.0.72`).** Excluded one-time-code fields (including masked password inputs) from login password capture and rejected 6–8 digit verification codes across both browser extension (`1.0.72`) and native login capture.",
+      "sentences": [
+        "Excluded one-time-code fields (including masked password inputs) from login password capture and rejected 6–8 digit verification codes across both browser extension (`1.0.72`) and native login capture."
+      ],
+      "line": 15,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "browser-tab-session-and-fallback-url-scheme-guard",
+      "release": "1.0.4",
+      "section": "Security and compliance",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Browser tab session & fallback URL scheme guard",
+      "text": "Enforced strict `http:`/`https:` scheme validation across persisted tab sessions, recent history, and web fallback opens.",
+      "quote": "**Browser tab session & fallback URL scheme guard.** Enforced strict `http:`/`https:` scheme validation across persisted tab sessions, recent history, and web fallback opens.",
+      "sentences": [
+        "Enforced strict `http:`/`https:` scheme validation across persisted tab sessions, recent history, and web fallback opens."
+      ],
+      "line": 16,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "dependency-security-updates",
+      "release": "1.0.4",
+      "section": "Security and compliance",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Dependency security updates",
+      "text": "Cleared 36 Dependabot advisories across TypeScript and Rust workspaces (including critical Vite dev-server RCE and OpenTelemetry baggage allocation), leaving zero Critical or High vulnerabilities.",
+      "quote": "**Dependency security updates.** Cleared 36 Dependabot advisories across TypeScript and Rust workspaces (including critical Vite dev-server RCE and OpenTelemetry baggage allocation), leaving zero Critical or High vulnerabilities.",
+      "sentences": [
+        "Cleared 36 Dependabot advisories across TypeScript and Rust workspaces (including critical Vite dev-server RCE and OpenTelemetry baggage allocation), leaving zero Critical or High vulnerabilities."
+      ],
+      "line": 17,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "autofill-and-search-reliability",
+      "release": "1.0.4",
+      "section": "Fixes",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Autofill & Search reliability",
+      "text": "Synced modern frontend framework value state on browser fill, disambiguated same-site vault accounts in the extension panel with bounded scrolling, prevented slow searches from clearing already-rendered launcher results on timeout, and kept Zen Utilities visible after collapsing panels.",
+      "quote": "**Autofill & Search reliability.** Synced modern frontend framework value state on browser fill, disambiguated same-site vault accounts in the extension panel with bounded scrolling, prevented slow searches from clearing already-rendered launcher results on timeout, and kept Zen Utilities visible after collapsing panels.",
+      "sentences": [
+        "Synced modern frontend framework value state on browser fill, disambiguated same-site vault accounts in the extension panel with bounded scrolling, prevented slow searches from clearing already-rendered launcher results on timeout, and kept Zen Utilities visible after collapsing panels."
+      ],
+      "line": 21,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "windows-and-linux-desktop-fixes",
+      "release": "1.0.4",
+      "section": "Fixes",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Windows & Linux desktop fixes",
+      "text": "Preserved Windows install scope across updates, isolated multi-user uninstall cleanup to the active install location, cleaned up legacy shortcuts/startup entries, fixed Windows taskbar icon identity and in-app browser camera/microphone permissions, and routed Linux single-instance launches cleanly onto the main UI thread.",
+      "quote": "**Windows & Linux desktop fixes.** Preserved Windows install scope across updates, isolated multi-user uninstall cleanup to the active install location, cleaned up legacy shortcuts/startup entries, fixed Windows taskbar icon identity and in-app browser camera/microphone permissions, and routed Linux single-instance launches cleanly onto the main UI thread.",
+      "sentences": [
+        "Preserved Windows install scope across updates, isolated multi-user uninstall cleanup to the active install location, cleaned up legacy shortcuts/startup entries, fixed Windows taskbar icon identity and in-app browser camera/microphone permissions, and routed Linux single-instance launches cleanly onto the main UI thread."
+      ],
+      "line": 22,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "settings-workspace-and-sync-ux",
+      "release": "1.0.4",
+      "section": "Fixes",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Settings, Workspace & Sync UX",
+      "text": "Fixed Settings Sync loopback TLS and Google Drive reconnect flows, Settings Search deep-linking and narrow-pane command alignment, Trigger Templates empty states, Pilot Report share button layout, Terminal panel close control and double search focus rings, focus stability across scope chips, sign-out reload flicker, false-positive `\"Connection Degraded\"` toasts, and Windows `Ctrl` shortcut hints.",
+      "quote": "**Settings, Workspace & Sync UX.** Fixed Settings Sync loopback TLS and Google Drive reconnect flows, Settings Search deep-linking and narrow-pane command alignment, Trigger Templates empty states, Pilot Report share button layout, Terminal panel close control and double search focus rings, focus stability across scope chips, sign-out reload flicker, false-positive `\"Connection Degraded\"` toasts, and Windows `Ctrl` shortcut hints.",
+      "sentences": [
+        "Fixed Settings Sync loopback TLS and Google Drive reconnect flows, Settings Search deep-linking and narrow-pane command alignment, Trigger Templates empty states, Pilot Report share button layout, Terminal panel close control and double search focus rings, focus stability across scope chips, sign-out reload flicker, false-positive `\"Connection Degraded\"` toasts, and Windows `Ctrl` shortcut hints."
+      ],
+      "line": 23,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "upgrade-in-place",
+      "release": "1.0.4",
+      "section": "Upgrading",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": null,
+      "text": "Update in place from `1.0.3` on macOS, Windows, and Linux. All local Vault data, settings, and connected accounts carry over unchanged.",
+      "quote": "Update in place from `1.0.3` on macOS, Windows, and Linux. All local Vault data, settings, and connected accounts carry over unchanged.",
+      "sentences": [
+        "Update in place from `1.0.3` on macOS, Windows, and Linux.",
+        "All local Vault data, settings, and connected accounts carry over unchanged."
+      ],
+      "line": 27,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "bundled-extension-version",
+      "release": "1.0.4",
+      "section": "Upgrading",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": null,
+      "text": "The bundled browser extension updates to `1.0.72` automatically.",
+      "quote": "The bundled browser extension updates to `1.0.72` automatically.",
+      "sentences": [
+        "The bundled browser extension updates to `1.0.72` automatically."
+      ],
+      "line": 28,
+      "is_claim": true,
+      "children": []
+    }
+  ],
+  "curated": false,
+  "needs_curation": true,
+  "uncurated_slugs": [
+    "browser-tab-management-overhaul",
+    "zen-bottom-tray-overhaul-and-universal-1-click-launch",
+    "in-app-boltex-apps-gallery-and-bundled-expense-tracker",
+    "guided-enterprise-setup-live-pii-probe-and-storage-health",
+    "windows-installer-reparse-point-and-legacy-purge-hardening",
+    "endpoint-command-acknowledgment-binding-and-anti-replay",
+    "masked-otp-and-68-digit-code-protection-1-0-72",
+    "browser-tab-session-and-fallback-url-scheme-guard",
+    "dependency-security-updates",
+    "autofill-and-search-reliability",
+    "windows-and-linux-desktop-fixes",
+    "settings-workspace-and-sync-ux",
+    "upgrade-in-place",
+    "bundled-extension-version"
+  ],
+  "registry_slugs_not_in_notes": [],
+  "counts": {
+    "claims": 14,
+    "top_level": 14,
+    "sub_bullets": 0,
+    "not_claims": 0,
+    "curated": 0
+  }
+}

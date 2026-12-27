@@ -1,0 +1,17 @@
+{
+  "name": "boltex-gate-extension",
+  "private": true,
+  "description": "Playwright suite that loads the Chrome and Firefox extensions shipped in a Boltex release (unpaired).",
+  "scripts": {
+    "test": "playwright test",
+    "test:chrome": "playwright test --project=chrome",
+    "test:firefox": "playwright test --project=firefox"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.58.2",
+    "@types/node": "^20.11.0",
+    "@types/ws": "^8.18.2",
+    "typescript": "^5.4.0",
+    "ws": "^8.23.4"
+  }
+}

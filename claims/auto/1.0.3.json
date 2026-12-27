@@ -1,0 +1,190 @@
+{
+  "schema": "boltex-gate/claims-auto@1",
+  "release": "1.0.3",
+  "notes_path": "releases/1.0.3/NOTES.md",
+  "notes_sha256": "6f861829e75cb9185060222da94610b0a5c3a8265a1742c9dba094e504e4c999",
+  "extractor_version": 1,
+  "summary": "Boltex by Sparcle 1.0.3 and the Boltex browser extension 1.0.70 deliver deep cross-boundary security hardening across the desktop app, local bridge, browser DLP guards, enterprise multi-tenancy, Boltex Apps sandboxes, and document ingestion, alongside safe rich chat renderers and Windows/startup reliability fixes.",
+  "sections": [
+    "Security and compliance",
+    "New features and improvements",
+    "Upgrading"
+  ],
+  "claims": [
+    {
+      "slug": "cross-boundary-desktop-extension-and-local-bridge-isolation",
+      "release": "1.0.3",
+      "section": "Security and compliance",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Cross-boundary desktop, extension, and local bridge isolation (`1.0.70`)",
+      "text": "Restricted desktop launcher, terminal, agent protocol, channel, and sync routes to authorized first-party callers with explicit user gesture verification, routed desktop launcher vault fill over native desktop IPC, tightened browser-extension origin boundaries across Chrome, Firefox, and Safari, and disabled debug-only binary and database path environment overrides in release builds.",
+      "quote": "**Cross-boundary desktop, extension, and local bridge isolation (`1.0.70`).** Restricted desktop launcher, terminal, agent protocol, channel, and sync routes to authorized first-party callers with explicit user gesture verification, routed desktop launcher vault fill over native desktop IPC, tightened browser-extension origin boundaries across Chrome, Firefox, and Safari, and disabled debug-only binary and database path environment overrides in release builds.",
+      "sentences": [
+        "Restricted desktop launcher, terminal, agent protocol, channel, and sync routes to authorized first-party callers with explicit user gesture verification, routed desktop launcher vault fill over native desktop IPC, tightened browser-extension origin boundaries across Chrome, Firefox, and Safari, and disabled debug-only binary and database path environment overrides in release builds."
+      ],
+      "line": 6,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "hardened-browser-dlp-popup-and-subframe-screening",
+      "release": "1.0.3",
+      "section": "Security and compliance",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Hardened browser DLP, popup, and subframe screening",
+      "text": "Extended in-browser egress screening across web requests, background beacons, real-time sockets, form submissions, peer data channels, and streaming transports, enforced direct DLP and Shadow-IT screening on macOS popup windows, and prevented cross-origin top frames from downgrading subframe protection tiers.",
+      "quote": "**Hardened browser DLP, popup, and subframe screening.** Extended in-browser egress screening across web requests, background beacons, real-time sockets, form submissions, peer data channels, and streaming transports, enforced direct DLP and Shadow-IT screening on macOS popup windows, and prevented cross-origin top frames from downgrading subframe protection tiers.",
+      "sentences": [
+        "Extended in-browser egress screening across web requests, background beacons, real-time sockets, form submissions, peer data channels, and streaming transports, enforced direct DLP and Shadow-IT screening on macOS popup windows, and prevented cross-origin top frames from downgrading subframe protection tiers."
+      ],
+      "line": 7,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "tightened-enterprise-multi-tenant-mcp-and-session-revocation",
+      "release": "1.0.3",
+      "section": "Security and compliance",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Tightened enterprise multi-tenant, MCP, and session revocation controls",
+      "text": "Isolated personal and consumer-domain accounts to per-user tenant boundaries, enforced user-tier MCP ownership checks, immediately disconnected active tunnel sessions and revoked device tokens on logout, deactivation, or device removal, hardened MCP OAuth CSRF/replay protection and Agent Gateway model budget checks, and added prompt and memory boundary fencing across agent resumption, triggers, live steering, and activity memory.",
+      "quote": "**Tightened enterprise multi-tenant, MCP, and session revocation controls.** Isolated personal and consumer-domain accounts to per-user tenant boundaries, enforced user-tier MCP ownership checks, immediately disconnected active tunnel sessions and revoked device tokens on logout, deactivation, or device removal, hardened MCP OAuth CSRF/replay protection and Agent Gateway model budget checks, and added prompt and memory boundary fencing across agent resumption, triggers, live steering, and activity memory.",
+      "sentences": [
+        "Isolated personal and consumer-domain accounts to per-user tenant boundaries, enforced user-tier MCP ownership checks, immediately disconnected active tunnel sessions and revoked device tokens on logout, deactivation, or device removal, hardened MCP OAuth CSRF/replay protection and Agent Gateway model budget checks, and added prompt and memory boundary fencing across agent resumption, triggers, live steering, and activity memory."
+      ],
+      "line": 8,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "hardened-boltex-apps-sandboxes-command-policy-and-document",
+      "release": "1.0.3",
+      "section": "Security and compliance",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Hardened Boltex Apps sandboxes, command policy, and document ingestion",
+      "text": "Tightened macOS Seatbelt, Linux, and Windows sandbox isolation for Boltex Apps and `.boltpack` installs, closed command-policy interpreter and redirect bypasses, hardened PDF, ZIP, and Office ingestion preflight guards, and removed vulnerable archive and bundler dependencies.",
+      "quote": "**Hardened Boltex Apps sandboxes, command policy, and document ingestion.** Tightened macOS Seatbelt, Linux, and Windows sandbox isolation for Boltex Apps and `.boltpack` installs, closed command-policy interpreter and redirect bypasses, hardened PDF, ZIP, and Office ingestion preflight guards, and removed vulnerable archive and bundler dependencies.",
+      "sentences": [
+        "Tightened macOS Seatbelt, Linux, and Windows sandbox isolation for Boltex Apps and `.boltpack` installs, closed command-policy interpreter and redirect bypasses, hardened PDF, ZIP, and Office ingestion preflight guards, and removed vulnerable archive and bundler dependencies."
+      ],
+      "line": 9,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "safe-rich-renderers-in-ai-chat",
+      "release": "1.0.3",
+      "section": "New features and improvements",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Safe rich renderers in AI chat",
+      "text": "Added safe client-side rendering (including KaTeX math and structured formatting) for AI chat responses.",
+      "quote": "**Safe rich renderers in AI chat.** Added safe client-side rendering (including KaTeX math and structured formatting) for AI chat responses.",
+      "sentences": [
+        "Added safe client-side rendering (including KaTeX math and structured formatting) for AI chat responses."
+      ],
+      "line": 13,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "windows-installer-taskbar-and-splash-polish",
+      "release": "1.0.3",
+      "section": "New features and improvements",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Windows installer, taskbar, and splash polish",
+      "text": "Fixed Windows taskbar icon and app identity, restored Start Menu and Desktop shortcuts during upgrades, aligned Boltex branding on the startup splash screen, and hardened Windows installer hooks.",
+      "quote": "**Windows installer, taskbar, and splash polish.** Fixed Windows taskbar icon and app identity, restored Start Menu and Desktop shortcuts during upgrades, aligned Boltex branding on the startup splash screen, and hardened Windows installer hooks.",
+      "sentences": [
+        "Fixed Windows taskbar icon and app identity, restored Start Menu and Desktop shortcuts during upgrades, aligned Boltex branding on the startup splash screen, and hardened Windows installer hooks."
+      ],
+      "line": 14,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "startup-database-recovery-and-ui-fixes",
+      "release": "1.0.3",
+      "section": "New features and improvements",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Startup database recovery and UI fixes",
+      "text": "Verified reused embedded PostgreSQL credentials and improved database auth error classification on startup, fixed Google Drive sync UI and lazy-collapsed settings card expansion on deep-link retry, kept the Full mode pill visible while searching in Zen mode, and tinted the middle pane consistently when changing accent color.",
+      "quote": "**Startup database recovery and UI fixes.** Verified reused embedded PostgreSQL credentials and improved database auth error classification on startup, fixed Google Drive sync UI and lazy-collapsed settings card expansion on deep-link retry, kept the Full mode pill visible while searching in Zen mode, and tinted the middle pane consistently when changing accent color.",
+      "sentences": [
+        "Verified reused embedded PostgreSQL credentials and improved database auth error classification on startup, fixed Google Drive sync UI and lazy-collapsed settings card expansion on deep-link retry, kept the Full mode pill visible while searching in Zen mode, and tinted the middle pane consistently when changing accent color."
+      ],
+      "line": 15,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "upgrade-in-place",
+      "release": "1.0.3",
+      "section": "Upgrading",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": null,
+      "text": "Update in place from `1.0.2` on macOS, Windows, and Linux. All local Vault data, settings, and connected accounts carry over unchanged.",
+      "quote": "Update in place from `1.0.2` on macOS, Windows, and Linux. All local Vault data, settings, and connected accounts carry over unchanged.",
+      "sentences": [
+        "Update in place from `1.0.2` on macOS, Windows, and Linux.",
+        "All local Vault data, settings, and connected accounts carry over unchanged."
+      ],
+      "line": 19,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "bundled-extension-version",
+      "release": "1.0.3",
+      "section": "Upgrading",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": null,
+      "text": "The bundled browser extension updates to `1.0.70` automatically.",
+      "quote": "The bundled browser extension updates to `1.0.70` automatically.",
+      "sentences": [
+        "The bundled browser extension updates to `1.0.70` automatically."
+      ],
+      "line": 20,
+      "is_claim": true,
+      "children": []
+    }
+  ],
+  "curated": false,
+  "needs_curation": true,
+  "uncurated_slugs": [
+    "cross-boundary-desktop-extension-and-local-bridge-isolation",
+    "hardened-browser-dlp-popup-and-subframe-screening",
+    "tightened-enterprise-multi-tenant-mcp-and-session-revocation",
+    "hardened-boltex-apps-sandboxes-command-policy-and-document",
+    "safe-rich-renderers-in-ai-chat",
+    "windows-installer-taskbar-and-splash-polish",
+    "startup-database-recovery-and-ui-fixes",
+    "upgrade-in-place",
+    "bundled-extension-version"
+  ],
+  "registry_slugs_not_in_notes": [],
+  "counts": {
+    "claims": 9,
+    "top_level": 9,
+    "sub_bullets": 0,
+    "not_claims": 0,
+    "curated": 0
+  }
+}

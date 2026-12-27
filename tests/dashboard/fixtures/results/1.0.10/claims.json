@@ -1,0 +1,59 @@
+{
+  "schema": "boltex-gate/result@1",
+  "fixture": true,
+  "suite": "claims",
+  "version": "1.0.10",
+  "platform": "any",
+  "started_at": "2026-12-27T10:30:00Z",
+  "finished_at": "2026-12-27T10:36:30Z",
+  "duration_s": 390.0,
+  "gate_commit": "fixture-0000000000000000000000000000000000",
+  "runner": {
+    "os": "linux",
+    "os_release": "6.8.0-1017-azure",
+    "arch": "x86_64",
+    "ci": true,
+    "runner_name": "fixture-ubuntu-24.04",
+    "run_url": null
+  },
+  "summary": {
+    "pass": 1,
+    "fail": 0,
+    "warn": 0,
+    "skip": 1,
+    "manual": 0,
+    "error": 0
+  },
+  "checks": [
+    {
+      "id": "claims.1.0.10.update-in-place",
+      "title": "Update in place",
+      "status": "pass",
+      "asset": null,
+      "expected": null,
+      "actual": null,
+      "metrics": {},
+      "evidence": [
+        "releases/1.0.10/NOTES.md"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.10.faster-launcher",
+      "title": "Faster launcher",
+      "status": "skip",
+      "asset": null,
+      "expected": null,
+      "actual": null,
+      "metrics": {},
+      "evidence": [
+        "releases/1.0.10/NOTES.md"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    }
+  ]
+}

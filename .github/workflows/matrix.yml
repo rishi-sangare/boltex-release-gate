@@ -1,0 +1,156 @@
+# Install / upgrade / uninstall matrix for one Boltex release on three OS runners.
+# Each OS job: install N-1 with the native package, launch, upgrade in place to N,
+# measure idle RAM/CPU and disk, run the CLI, uninstall the official way, diff the
+# machine against a snapshot taken before the first install. Then the same for the
+# second package format of that OS. See matrix/README.md.
+#
+# Logs and artifacts can become public: the gate prints summaries only, uploads
+# results/ and installer logs, and never uploads private/ (sensitive details stay on
+# the runner and leave it only as one sealed blob; the public result leaves them out).
+name: matrix
+on:
+  workflow_call:
+    inputs:
+      version:
+        type: string
+        required: false
+        default: ""
+      idle_seconds:
+        type: string
+        required: false
+        default: "300"
+      only:
+        type: string
+        required: false
+        default: ""
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Boltex version (default: latest recorded)"
+        required: false
+        default: ""
+      idle_seconds:
+        description: "Idle sampling window in seconds"
+        required: false
+        default: "300"
+      only:
+        description: "Run one platform only (linux-x86_64, darwin-aarch64, windows-x86_64); empty = all"
+        required: false
+        default: ""
+permissions:
+  contents: read
+
+jobs:
+  resolve:
+    runs-on: ubuntu-24.04
+    outputs:
+      version: ${{ steps.v.outputs.version }}
+      previous: ${{ steps.v.outputs.previous }}
+      include: ${{ steps.m.outputs.include }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - id: v
+        run: |
+          v="${{ inputs.version }}"
+          [ -n "$v" ] || v="$(uv run gate latest)"
+          p="$(uv run gate previous "$v")"
+          echo "version=$v" >> "$GITHUB_OUTPUT"
+          echo "previous=$p" >> "$GITHUB_OUTPUT"
+          echo "matrix: $p -> $v"
+      - id: m
+        run: |
+          all='[{"os":"ubuntu-24.04","platform":"linux-x86_64"},{"os":"macos-15","platform":"darwin-aarch64"},{"os":"windows-2022","platform":"windows-x86_64"}]'
+          only="${{ inputs.only }}"
+          if [ -n "$only" ]; then sel=$(echo "$all" | jq -c --arg p "$only" '[.[]|select(.platform==$p)]'); else sel="$all"; fi
+          echo "include=$sel" >> "$GITHUB_OUTPUT"
+
+  run:
+    needs: resolve
+    strategy:
+      fail-fast: false
+      matrix:
+        include: ${{ fromJSON(needs.resolve.outputs.include) }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 100
+    defaults:
+      run:
+        shell: bash
+    env:
+      V: ${{ needs.resolve.outputs.version }}
+      P: ${{ needs.resolve.outputs.previous }}
+      IDLE_SECONDS: ${{ inputs.idle_seconds || '300' }}
+      PYTHONUNBUFFERED: "1"
+      MATRIX_RUNNER_LABEL: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - name: Scratch folders (outside the repo and every scanned folder)
+        run: |
+          t="${RUNNER_TEMP}"
+          echo "MATRIX_WORK=$t/mx" >> "$GITHUB_ENV"
+          echo "BOLTEX_CACHE=$t/mx-cache" >> "$GITHUB_ENV"
+          echo "BOLTEX_PRIVATE=$t/mx-private" >> "$GITHUB_ENV"
+      - run: uv sync
+      - name: Linux prerequisites
+        if: runner.os == 'Linux'
+        run: sh matrix/scripts/linux-deps.sh
+      - name: Install, upgrade, measure, uninstall
+        timeout-minutes: 85
+        run: |
+          wrap=""
+          [ "$RUNNER_OS" = "Linux" ] && wrap="bash matrix/scripts/linux-run.sh"
+          $wrap uv run python -m matrix run --version "$V" --previous "$P" --platform "${{ matrix.platform }}"
+      - name: Write the result file
+        if: always()
+        run: uv run python -m matrix report --version "$V" --platform "${{ matrix.platform }}"
+      - name: Seal private details (ciphertext only; see gate/seal.py)
+        if: always()
+        run: uv run gate seal --in "$BOLTEX_PRIVATE" --out _sealed
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sealed-matrix-${{ matrix.platform }}
+          path: _sealed/
+          retention-days: 1
+          if-no-files-found: error
+      - name: Stage artifacts
+        if: always()
+        run: uv run python -m matrix stage --version "$V" --platform "${{ matrix.platform }}" --out _upload --logs-out _logs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: results-matrix-${{ matrix.platform }}
+          path: _upload/
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: logs-matrix-${{ matrix.platform }}
+          path: _logs/
+          retention-days: 7
+          if-no-files-found: error
+
+  collect:
+    needs: [resolve, run]
+    if: always() && needs.resolve.result == 'success'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: results-matrix-*
+          path: _artifacts
+      - name: Merge into results/<version>/ and validate
+        run: |
+          v="${{ needs.resolve.outputs.version }}"
+          mkdir -p "results/$v"
+          find _artifacts -path "*/results/$v/*" -type f -exec cp -v {} "results/$v/" \;
+          uv run gate validate
+          ls -la "results/$v"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: matrix-collected-${{ needs.resolve.outputs.version }}
+          path: results/

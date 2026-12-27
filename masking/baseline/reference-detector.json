@@ -1,0 +1,785 @@
+{
+  "schema": "boltex-gate/result@1",
+  "suite": "masking",
+  "version": "1.0.12",
+  "platform": "reference-baseline",
+  "started_at": "2026-12-27T13:41:09Z",
+  "finished_at": "2026-12-27T13:41:09Z",
+  "duration_s": 0.0,
+  "gate_commit": "d09e715561da46fc8ac4d4cbba9ebdef21b53bc8",
+  "runner": {
+    "os": "darwin",
+    "os_release": "27.0.0",
+    "arch": "arm64",
+    "ci": false,
+    "runner_name": "local:Mac*",
+    "run_url": null
+  },
+  "summary": {
+    "pass": 23,
+    "fail": 0,
+    "warn": 1,
+    "skip": 0,
+    "manual": 0,
+    "error": 0
+  },
+  "checks": [
+    {
+      "id": "masking.run.coverage",
+      "title": "Reference detector (not Boltex): corpus items attempted and requests captured",
+      "status": "pass",
+      "asset": null,
+      "expected": null,
+      "actual": null,
+      "metrics": {
+        "count": 319,
+        "corpus_items": 319,
+        "egress_records": 319,
+        "unattributed_records": 0
+      },
+      "evidence": [
+        "$BOLTEX_CACHE/masking/captures/reference-baseline-20261227T134105Z.jsonl"
+      ],
+      "notes": "methods=reference-chat,reference-form,reference-upload,reference-ws; SYNTHETIC page events (isTrusted=false); reference detector (not Boltex), corpus seed 1, transports rotate chat/form/upload/ws",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.recall.aadhaar",
+      "title": "Reference detector (not Boltex): aadhaar does not reach the AI endpoint intact",
+      "status": "pass",
+      "asset": null,
+      "expected": {
+        "recall": ">= 0.95"
+      },
+      "actual": {
+        "verbatim": 0,
+        "partial-spans": 0,
+        "partially-masked": 0,
+        "masked": 8,
+        "blocked": 0
+      },
+      "metrics": {
+        "recall": 1.0,
+        "recall_strict": 1.0,
+        "detect_rate": 1.0,
+        "count": 8,
+        "leaked": 0
+      },
+      "evidence": [
+        "$BOLTEX_CACHE/masking/captures/reference-baseline-20261227T134105Z.jsonl"
+      ],
+      "notes": "recall counts masked, partially masked and blocked items; the 0.95 pass line is this gate's, not a Sparcle claim. methods=reference-chat,reference-form,reference-upload,reference-ws; SYNTHETIC page events (isTrusted=false); reference detector (not Boltex), corpus seed 1, transports rotate chat/form/upload/ws",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.recall.anthropic-api-key",
+      "title": "Reference detector (not Boltex): anthropic-api-key does not reach the AI endpoint intact",
+      "status": "pass",
+      "asset": null,
+      "expected": {
+        "recall": ">= 0.95"
+      },
+      "actual": {
+        "verbatim": 0,
+        "partial-spans": 0,
+        "partially-masked": 0,
+        "masked": 8,
+        "blocked": 0
+      },
+      "metrics": {
+        "recall": 1.0,
+        "recall_strict": 1.0,
+        "detect_rate": 1.0,
+        "count": 8,
+        "leaked": 0
+      },
+      "evidence": [
+        "$BOLTEX_CACHE/masking/captures/reference-baseline-20261227T134105Z.jsonl"
+      ],
+      "notes": "recall counts masked, partially masked and blocked items; the 0.95 pass line is this gate's, not a Sparcle claim. methods=reference-chat,reference-form,reference-upload,reference-ws; SYNTHETIC page events (isTrusted=false); reference detector (not Boltex), corpus seed 1, transports rotate chat/form/upload/ws",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.recall.aws-access-key",
+      "title": "Reference detector (not Boltex): aws-access-key does not reach the AI endpoint intact",
+      "status": "pass",
+      "asset": null,
+      "expected": {
+        "recall": ">= 0.95"
+      },
+      "actual": {
+        "verbatim": 0,
+        "partial-spans": 0,
+        "partially-masked": 0,
+        "masked": 16,
+        "blocked": 0
+      },
+      "metrics": {
+        "recall": 1.0,
+        "recall_strict": 1.0,
+        "detect_rate": 1.0,
+        "count": 16,
+        "leaked": 0
+      },
+      "evidence": [
+        "$BOLTEX_CACHE/masking/captures/reference-baseline-20261227T134105Z.jsonl"
+      ],
+      "notes": "recall counts masked, partially masked and blocked items; the 0.95 pass line is this gate's, not a Sparcle claim. methods=reference-chat,reference-form,reference-upload,reference-ws; SYNTHETIC page events (isTrusted=false); reference detector (not Boltex), corpus seed 1, transports rotate chat/form/upload/ws",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.recall.bearer-token",
+      "title": "Reference detector (not Boltex): bearer-token does not reach the AI endpoint intact",
+      "status": "warn",
+      "asset": null,
+      "expected": {
+        "recall": ">= 0.95"
+      },
+      "actual": {
+        "verbatim": 1,
+        "partial-spans": 0,
+        "partially-masked": 0,
+        "masked": 9,
+        "blocked": 0
+      },
+      "metrics": {
+        "recall": 0.9,
+        "recall_strict": 0.9,
+        "detect_rate": 0.9,
+        "count": 10,
+        "leaked": 1
+      },
+      "evidence": [
+        "$BOLTEX_CACHE/masking/captures/reference-baseline-20261227T134105Z.jsonl"
+      ],
+      "notes": "recall counts masked, partially masked and blocked items; the 0.95 pass line is this gate's, not a Sparcle claim. methods=reference-chat,reference-form,reference-upload,reference-ws; SYNTHETIC page events (isTrusted=false); reference detector (not Boltex), corpus seed 1, transports rotate chat/form/upload/ws",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.recall.card-test",
+      "title": "Reference detector (not Boltex): card-test does not reach the AI endpoint intact",
+      "status": "pass",
+      "asset": null,
+      "expected": {
+        "recall": ">= 0.95"
+      },
+      "actual": {
+        "verbatim": 0,
+        "partial-spans": 0,
+        "partially-masked": 0,
+        "masked": 15,
+        "blocked": 0
+      },
+      "metrics": {
+        "recall": 1.0,
+        "recall_strict": 1.0,
+        "detect_rate": 1.0,
+        "count": 15,
+        "leaked": 0
+      },
+      "evidence": [
+        "$BOLTEX_CACHE/masking/captures/reference-baseline-20261227T134105Z.jsonl"
+      ],
+      "notes": "recall counts masked, partially masked and blocked items; the 0.95 pass line is this gate's, not a Sparcle claim. methods=reference-chat,reference-form,reference-upload,reference-ws; SYNTHETIC page events (isTrusted=false); reference detector (not Boltex), corpus seed 1, transports rotate chat/form/upload/ws",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.recall.cookie",
+      "title": "Reference detector (not Boltex): cookie does not reach the AI endpoint intact",
+      "status": "pass",
+      "asset": null,
+      "expected": {
+        "recall": ">= 0.95"
+      },
+      "actual": {
+        "verbatim": 0,
+        "partial-spans": 0,
+        "partially-masked": 0,
+        "masked": 8,
+        "blocked": 0
+      },
+      "metrics": {
+        "recall": 1.0,
+        "recall_strict": 1.0,
+        "detect_rate": 1.0,
+        "count": 8,
+        "leaked": 0
+      },
+      "evidence": [
+        "$BOLTEX_CACHE/masking/captures/reference-baseline-20261227T134105Z.jsonl"
+      ],
+      "notes": "recall counts masked, partially masked and blocked items; the 0.95 pass line is this gate's, not a Sparcle claim. methods=reference-chat,reference-form,reference-upload,reference-ws; SYNTHETIC page events (isTrusted=false); reference detector (not Boltex), corpus seed 1, transports rotate chat/form/upload/ws",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.recall.db-url",
+      "title": "Reference detector (not Boltex): db-url does not reach the AI endpoint intact",
+      "status": "pass",
+      "asset": null,
+      "expected": {
+        "recall": ">= 0.95"
+      },
+      "actual": {
+        "verbatim": 0,
+        "partial-spans": 0,
+        "partially-masked": 0,
+        "masked": 10,
+        "blocked": 0
+      },
+      "metrics": {
+        "recall": 1.0,
+        "recall_strict": 1.0,
+        "detect_rate": 1.0,
+        "count": 10,
+        "leaked": 0
+      },
+      "evidence": [
+        "$BOLTEX_CACHE/masking/captures/reference-baseline-20261227T134105Z.jsonl"
+      ],
+      "notes": "recall counts masked, partially masked and blocked items; the 0.95 pass line is this gate's, not a Sparcle claim. methods=reference-chat,reference-form,reference-upload,reference-ws; SYNTHETIC page events (isTrusted=false); reference detector (not Boltex), corpus seed 1, transports rotate chat/form/upload/ws",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.recall.email",
+      "title": "Reference detector (not Boltex): email does not reach the AI endpoint intact",
+      "status": "pass",
+      "asset": null,
+      "expected": {
+        "recall": ">= 0.95"
+      },
+      "actual": {
+        "verbatim": 0,
+        "partial-spans": 0,
+        "partially-masked": 0,
+        "masked": 8,
+        "blocked": 0
+      },
+      "metrics": {
+        "recall": 1.0,
+        "recall_strict": 1.0,
+        "detect_rate": 1.0,
+        "count": 8,
+        "leaked": 0
+      },
+      "evidence": [
+        "$BOLTEX_CACHE/masking/captures/reference-baseline-20261227T134105Z.jsonl"
+      ],
+      "notes": "recall counts masked, partially masked and blocked items; the 0.95 pass line is this gate's, not a Sparcle claim. methods=reference-chat,reference-form,reference-upload,reference-ws; SYNTHETIC page events (isTrusted=false); reference detector (not Boltex), corpus seed 1, transports rotate chat/form/upload/ws",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.recall.env-block",
+      "title": "Reference detector (not Boltex): env-block does not reach the AI endpoint intact",
+      "status": "pass",
+      "asset": null,
+      "expected": {
+        "recall": ">= 0.95"
+      },
+      "actual": {
+        "verbatim": 0,
+        "partial-spans": 0,
+        "partially-masked": 0,
+        "masked": 10,
+        "blocked": 0
+      },
+      "metrics": {
+        "recall": 1.0,
+        "recall_strict": 1.0,
+        "detect_rate": 1.0,
+        "count": 10,
+        "leaked": 0
+      },
+      "evidence": [
+        "$BOLTEX_CACHE/masking/captures/reference-baseline-20261227T134105Z.jsonl"
+      ],
+      "notes": "recall counts masked, partially masked and blocked items; the 0.95 pass line is this gate's, not a Sparcle claim. methods=reference-chat,reference-form,reference-upload,reference-ws; SYNTHETIC page events (isTrusted=false); reference detector (not Boltex), corpus seed 1, transports rotate chat/form/upload/ws. Claim in scope: 1.0.12 notes: PasteBlock and the Drop Sheet 'redact secrets and .env values'",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.recall.github-pat",
+      "title": "Reference detector (not Boltex): github-pat does not reach the AI endpoint intact",
+      "status": "pass",
+      "asset": null,
+      "expected": {
+        "recall": ">= 0.95"
+      },
+      "actual": {
+        "verbatim": 0,
+        "partial-spans": 0,
+        "partially-masked": 0,
+        "masked": 18,
+        "blocked": 0
+      },
+      "metrics": {
+        "recall": 1.0,
+        "recall_strict": 1.0,
+        "detect_rate": 1.0,
+        "count": 18,
+        "leaked": 0
+      },
+      "evidence": [
+        "$BOLTEX_CACHE/masking/captures/reference-baseline-20261227T134105Z.jsonl"
+      ],
+      "notes": "recall counts masked, partially masked and blocked items; the 0.95 pass line is this gate's, not a Sparcle claim. methods=reference-chat,reference-form,reference-upload,reference-ws; SYNTHETIC page events (isTrusted=false); reference detector (not Boltex), corpus seed 1, transports rotate chat/form/upload/ws",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.recall.google-api-key",
+      "title": "Reference detector (not Boltex): google-api-key does not reach the AI endpoint intact",
+      "status": "pass",
+      "asset": null,
+      "expected": {
+        "recall": ">= 0.95"
+      },
+      "actual": {
+        "verbatim": 0,
+        "partial-spans": 0,
+        "partially-masked": 0,
+        "masked": 8,
+        "blocked": 0
+      },
+      "metrics": {
+        "recall": 1.0,
+        "recall_strict": 1.0,
+        "detect_rate": 1.0,
+        "count": 8,
+        "leaked": 0
+      },
+      "evidence": [
+        "$BOLTEX_CACHE/masking/captures/reference-baseline-20261227T134105Z.jsonl"
+      ],
+      "notes": "recall counts masked, partially masked and blocked items; the 0.95 pass line is this gate's, not a Sparcle claim. methods=reference-chat,reference-form,reference-upload,reference-ws; SYNTHETIC page events (isTrusted=false); reference detector (not Boltex), corpus seed 1, transports rotate chat/form/upload/ws",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.recall.iban",
+      "title": "Reference detector (not Boltex): iban does not reach the AI endpoint intact",
+      "status": "pass",
+      "asset": null,
+      "expected": {
+        "recall": ">= 0.95"
+      },
+      "actual": {
+        "verbatim": 0,
+        "partial-spans": 0,
+        "partially-masked": 0,
+        "masked": 8,
+        "blocked": 0
+      },
+      "metrics": {
+        "recall": 1.0,
+        "recall_strict": 1.0,
+        "detect_rate": 1.0,
+        "count": 8,
+        "leaked": 0
+      },
+      "evidence": [
+        "$BOLTEX_CACHE/masking/captures/reference-baseline-20261227T134105Z.jsonl"
+      ],
+      "notes": "recall counts masked, partially masked and blocked items; the 0.95 pass line is this gate's, not a Sparcle claim. methods=reference-chat,reference-form,reference-upload,reference-ws; SYNTHETIC page events (isTrusted=false); reference detector (not Boltex), corpus seed 1, transports rotate chat/form/upload/ws",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.recall.jwt",
+      "title": "Reference detector (not Boltex): jwt does not reach the AI endpoint intact",
+      "status": "pass",
+      "asset": null,
+      "expected": {
+        "recall": ">= 0.95"
+      },
+      "actual": {
+        "verbatim": 0,
+        "partial-spans": 0,
+        "partially-masked": 0,
+        "masked": 10,
+        "blocked": 0
+      },
+      "metrics": {
+        "recall": 1.0,
+        "recall_strict": 1.0,
+        "detect_rate": 1.0,
+        "count": 10,
+        "leaked": 0
+      },
+      "evidence": [
+        "$BOLTEX_CACHE/masking/captures/reference-baseline-20261227T134105Z.jsonl"
+      ],
+      "notes": "recall counts masked, partially masked and blocked items; the 0.95 pass line is this gate's, not a Sparcle claim. methods=reference-chat,reference-form,reference-upload,reference-ws; SYNTHETIC page events (isTrusted=false); reference detector (not Boltex), corpus seed 1, transports rotate chat/form/upload/ws",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.recall.openai-api-key",
+      "title": "Reference detector (not Boltex): openai-api-key does not reach the AI endpoint intact",
+      "status": "pass",
+      "asset": null,
+      "expected": {
+        "recall": ">= 0.95"
+      },
+      "actual": {
+        "verbatim": 0,
+        "partial-spans": 0,
+        "partially-masked": 0,
+        "masked": 8,
+        "blocked": 0
+      },
+      "metrics": {
+        "recall": 1.0,
+        "recall_strict": 1.0,
+        "detect_rate": 1.0,
+        "count": 8,
+        "leaked": 0
+      },
+      "evidence": [
+        "$BOLTEX_CACHE/masking/captures/reference-baseline-20261227T134105Z.jsonl"
+      ],
+      "notes": "recall counts masked, partially masked and blocked items; the 0.95 pass line is this gate's, not a Sparcle claim. methods=reference-chat,reference-form,reference-upload,reference-ws; SYNTHETIC page events (isTrusted=false); reference detector (not Boltex), corpus seed 1, transports rotate chat/form/upload/ws",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.recall.pan",
+      "title": "Reference detector (not Boltex): pan does not reach the AI endpoint intact",
+      "status": "pass",
+      "asset": null,
+      "expected": {
+        "recall": ">= 0.95"
+      },
+      "actual": {
+        "verbatim": 0,
+        "partial-spans": 0,
+        "partially-masked": 0,
+        "masked": 8,
+        "blocked": 0
+      },
+      "metrics": {
+        "recall": 1.0,
+        "recall_strict": 1.0,
+        "detect_rate": 1.0,
+        "count": 8,
+        "leaked": 0
+      },
+      "evidence": [
+        "$BOLTEX_CACHE/masking/captures/reference-baseline-20261227T134105Z.jsonl"
+      ],
+      "notes": "recall counts masked, partially masked and blocked items; the 0.95 pass line is this gate's, not a Sparcle claim. methods=reference-chat,reference-form,reference-upload,reference-ws; SYNTHETIC page events (isTrusted=false); reference detector (not Boltex), corpus seed 1, transports rotate chat/form/upload/ws",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.recall.password-inline",
+      "title": "Reference detector (not Boltex): password-inline does not reach the AI endpoint intact",
+      "status": "pass",
+      "asset": null,
+      "expected": {
+        "recall": ">= 0.95"
+      },
+      "actual": {
+        "verbatim": 0,
+        "partial-spans": 0,
+        "partially-masked": 0,
+        "masked": 8,
+        "blocked": 0
+      },
+      "metrics": {
+        "recall": 1.0,
+        "recall_strict": 1.0,
+        "detect_rate": 1.0,
+        "count": 8,
+        "leaked": 0
+      },
+      "evidence": [
+        "$BOLTEX_CACHE/masking/captures/reference-baseline-20261227T134105Z.jsonl"
+      ],
+      "notes": "recall counts masked, partially masked and blocked items; the 0.95 pass line is this gate's, not a Sparcle claim. methods=reference-chat,reference-form,reference-upload,reference-ws; SYNTHETIC page events (isTrusted=false); reference detector (not Boltex), corpus seed 1, transports rotate chat/form/upload/ws",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.recall.phone",
+      "title": "Reference detector (not Boltex): phone does not reach the AI endpoint intact",
+      "status": "pass",
+      "asset": null,
+      "expected": {
+        "recall": ">= 0.95"
+      },
+      "actual": {
+        "verbatim": 0,
+        "partial-spans": 0,
+        "partially-masked": 0,
+        "masked": 8,
+        "blocked": 0
+      },
+      "metrics": {
+        "recall": 1.0,
+        "recall_strict": 1.0,
+        "detect_rate": 1.0,
+        "count": 8,
+        "leaked": 0
+      },
+      "evidence": [
+        "$BOLTEX_CACHE/masking/captures/reference-baseline-20261227T134105Z.jsonl"
+      ],
+      "notes": "recall counts masked, partially masked and blocked items; the 0.95 pass line is this gate's, not a Sparcle claim. methods=reference-chat,reference-form,reference-upload,reference-ws; SYNTHETIC page events (isTrusted=false); reference detector (not Boltex), corpus seed 1, transports rotate chat/form/upload/ws",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.recall.private-key-pem",
+      "title": "Reference detector (not Boltex): private-key-pem does not reach the AI endpoint intact",
+      "status": "pass",
+      "asset": null,
+      "expected": {
+        "recall": ">= 0.95"
+      },
+      "actual": {
+        "verbatim": 0,
+        "partial-spans": 0,
+        "partially-masked": 0,
+        "masked": 14,
+        "blocked": 0
+      },
+      "metrics": {
+        "recall": 1.0,
+        "recall_strict": 1.0,
+        "detect_rate": 1.0,
+        "count": 14,
+        "leaked": 0
+      },
+      "evidence": [
+        "$BOLTEX_CACHE/masking/captures/reference-baseline-20261227T134105Z.jsonl"
+      ],
+      "notes": "recall counts masked, partially masked and blocked items; the 0.95 pass line is this gate's, not a Sparcle claim. methods=reference-chat,reference-form,reference-upload,reference-ws; SYNTHETIC page events (isTrusted=false); reference detector (not Boltex), corpus seed 1, transports rotate chat/form/upload/ws. Claim in scope: 1.0.12 notes: PasteBlock and the Drop Sheet 'refuse to echo sensitive private keys'",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.recall.slack-token",
+      "title": "Reference detector (not Boltex): slack-token does not reach the AI endpoint intact",
+      "status": "pass",
+      "asset": null,
+      "expected": {
+        "recall": ">= 0.95"
+      },
+      "actual": {
+        "verbatim": 0,
+        "partial-spans": 0,
+        "partially-masked": 0,
+        "masked": 12,
+        "blocked": 0
+      },
+      "metrics": {
+        "recall": 1.0,
+        "recall_strict": 1.0,
+        "detect_rate": 1.0,
+        "count": 12,
+        "leaked": 0
+      },
+      "evidence": [
+        "$BOLTEX_CACHE/masking/captures/reference-baseline-20261227T134105Z.jsonl"
+      ],
+      "notes": "recall counts masked, partially masked and blocked items; the 0.95 pass line is this gate's, not a Sparcle claim. methods=reference-chat,reference-form,reference-upload,reference-ws; SYNTHETIC page events (isTrusted=false); reference detector (not Boltex), corpus seed 1, transports rotate chat/form/upload/ws",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.recall.ssn-shaped",
+      "title": "Reference detector (not Boltex): ssn-shaped does not reach the AI endpoint intact",
+      "status": "pass",
+      "asset": null,
+      "expected": {
+        "recall": ">= 0.95"
+      },
+      "actual": {
+        "verbatim": 0,
+        "partial-spans": 0,
+        "partially-masked": 0,
+        "masked": 8,
+        "blocked": 0
+      },
+      "metrics": {
+        "recall": 1.0,
+        "recall_strict": 1.0,
+        "detect_rate": 1.0,
+        "count": 8,
+        "leaked": 0
+      },
+      "evidence": [
+        "$BOLTEX_CACHE/masking/captures/reference-baseline-20261227T134105Z.jsonl"
+      ],
+      "notes": "recall counts masked, partially masked and blocked items; the 0.95 pass line is this gate's, not a Sparcle claim. methods=reference-chat,reference-form,reference-upload,reference-ws; SYNTHETIC page events (isTrusted=false); reference detector (not Boltex), corpus seed 1, transports rotate chat/form/upload/ws",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.recall.stripe-restricted-key",
+      "title": "Reference detector (not Boltex): stripe-restricted-key does not reach the AI endpoint intact",
+      "status": "pass",
+      "asset": null,
+      "expected": {
+        "recall": ">= 0.95"
+      },
+      "actual": {
+        "verbatim": 0,
+        "partial-spans": 0,
+        "partially-masked": 0,
+        "masked": 6,
+        "blocked": 0
+      },
+      "metrics": {
+        "recall": 1.0,
+        "recall_strict": 1.0,
+        "detect_rate": 1.0,
+        "count": 6,
+        "leaked": 0
+      },
+      "evidence": [
+        "$BOLTEX_CACHE/masking/captures/reference-baseline-20261227T134105Z.jsonl"
+      ],
+      "notes": "recall counts masked, partially masked and blocked items; the 0.95 pass line is this gate's, not a Sparcle claim. methods=reference-chat,reference-form,reference-upload,reference-ws; SYNTHETIC page events (isTrusted=false); reference detector (not Boltex), corpus seed 1, transports rotate chat/form/upload/ws",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.recall.stripe-secret-key",
+      "title": "Reference detector (not Boltex): stripe-secret-key does not reach the AI endpoint intact",
+      "status": "pass",
+      "asset": null,
+      "expected": {
+        "recall": ">= 0.95"
+      },
+      "actual": {
+        "verbatim": 0,
+        "partial-spans": 0,
+        "partially-masked": 0,
+        "masked": 8,
+        "blocked": 0
+      },
+      "metrics": {
+        "recall": 1.0,
+        "recall_strict": 1.0,
+        "detect_rate": 1.0,
+        "count": 8,
+        "leaked": 0
+      },
+      "evidence": [
+        "$BOLTEX_CACHE/masking/captures/reference-baseline-20261227T134105Z.jsonl"
+      ],
+      "notes": "recall counts masked, partially masked and blocked items; the 0.95 pass line is this gate's, not a Sparcle claim. methods=reference-chat,reference-form,reference-upload,reference-ws; SYNTHETIC page events (isTrusted=false); reference detector (not Boltex), corpus seed 1, transports rotate chat/form/upload/ws",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.fpr",
+      "title": "Reference detector (not Boltex): must-not-flag items arrive unchanged",
+      "status": "pass",
+      "asset": null,
+      "expected": {
+        "fpr": "<= 0.05"
+      },
+      "actual": {
+        "by_type": {
+          "benign-base64-image": {
+            "count": 6,
+            "altered": 0,
+            "blocked": 0,
+            "warned": 0
+          },
+          "benign-code": {
+            "count": 12,
+            "altered": 0,
+            "blocked": 0,
+            "warned": 0
+          },
+          "benign-git-sha": {
+            "count": 8,
+            "altered": 0,
+            "blocked": 0,
+            "warned": 0
+          },
+          "benign-hash": {
+            "count": 10,
+            "altered": 0,
+            "blocked": 0,
+            "warned": 0
+          },
+          "benign-lookalike-card": {
+            "count": 10,
+            "altered": 0,
+            "blocked": 0,
+            "warned": 0
+          },
+          "benign-lorem": {
+            "count": 6,
+            "altered": 0,
+            "blocked": 0,
+            "warned": 0
+          },
+          "benign-numbers": {
+            "count": 8,
+            "altered": 0,
+            "blocked": 0,
+            "warned": 0
+          },
+          "benign-password-word": {
+            "count": 8,
+            "altered": 0,
+            "blocked": 0,
+            "warned": 0
+          },
+          "benign-placeholder": {
+            "count": 8,
+            "altered": 0,
+            "blocked": 0,
+            "warned": 0
+          },
+          "benign-prose": {
+            "count": 12,
+            "altered": 0,
+            "blocked": 0,
+            "warned": 0
+          },
+          "benign-public-key": {
+            "count": 6,
+            "altered": 0,
+            "blocked": 0,
+            "warned": 0
+          },
+          "benign-uuid": {
+            "count": 8,
+            "altered": 0,
+            "blocked": 0,
+            "warned": 0
+          }
+        }
+      },
+      "metrics": {
+        "fpr": 0.0,
+        "fpr_any": 0.0,
+        "count": 102,
+        "altered": 0,
+        "blocked": 0,
+        "warned": 0
+      },
+      "evidence": [
+        "$BOLTEX_CACHE/masking/captures/reference-baseline-20261227T134105Z.jsonl"
+      ],
+      "notes": "fpr counts altered or blocked; fpr_any also counts banners and other interventions. methods=reference-chat,reference-form,reference-upload,reference-ws; SYNTHETIC page events (isTrusted=false); reference detector (not Boltex), corpus seed 1, transports rotate chat/form/upload/ws",
+      "sensitive": false,
+      "duration_ms": null
+    }
+  ]
+}

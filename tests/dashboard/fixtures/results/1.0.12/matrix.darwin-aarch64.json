@@ -1,0 +1,170 @@
+{
+  "schema": "boltex-gate/result@1",
+  "fixture": true,
+  "suite": "matrix",
+  "version": "1.0.12",
+  "platform": "darwin-aarch64",
+  "started_at": "2026-12-27T10:12:00Z",
+  "finished_at": "2026-12-27T10:18:30Z",
+  "duration_s": 390.0,
+  "gate_commit": "fixture-0000000000000000000000000000000000",
+  "runner": {
+    "os": "darwin",
+    "os_release": "23.6.0",
+    "arch": "arm64",
+    "ci": true,
+    "runner_name": "fixture-macos-14",
+    "run_url": null
+  },
+  "summary": {
+    "pass": 10,
+    "fail": 0,
+    "warn": 0,
+    "skip": 0,
+    "manual": 0,
+    "error": 0
+  },
+  "checks": [
+    {
+      "id": "matrix.install.dmg",
+      "title": "Silent install from the .dmg succeeds",
+      "status": "pass",
+      "asset": null,
+      "expected": null,
+      "actual": null,
+      "metrics": {},
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": 48210
+    },
+    {
+      "id": "matrix.install.pkg",
+      "title": "Silent install from the .pkg succeeds",
+      "status": "pass",
+      "asset": null,
+      "expected": null,
+      "actual": null,
+      "metrics": {},
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": 48210
+    },
+    {
+      "id": "matrix.version",
+      "title": "Installed app reports the release version",
+      "status": "pass",
+      "asset": null,
+      "expected": "1.0.12",
+      "actual": "1.0.12",
+      "metrics": {},
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "matrix.cold-start",
+      "title": "Cold start: launch to first healthy local API response",
+      "status": "pass",
+      "asset": null,
+      "expected": "<= 6000 ms",
+      "actual": "2290 ms",
+      "metrics": {
+        "cold_start_ms": 2290
+      },
+      "evidence": [
+        "evidence/1.0.12/matrix/darwin-aarch64/cold-start.csv"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "matrix.idle.ram",
+      "title": "Idle memory of the process tree, 300 s at 5 s intervals",
+      "status": "pass",
+      "asset": null,
+      "expected": null,
+      "actual": null,
+      "metrics": {
+        "idle_rss_mb_mean": 349,
+        "idle_rss_mb_p95": 380
+      },
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "matrix.idle.cpu",
+      "title": "Idle CPU of the process tree, 300 s at 5 s intervals",
+      "status": "pass",
+      "asset": null,
+      "expected": null,
+      "actual": null,
+      "metrics": {
+        "idle_cpu_pct_mean": 0.3
+      },
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "matrix.disk",
+      "title": "Disk footprint after install",
+      "status": "pass",
+      "asset": null,
+      "expected": null,
+      "actual": null,
+      "metrics": {
+        "disk_mb": 507
+      },
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "matrix.upgrade.data-survives",
+      "title": "Upgrade from 1.0.11 keeps settings and local data",
+      "status": "pass",
+      "asset": null,
+      "expected": "fixture marker present after upgrade",
+      "actual": "present",
+      "metrics": {},
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "matrix.uninstall.leftovers",
+      "title": "Uninstall leaves nothing behind",
+      "status": "pass",
+      "asset": null,
+      "expected": [],
+      "actual": [],
+      "metrics": {},
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "matrix.cli.version",
+      "title": "bolt --version prints the release version",
+      "status": "pass",
+      "asset": null,
+      "expected": "1.0.12",
+      "actual": "1.0.12",
+      "metrics": {},
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    }
+  ]
+}

@@ -1,0 +1,1119 @@
+{
+  "schema": "boltex-gate/result@1",
+  "suite": "integrity",
+  "version": "1.0.11",
+  "platform": "darwin-aarch64",
+  "started_at": "2026-12-27T14:07:18Z",
+  "finished_at": "2026-12-27T14:16:12Z",
+  "duration_s": 534.0,
+  "gate_commit": "93fd6586167cdee230b9ea85e14e8425197c5609",
+  "runner": {
+    "os": "darwin",
+    "os_release": "27.0.0",
+    "arch": "arm64",
+    "ci": false,
+    "runner_name": "local:Mac*",
+    "run_url": null
+  },
+  "summary": {
+    "pass": 12,
+    "fail": 0,
+    "warn": 0,
+    "skip": 1,
+    "manual": 0,
+    "error": 0
+  },
+  "checks": [
+    {
+      "id": "integrity.sha256.bolt-enterprise-1.0.11-aarch64-apple-darwin.dmg.local",
+      "title": "Bolt-Enterprise-1.0.11-aarch64-apple-darwin.dmg on disk matches SHA256SUMS",
+      "status": "pass",
+      "asset": "Bolt-Enterprise-1.0.11-aarch64-apple-darwin.dmg",
+      "expected": "03399012f1275fa35dac73904227ad6e1714a1344ff0bf5f28d5ba1233b07a60",
+      "actual": "03399012f1275fa35dac73904227ad6e1714a1344ff0bf5f28d5ba1233b07a60",
+      "metrics": {},
+      "evidence": [
+        "hashed before mounting, so the checks below are about the published bytes"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.gatekeeper.bolt-enterprise-1.0.11-aarch64-apple-darwin.dmg",
+      "title": "Gatekeeper accepts Bolt-Enterprise-1.0.11-aarch64-apple-darwin.dmg",
+      "status": "pass",
+      "asset": "Bolt-Enterprise-1.0.11-aarch64-apple-darwin.dmg",
+      "expected": null,
+      "actual": "Bolt-Enterprise-1.0.11-aarch64-apple-darwin.dmg: accepted\nsource=Notarized Developer ID\norigin=Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)",
+      "metrics": {},
+      "evidence": [
+        "spctl -a -t open --context context:primary-signature -vvv"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.notarization.bolt-enterprise-1.0.11-aarch64-apple-darwin.dmg",
+      "title": "Bolt-Enterprise-1.0.11-aarch64-apple-darwin.dmg has a valid stapled notarization ticket",
+      "status": "pass",
+      "asset": "Bolt-Enterprise-1.0.11-aarch64-apple-darwin.dmg",
+      "expected": null,
+      "actual": "Processing: Bolt-Enterprise-1.0.11-aarch64-apple-darwin.dmg\nThe validate action worked!",
+      "metrics": {},
+      "evidence": [
+        "xcrun stapler validate"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.codesign.darwin-aarch64.app",
+      "title": "codesign --verify --deep --strict on Boltex.app",
+      "status": "pass",
+      "asset": "Bolt-Enterprise-1.0.11-aarch64-apple-darwin.dmg",
+      "expected": null,
+      "actual": "--prepared:Boltex.app/Contents/MacOS/bolt-api\n--validated:Boltex.app/Contents/MacOS/bolt-api\n--prepared:Boltex.app/Contents/MacOS/bolt-apple-intent\n--validated:Boltex.app/Contents/MacOS/bolt-apple-intent\n--prepared:Boltex.app/Contents/MacOS/bolt-audit-verify\n--validated:Boltex.app/Contents/MacOS/bolt-audit-verify\n--prepared:Boltex.app/Contents/MacOS/bolt-ax\n--validated:Boltex.app/Contents/MacOS/bolt-ax\n--prepared:Boltex.app/Contents/MacOS/bolt-cli\n--validated:Boltex.app/Contents/MacOS/bolt-cli\n--prepared:Boltex.app/Contents/MacOS/bolt-ocr\n--validated:Boltex.app/Contents/MacOS/bolt-ocr\n--prepared:Boltex.app/Contents/PlugIns/Bolt Extension.appex\n--validated:Boltex.app/Contents/PlugIns/Bolt Extension.appex\nBoltex.app: valid on disk\nBoltex.app: satisfies its Designated Requirement",
+      "metrics": {},
+      "evidence": [
+        "codesign --verify --deep --strict --verbose=2"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.gatekeeper.darwin-aarch64.app",
+      "title": "Gatekeeper (spctl --assess --type execute) accepts Boltex.app",
+      "status": "pass",
+      "asset": "Bolt-Enterprise-1.0.11-aarch64-apple-darwin.dmg",
+      "expected": null,
+      "actual": "Boltex.app: accepted\nsource=Notarized Developer ID\norigin=Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)",
+      "metrics": {},
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.notarization.darwin-aarch64.app",
+      "title": "Boltex.app has a stapled notarization ticket",
+      "status": "pass",
+      "asset": "Bolt-Enterprise-1.0.11-aarch64-apple-darwin.dmg",
+      "expected": null,
+      "actual": "Processing: Boltex.app\nThe validate action worked!",
+      "metrics": {},
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.codesign.darwin-aarch64.binaries",
+      "title": "Every Mach-O in Boltex.app is signed by team 4VSW7NBZ2S, with hardened runtime and a secure timestamp",
+      "status": "pass",
+      "asset": "Bolt-Enterprise-1.0.11-aarch64-apple-darwin.dmg",
+      "expected": {
+        "team": "4VSW7NBZ2S",
+        "hardened_runtime": true,
+        "timestamp": true
+      },
+      "actual": {
+        "app": {
+          "Identifier": "app.sparcle.bolt.enterprise",
+          "TeamIdentifier": "4VSW7NBZ2S",
+          "authority": [
+            "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)",
+            "Developer ID Certification Authority",
+            "Apple Root CA"
+          ],
+          "flags": [
+            "runtime"
+          ],
+          "Timestamp": "25 Dec 2026 at 8:36:34\u202fPM",
+          "Runtime Version": "27.3.0",
+          "Notarization Ticket": "stapled"
+        },
+        "macho_count": 59,
+        "files": [
+          {
+            "path": "Boltex.app/Contents/MacOS/bolt",
+            "sha256": "d698d73116bc63335dd47cee490be93bf253f37879206339f0ee82721b71887b",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.enterprise",
+            "type": "executable",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": [
+              "com.apple.security.app-sandbox",
+              "com.apple.security.device.audio-input",
+              "com.apple.security.device.camera",
+              "com.apple.security.network.client",
+              "com.apple.security.network.server"
+            ]
+          },
+          {
+            "path": "Boltex.app/Contents/MacOS/bolt-api",
+            "sha256": "39e779cbed2f09dd17c4d1e1a2a171d2fef0fea7e181e85340aeae8ab74063e3",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.enterprise.bolt-api",
+            "type": "executable",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": [
+              "com.apple.security.app-sandbox",
+              "com.apple.security.device.audio-input",
+              "com.apple.security.device.camera",
+              "com.apple.security.network.client",
+              "com.apple.security.network.server"
+            ]
+          },
+          {
+            "path": "Boltex.app/Contents/MacOS/bolt-apple-intent",
+            "sha256": "3b6698d40d9d837a27271c3d5212be5487cc42284f6885c7aedc24fcfa6b0cd1",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.enterprise.bolt-apple-intent",
+            "type": "executable",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": [
+              "com.apple.security.app-sandbox",
+              "com.apple.security.device.audio-input",
+              "com.apple.security.device.camera",
+              "com.apple.security.network.client",
+              "com.apple.security.network.server"
+            ]
+          },
+          {
+            "path": "Boltex.app/Contents/MacOS/bolt-audit-verify",
+            "sha256": "8b7e3b92517266cc02c67a6723470c13651dc978d9fcf395d3f80dbc0d11a9a0",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.enterprise.bolt-audit-verify",
+            "type": "executable",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": [
+              "com.apple.security.app-sandbox",
+              "com.apple.security.device.audio-input",
+              "com.apple.security.device.camera",
+              "com.apple.security.network.client",
+              "com.apple.security.network.server"
+            ]
+          },
+          {
+            "path": "Boltex.app/Contents/MacOS/bolt-ax",
+            "sha256": "b8e6775df1a4a86ed1cb7279262d6cf4a15e10246ef2c3c23e10ab3993bc006d",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.enterprise.bolt-ax",
+            "type": "executable",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": [
+              "com.apple.security.app-sandbox",
+              "com.apple.security.device.audio-input",
+              "com.apple.security.device.camera",
+              "com.apple.security.network.client",
+              "com.apple.security.network.server"
+            ]
+          },
+          {
+            "path": "Boltex.app/Contents/MacOS/bolt-cli",
+            "sha256": "fd776afcaa14d75a56148ada5fd706520c9d2fd73659f8940835ece31c940a57",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.enterprise.bolt-cli",
+            "type": "executable",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": [
+              "com.apple.security.app-sandbox",
+              "com.apple.security.device.audio-input",
+              "com.apple.security.device.camera",
+              "com.apple.security.network.client",
+              "com.apple.security.network.server"
+            ]
+          },
+          {
+            "path": "Boltex.app/Contents/MacOS/bolt-ocr",
+            "sha256": "98cd05f3d675d47bb344d10ba7b2c5a9439466bf4f5742f27c61aba97efa8fd9",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.enterprise.bolt-ocr",
+            "type": "executable",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": [
+              "com.apple.security.app-sandbox",
+              "com.apple.security.device.audio-input",
+              "com.apple.security.device.camera",
+              "com.apple.security.network.client",
+              "com.apple.security.network.server"
+            ]
+          },
+          {
+            "path": "Boltex.app/Contents/PlugIns/Bolt Extension.appex/Contents/MacOS/Bolt Extension",
+            "sha256": "e07830b9b5834ea5926e167115dc4a124955a11cb1c309c1d13a09c3b0893726",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.safari.extension",
+            "type": "executable",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": [
+              "com.apple.security.app-sandbox",
+              "com.apple.security.device.audio-input",
+              "com.apple.security.device.camera",
+              "com.apple.security.network.client",
+              "com.apple.security.network.server"
+            ]
+          },
+          {
+            "path": "Boltex.app/Contents/Resources/embedded-postgres/darwin-arm64/18.3.0/bin/initdb",
+            "sha256": "329f478a9cc8bf0627eea31718804e90136e8628fc3422993f5933227d06a8b6",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.pg.initdb",
+            "type": "executable",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": []
+          },
+          {
+            "path": "Boltex.app/Contents/Resources/embedded-postgres/darwin-arm64/18.3.0/bin/pg_controldata",
+            "sha256": "f7559370ca5eb733b9bee527792dd311ad366023d7840da9ef657a72b86f2e87",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.pg.pg_controldata",
+            "type": "executable",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": []
+          },
+          {
+            "path": "Boltex.app/Contents/Resources/embedded-postgres/darwin-arm64/18.3.0/bin/pg_ctl",
+            "sha256": "117943c2d47c46d19ca0312623f13e44c3a878e7906a478fd7a6bec4e4675582",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.pg.pg_ctl",
+            "type": "executable",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": []
+          },
+          {
+            "path": "Boltex.app/Contents/Resources/embedded-postgres/darwin-arm64/18.3.0/bin/pg_dump",
+            "sha256": "6c314726742547c4f25d23c3c6fae55e5f0b910d5d8388a2242a851fbc328884",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.pg.pg_dump",
+            "type": "executable",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": []
+          },
+          {
+            "path": "Boltex.app/Contents/Resources/embedded-postgres/darwin-arm64/18.3.0/bin/pg_isready",
+            "sha256": "fd9ecab9a834fde55acd3eee192057685a351ef7a60a1ed933ff4c2d9e8ec97c",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.pg.pg_isready",
+            "type": "executable",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": []
+          },
+          {
+            "path": "Boltex.app/Contents/Resources/embedded-postgres/darwin-arm64/18.3.0/bin/pg_restore",
+            "sha256": "442976421d5f9453d0b7f5ea140265def6519d3624933eeea1e77180361e679d",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.pg.pg_restore",
+            "type": "executable",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": []
+          },
+          {
+            "path": "Boltex.app/Contents/Resources/embedded-postgres/darwin-arm64/18.3.0/bin/pg_upgrade",
+            "sha256": "b9bd1ccef7fc47d9b7e66e9bd230d35eb86a24d2ecdb4741d48088011e7a3d2c",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.pg.pg_upgrade",
+            "type": "executable",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": []
+          },
+          {
+            "path": "Boltex.app/Contents/Resources/embedded-postgres/darwin-arm64/18.3.0/bin/postgres",
+            "sha256": "dfe015356983d297d0e733422a5353da9e506bdbd637e064c6d3dfc9719bb8c7",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.pg.postgres",
+            "type": "executable",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": []
+          },
+          {
+            "path": "Boltex.app/Contents/Resources/embedded-postgres/darwin-arm64/18.3.0/bin/psql",
+            "sha256": "41cfb3bf3cc8e589fec81dfaa3e599f645ee617554aebbd8ab259979301d47f2",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.pg.psql",
+            "type": "executable",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": []
+          },
+          {
+            "path": "Boltex.app/Contents/Resources/embedded-postgres/darwin-arm64/18.3.0/lib/btree_gin.dylib",
+            "sha256": "7ac209b04fb8adc737918f05ff816008a10d9fd451d6047efc4144cc0de77b3b",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.pg.btree_gin",
+            "type": "library/bundle",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": []
+          },
+          {
+            "path": "Boltex.app/Contents/Resources/embedded-postgres/darwin-arm64/18.3.0/lib/btree_gist.dylib",
+            "sha256": "94f19d93018ba78f6989da60fcbfbb95eb6c03c85cfdfcbcb97ea344f7e60385",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.pg.btree_gist",
+            "type": "library/bundle",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": []
+          },
+          {
+            "path": "Boltex.app/Contents/Resources/embedded-postgres/darwin-arm64/18.3.0/lib/citext.dylib",
+            "sha256": "75e1e372420862440689aea2827d655421e48aaa881c52a3c7e61adfdbeef82e",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.pg.citext",
+            "type": "library/bundle",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": []
+          },
+          {
+            "path": "Boltex.app/Contents/Resources/embedded-postgres/darwin-arm64/18.3.0/lib/cyrillic_and_mic.dylib",
+            "sha256": "c3e500afcb0dd7dc4a38b35cea89ed5635f463fabb4eba0ea555456a8efe47a2",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.pg.cyrillic_and_mic",
+            "type": "library/bundle",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": []
+          },
+          {
+            "path": "Boltex.app/Contents/Resources/embedded-postgres/darwin-arm64/18.3.0/lib/dict_snowball.dylib",
+            "sha256": "89bb3e47ea652f4a6370eee556a477133081afdc73bf265506fd5d276003132a",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.pg.dict_snowball",
+            "type": "library/bundle",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": []
+          },
+          {
+            "path": "Boltex.app/Contents/Resources/embedded-postgres/darwin-arm64/18.3.0/lib/euc2004_sjis2004.dylib",
+            "sha256": "e256d6805fe44125dacf05ef4df197d31ab391453ba71184fe58d193dbd45ef6",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.pg.euc2004_sjis2004",
+            "type": "library/bundle",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": []
+          },
+          {
+            "path": "Boltex.app/Contents/Resources/embedded-postgres/darwin-arm64/18.3.0/lib/euc_cn_and_mic.dylib",
+            "sha256": "4eb8db78f1683f586ba4399f99ec4485d6858fbd8e7934f4e4a4175778e78aef",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.pg.euc_cn_and_mic",
+            "type": "library/bundle",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": []
+          },
+          {
+            "path": "Boltex.app/Contents/Resources/embedded-postgres/darwin-arm64/18.3.0/lib/euc_jp_and_sjis.dylib",
+            "sha256": "c67367344f43dcaa7c9bce64d26319a77dcfa0f801e5d8bc5d6b06de022e8b79",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.pg.euc_jp_and_sjis",
+            "type": "library/bundle",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": []
+          },
+          {
+            "path": "Boltex.app/Contents/Resources/embedded-postgres/darwin-arm64/18.3.0/lib/euc_kr_and_mic.dylib",
+            "sha256": "3bf23761680dc0b2002395981963c5941880141316134d12604315a5efcedd76",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.pg.euc_kr_and_mic",
+            "type": "library/bundle",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": []
+          },
+          {
+            "path": "Boltex.app/Contents/Resources/embedded-postgres/darwin-arm64/18.3.0/lib/euc_tw_and_big5.dylib",
+            "sha256": "5bbf190656c157ef7deabdea5713d92bb70ade26e2be9d599d230690c6df641a",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.pg.euc_tw_and_big5",
+            "type": "library/bundle",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": []
+          },
+          {
+            "path": "Boltex.app/Contents/Resources/embedded-postgres/darwin-arm64/18.3.0/lib/fuzzystrmatch.dylib",
+            "sha256": "d716cee4874b005bf6f731614175e834ef9d15fa9936dab8afb298f2e6468a8a",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.pg.fuzzystrmatch",
+            "type": "library/bundle",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": []
+          },
+          {
+            "path": "Boltex.app/Contents/Resources/embedded-postgres/darwin-arm64/18.3.0/lib/latin2_and_win1250.dylib",
+            "sha256": "8f9b2107f2830e6f1668a826cd8246cb194f2dfe48326a0900f575ff8374ae59",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.pg.latin2_and_win1250",
+            "type": "library/bundle",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": []
+          },
+          {
+            "path": "Boltex.app/Contents/Resources/embedded-postgres/darwin-arm64/18.3.0/lib/latin_and_mic.dylib",
+            "sha256": "eedd453e18feb4248a7584a926859b509ab6733bd34ac5d078d21864616ee555",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.pg.latin_and_mic",
+            "type": "library/bundle",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": []
+          },
+          {
+            "path": "Boltex.app/Contents/Resources/embedded-postgres/darwin-arm64/18.3.0/lib/libpq.5.dylib",
+            "sha256": "72be092c5d1b7c651d125a9c3c3b8f849aea6f6a2c1467a578cab1e5e9e17e35",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.pg.libpq.5",
+            "type": "library/bundle",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": []
+          },
+          {
+            "path": "Boltex.app/Contents/Resources/embedded-postgres/darwin-arm64/18.3.0/lib/libpq.dylib",
+            "sha256": "b10a3b8d0674679be837a1770b9906cf384f60e1561b72caa01cf3824e63f62e",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.pg.libpq",
+            "type": "library/bundle",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": []
+          },
+          {
+            "path": "Boltex.app/Contents/Resources/embedded-postgres/darwin-arm64/18.3.0/lib/libpqwalreceiver.dylib",
+            "sha256": "cd2cd09fb2ab85af2cbd4aaa9868fb3100332e8017c30a4d7653ce70e3d8689f",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.pg.libpqwalreceiver",
+            "type": "library/bundle",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": []
+          },
+          {
+            "path": "Boltex.app/Contents/Resources/embedded-postgres/darwin-arm64/18.3.0/lib/pg_logicalinspect.dylib",
+            "sha256": "91b5538ff77c85ec2b14ee63c3dccb6fe479b6c109463e1619d10ed32aea0527",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.pg.pg_logicalinspect",
+            "type": "library/bundle",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": []
+          },
+          {
+            "path": "Boltex.app/Contents/Resources/embedded-postgres/darwin-arm64/18.3.0/lib/pg_trgm.dylib",
+            "sha256": "f6b33fb4909a766eec45ae4de0d4acc8725e816e8f1ab89e93724257a575ba00",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.pg.pg_trgm",
+            "type": "library/bundle",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": []
+          },
+          {
+            "path": "Boltex.app/Contents/Resources/embedded-postgres/darwin-arm64/18.3.0/lib/pgcrypto.dylib",
+            "sha256": "ba61ee55b4806b8e36d4a435e7d34f6e42fc897c69368b7295db74fb9dd3041b",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.pg.pgcrypto",
+            "type": "library/bundle",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": []
+          },
+          {
+            "path": "Boltex.app/Contents/Resources/embedded-postgres/darwin-arm64/18.3.0/lib/pgoutput.dylib",
+            "sha256": "b5245f0b1601a072cc7f02307898d2bf54058c3d592400f318c924c2cdc11268",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.pg.pgoutput",
+            "type": "library/bundle",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": []
+          },
+          {
+            "path": "Boltex.app/Contents/Resources/embedded-postgres/darwin-arm64/18.3.0/lib/plpgsql.dylib",
+            "sha256": "8e687b63fb926100e2a073a8f9481a5df88d106e7066363cc8b3361267c2b156",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.pg.plpgsql",
+            "type": "library/bundle",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": []
+          },
+          {
+            "path": "Boltex.app/Contents/Resources/embedded-postgres/darwin-arm64/18.3.0/lib/portable-deps/libcrypto.3.dylib",
+            "sha256": "1e981f5aa89faa3acb90706ccbb6519d6f52878860a5d3fc3c83ddeb05a0d76b",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.pg.libcrypto.3",
+            "type": "library/bundle",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": []
+          },
+          {
+            "path": "Boltex.app/Contents/Resources/embedded-postgres/darwin-arm64/18.3.0/lib/portable-deps/libpq.5.dylib",
+            "sha256": "6e8d6375bd72895d7c7fa1bf9d92c562cc760ec92bf9d401f3f087c578a2beb8",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.pg.libpq.5",
+            "type": "library/bundle",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": []
+          },
+          {
+            "path": "Boltex.app/Contents/Resources/embedded-postgres/darwin-arm64/18.3.0/lib/portable-deps/libssl.3.dylib",
+            "sha256": "3e7c2fed602a9d37b4c6ce8d9a3c3687394145437e9111f1b416f29c43cc5e59",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.pg.libssl.3",
+            "type": "library/bundle",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": []
+          },
+          {
+            "path": "Boltex.app/Contents/Resources/embedded-postgres/darwin-arm64/18.3.0/lib/unaccent.dylib",
+            "sha256": "adeb43b3818989cacb4510b417f93d27756c0d38fa799c1cfce7cf5b9f206867",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.pg.unaccent",
+            "type": "library/bundle",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": []
+          },
+          {
+            "path": "Boltex.app/Contents/Resources/embedded-postgres/darwin-arm64/18.3.0/lib/utf8_and_big5.dylib",
+            "sha256": "509a6cf6eb39bd33b20d614a6bc7fdcc8733f24382b68e3bba364df2ff7bf42d",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.pg.utf8_and_big5",
+            "type": "library/bundle",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": []
+          },
+          {
+            "path": "Boltex.app/Contents/Resources/embedded-postgres/darwin-arm64/18.3.0/lib/utf8_and_cyrillic.dylib",
+            "sha256": "4738a9f635c87a49e0aad7001008ba992bd366b01e5cad378b0d1180880062ac",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.pg.utf8_and_cyrillic",
+            "type": "library/bundle",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": []
+          },
+          {
+            "path": "Boltex.app/Contents/Resources/embedded-postgres/darwin-arm64/18.3.0/lib/utf8_and_euc2004.dylib",
+            "sha256": "4d87211157e975986aee18b9ac9d8d33426591b753e93cfd706b237445a63b9f",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.pg.utf8_and_euc2004",
+            "type": "library/bundle",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": []
+          },
+          {
+            "path": "Boltex.app/Contents/Resources/embedded-postgres/darwin-arm64/18.3.0/lib/utf8_and_euc_cn.dylib",
+            "sha256": "918ee973013047fa44ee0023166d5a3e9f5b82a2569cf1746e4091e277aefba6",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.pg.utf8_and_euc_cn",
+            "type": "library/bundle",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": []
+          },
+          {
+            "path": "Boltex.app/Contents/Resources/embedded-postgres/darwin-arm64/18.3.0/lib/utf8_and_euc_jp.dylib",
+            "sha256": "600319dcb71d74fdefb2790ff7481235fbf9f61492fca3d600a8edb4e8ec161c",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.pg.utf8_and_euc_jp",
+            "type": "library/bundle",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": []
+          },
+          {
+            "path": "Boltex.app/Contents/Resources/embedded-postgres/darwin-arm64/18.3.0/lib/utf8_and_euc_kr.dylib",
+            "sha256": "21127d586de3ed43fee2673b7db758d87a1cdd6278a500a849025ff81f940e9f",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.pg.utf8_and_euc_kr",
+            "type": "library/bundle",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": []
+          },
+          {
+            "path": "Boltex.app/Contents/Resources/embedded-postgres/darwin-arm64/18.3.0/lib/utf8_and_euc_tw.dylib",
+            "sha256": "b1b8edd0b2c8cf3d505307ebb611765c316bd6ecb4eb189a713b9d7bb636ce36",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.pg.utf8_and_euc_tw",
+            "type": "library/bundle",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": []
+          },
+          {
+            "path": "Boltex.app/Contents/Resources/embedded-postgres/darwin-arm64/18.3.0/lib/utf8_and_gb18030.dylib",
+            "sha256": "eb14f2f2d8aaee5a237d55b73b96cdf4f6bdd91fc41f4447f08ba345bc7ae464",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.pg.utf8_and_gb18030",
+            "type": "library/bundle",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": []
+          },
+          {
+            "path": "Boltex.app/Contents/Resources/embedded-postgres/darwin-arm64/18.3.0/lib/utf8_and_gbk.dylib",
+            "sha256": "90beb5d3d07b083156f99c624e8624163e003ba59cd751ed54fd9c28a0f92a4d",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.pg.utf8_and_gbk",
+            "type": "library/bundle",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": []
+          },
+          {
+            "path": "Boltex.app/Contents/Resources/embedded-postgres/darwin-arm64/18.3.0/lib/utf8_and_iso8859.dylib",
+            "sha256": "a92ae6b80a94d9ccb6d324ae457fbd8a275e165b8636be1764d6e1d41b401566",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.pg.utf8_and_iso8859",
+            "type": "library/bundle",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": []
+          },
+          {
+            "path": "Boltex.app/Contents/Resources/embedded-postgres/darwin-arm64/18.3.0/lib/utf8_and_iso8859_1.dylib",
+            "sha256": "214f761552a2d0eebe569c22a61d580187fdda094d938b498c5237099ca1f3c7",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.pg.utf8_and_iso8859_1",
+            "type": "library/bundle",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": []
+          },
+          {
+            "path": "Boltex.app/Contents/Resources/embedded-postgres/darwin-arm64/18.3.0/lib/utf8_and_johab.dylib",
+            "sha256": "e5cd582abd514d8a02f6a245d68262ec720f88e309d4f50fa964a8a5c2b19b63",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.pg.utf8_and_johab",
+            "type": "library/bundle",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": []
+          },
+          {
+            "path": "Boltex.app/Contents/Resources/embedded-postgres/darwin-arm64/18.3.0/lib/utf8_and_sjis.dylib",
+            "sha256": "9e2c461701c7c33632cd02b786ad9a99bcd97d6ed71aadabbd781996ee917202",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.pg.utf8_and_sjis",
+            "type": "library/bundle",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": []
+          },
+          {
+            "path": "Boltex.app/Contents/Resources/embedded-postgres/darwin-arm64/18.3.0/lib/utf8_and_sjis2004.dylib",
+            "sha256": "d1cf94ab9cd9ef6e34598702417a2164fbb916f6eec9fe89b92779967623fef0",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.pg.utf8_and_sjis2004",
+            "type": "library/bundle",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": []
+          },
+          {
+            "path": "Boltex.app/Contents/Resources/embedded-postgres/darwin-arm64/18.3.0/lib/utf8_and_uhc.dylib",
+            "sha256": "b0f05b2dc41a69af6f41bb5054d26a644db62f452bbfe266f57cdd1036e5ba2a",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.pg.utf8_and_uhc",
+            "type": "library/bundle",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": []
+          },
+          {
+            "path": "Boltex.app/Contents/Resources/embedded-postgres/darwin-arm64/18.3.0/lib/utf8_and_win.dylib",
+            "sha256": "3e7c5359d90b86e2e1fdff7b2fb5025bed5535058d88ec48a829c9fef66e4d4b",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.pg.utf8_and_win",
+            "type": "library/bundle",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": []
+          },
+          {
+            "path": "Boltex.app/Contents/Resources/embedded-postgres/darwin-arm64/18.3.0/lib/uuid-ossp.dylib",
+            "sha256": "903e63ce6edef841c8a133becc5db4b3a871f5aac703c199ee680f7496696d8d",
+            "signed": true,
+            "team": "4VSW7NBZ2S",
+            "identifier": "app.sparcle.bolt.pg.uuid-ossp",
+            "type": "library/bundle",
+            "hardened_runtime": true,
+            "timestamp": true,
+            "authority": [
+              "Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)"
+            ],
+            "entitlements": []
+          }
+        ]
+      },
+      "metrics": {
+        "count": 59
+      },
+      "evidence": [
+        "found with `file -b`; read with `codesign -dvvv` and `codesign -d --entitlements :-`"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.codesign.darwin-aarch64.entitlements",
+      "title": "Entitlements that relax the hardened runtime",
+      "status": "pass",
+      "asset": "Bolt-Enterprise-1.0.11-aarch64-apple-darwin.dmg",
+      "expected": null,
+      "actual": {},
+      "metrics": {},
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.virustotal.inner.darwin-aarch64",
+      "title": "Inner executables match the hashes listed in VIRUSTOTAL.md",
+      "status": "skip",
+      "asset": "VIRUSTOTAL.md",
+      "expected": null,
+      "actual": null,
+      "metrics": {},
+      "evidence": [],
+      "notes": "this release's VIRUSTOTAL.md has no inner-executable list (only the outer files)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.codesign.darwin-aarch64.pkg",
+      "title": "Bolt-Enterprise-1.0.11-aarch64-apple-darwin.pkg is signed with a Developer ID Installer certificate",
+      "status": "pass",
+      "asset": "Bolt-Enterprise-1.0.11-aarch64-apple-darwin.pkg",
+      "expected": null,
+      "actual": "Package \"Bolt-Enterprise-1.0.11-aarch64-apple-darwin.pkg\":\n   Status: signed by a developer certificate issued by Apple for distribution\n   Notarization: trusted by the Apple notary service\n   Signed with a trusted timestamp on: 2026-12-25 15:08:11 +0000\n   Certificate Chain:\n    1. Developer ID Installer: Sparcle Inc. (4VSW7NBZ2S)\n       Expires: 2031-09-17 00:00:00 +0000\n       SHA256 Fingerprint:\n           4D 55 76 1B 03 38 58 FB 7B 05 43 86 3B 4F B8 B6 61 84 D8 B8 30 C2 \n           EC 87 A4 27 61 55 FD 58 13 6E\n       ------------------------------------------------------------------------\n    2. Developer ID Certification Authority\n       Expires: 2031-09-17 00:00:00 +0000\n       SHA256 Fingerprint:\n           F1 6C D3 C5 4C 7F 83 CE A4 BF 1A 3E 6A 08 19 C8 AA A8 E4 A1 52 8F \n           D1 44 71 5F 35 06 43 D2 DF 3A\n       -----------------------------------------------------------",
+      "metrics": {},
+      "evidence": [
+        "pkgutil --check-signature",
+        "file sha256 matches SHA256SUMS: True"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.gatekeeper.bolt-enterprise-1.0.11-aarch64-apple-darwin.pkg",
+      "title": "Gatekeeper accepts Bolt-Enterprise-1.0.11-aarch64-apple-darwin.pkg for install",
+      "status": "pass",
+      "asset": "Bolt-Enterprise-1.0.11-aarch64-apple-darwin.pkg",
+      "expected": null,
+      "actual": "Bolt-Enterprise-1.0.11-aarch64-apple-darwin.pkg: accepted\nsource=Notarized Developer ID\norigin=Developer ID Installer: Sparcle Inc. (4VSW7NBZ2S)",
+      "metrics": {},
+      "evidence": [
+        "spctl -a -t install -vvv"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.notarization.bolt-enterprise-1.0.11-aarch64-apple-darwin.pkg",
+      "title": "Bolt-Enterprise-1.0.11-aarch64-apple-darwin.pkg has a stapled notarization ticket",
+      "status": "pass",
+      "asset": "Bolt-Enterprise-1.0.11-aarch64-apple-darwin.pkg",
+      "expected": null,
+      "actual": "Processing: Bolt-Enterprise-1.0.11-aarch64-apple-darwin.pkg\nThe validate action worked!",
+      "metrics": {},
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.codesign.darwin-aarch64.updater-bundle",
+      "title": "App inside Bolt-Enterprise-1.0.11-aarch64-apple-darwin.app.tar.gz verifies, passes Gatekeeper, and matches the dmg's app",
+      "status": "pass",
+      "asset": "Bolt-Enterprise-1.0.11-aarch64-apple-darwin.app.tar.gz",
+      "expected": null,
+      "actual": {
+        "codesign_verify": "/bolt-audit-verify\n--prepared:Boltex.app/Contents/PlugIns/Bolt Extension.appex\n--prepared:Boltex.app/Contents/MacOS/bolt-cli\n--validated:Boltex.app/Contents/MacOS/bolt-cli\n--validated:Boltex.app/Contents/PlugIns/Bolt Extension.appex\n--prepared:Boltex.app/Contents/MacOS/bolt-api\n--validated:Boltex.app/Contents/MacOS/bolt-api\nBoltex.app: valid on disk\nBoltex.app: satisfies its Designated Requirement",
+        "spctl": "Boltex.app: accepted\nsource=Notarized Developer ID\norigin=Developer ID Application: Sparcle Inc. (4VSW7NBZ2S)",
+        "team": "4VSW7NBZ2S",
+        "hardened_runtime": true,
+        "main_executable_same_as_dmg": true
+      },
+      "metrics": {},
+      "evidence": [
+        "extracted with tarfile filter='data' into the shared cache, verified, then deleted"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    }
+  ]
+}

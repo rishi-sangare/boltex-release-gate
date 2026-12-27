@@ -1,0 +1,195 @@
+{
+  "schema": "boltex-gate/sbom-diff@1",
+  "version": "1.0.5",
+  "previous": "1.0.4",
+  "sbom": "bolt-1.0.5.cdx.json",
+  "sbom_sha256": "a72420389cb331df41935dcb860c47920b42ad5d6830ff5c010e84bada486ab8",
+  "previous_sbom": "bolt-1.0.4.cdx.json",
+  "counts": {
+    "components_old": 2707,
+    "components_new": 2714,
+    "packages_old": 2144,
+    "packages_new": 2147,
+    "added": 3,
+    "removed": 0,
+    "version_changed": 14,
+    "license_changed": 0
+  },
+  "ecosystems_new": {
+    "(no purl: file)": 24,
+    "(no purl: library)": 213,
+    "cargo": 1634,
+    "github": 31,
+    "golang": 1,
+    "npm": 807,
+    "pypi": 4
+  },
+  "added_by_ecosystem": {
+    "(no purl: file)": 1,
+    "npm": 2
+  },
+  "removed_by_ecosystem": {},
+  "changed_by_ecosystem": {
+    "(no purl: library)": 8,
+    "npm": 6
+  },
+  "added": [
+    {
+      "package": "file:/ui/package-lock.json",
+      "versions": [
+        ""
+      ],
+      "licenses": []
+    },
+    {
+      "package": "pkg:npm/@lucide/svelte",
+      "versions": [
+        "0.562.0"
+      ],
+      "licenses": [
+        "ISC"
+      ]
+    },
+    {
+      "package": "pkg:npm/aeira-console",
+      "versions": [
+        "0.1.0"
+      ],
+      "licenses": []
+    }
+  ],
+  "removed": [],
+  "version_changed": [
+    {
+      "package": "library:bolt",
+      "from": [
+        "1.0.4"
+      ],
+      "to": [
+        "1.0.5"
+      ]
+    },
+    {
+      "package": "library:bolt-admin-core",
+      "from": [
+        "1.0.4"
+      ],
+      "to": [
+        "1.0.5"
+      ]
+    },
+    {
+      "package": "library:bolt-api",
+      "from": [
+        "1.0.4"
+      ],
+      "to": [
+        "1.0.5"
+      ]
+    },
+    {
+      "package": "library:bolt-api-core",
+      "from": [
+        "1.0.4"
+      ],
+      "to": [
+        "1.0.5"
+      ]
+    },
+    {
+      "package": "library:bolt-audit-proof",
+      "from": [
+        "1.0.4"
+      ],
+      "to": [
+        "1.0.5"
+      ]
+    },
+    {
+      "package": "library:bolt-gateway-core",
+      "from": [
+        "1.0.4"
+      ],
+      "to": [
+        "1.0.5"
+      ]
+    },
+    {
+      "package": "library:bolt-mcp-import",
+      "from": [
+        "1.0.4"
+      ],
+      "to": [
+        "1.0.5"
+      ]
+    },
+    {
+      "package": "library:bolt-prompt-guard",
+      "from": [
+        "1.0.4"
+      ],
+      "to": [
+        "1.0.5"
+      ]
+    },
+    {
+      "package": "pkg:npm/@jridgewell/resolve-uri",
+      "from": [
+        "3.1.2"
+      ],
+      "to": [
+        "3.1.2",
+        "3.1.3"
+      ]
+    },
+    {
+      "package": "pkg:npm/bolt",
+      "from": [
+        "1.0.4"
+      ],
+      "to": [
+        "1.0.5"
+      ]
+    },
+    {
+      "package": "pkg:npm/bolt-pwa",
+      "from": [
+        "1.0.4"
+      ],
+      "to": [
+        "1.0.5"
+      ]
+    },
+    {
+      "package": "pkg:npm/devalue",
+      "from": [
+        "5.9.4"
+      ],
+      "to": [
+        "5.9.4",
+        "6.0.4"
+      ]
+    },
+    {
+      "package": "pkg:npm/svelte",
+      "from": [
+        "5.60.2"
+      ],
+      "to": [
+        "5.60.2",
+        "5.61.1"
+      ]
+    },
+    {
+      "package": "pkg:npm/zimmerframe",
+      "from": [
+        "1.1.4"
+      ],
+      "to": [
+        "1.1.4",
+        "1.1.5"
+      ]
+    }
+  ],
+  "license_changed": []
+}

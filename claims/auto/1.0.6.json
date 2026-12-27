@@ -1,0 +1,773 @@
+{
+  "schema": "boltex-gate/claims-auto@1",
+  "release": "1.0.6",
+  "notes_path": "releases/1.0.6/NOTES.md",
+  "notes_sha256": "e04a80981b86f86d11cb3c45834a312c06fab3c419822e4a9cfaf0973699276d",
+  "extractor_version": 1,
+  "summary": "Boltex by Sparcle 1.0.6 and the Boltex browser extension (`1.0.88`) make local-first work faster and calmer: answering and rendering right when you copy, safely previewing local files inside Boltex Browser, strengthening Vault and passkeys, bringing seamless continuity across AI models and agents, and enforcing consistent enterprise governance across macOS, Windows, and Linux.",
+  "sections": [
+    "Ambient Assistance & Whisper 2.0",
+    "Boltex Browser",
+    "Sovereign Vault & Passkeys",
+    "Private AI & Multi-Agent Continuity",
+    "Faster Start, Launcher, Files & Memory",
+    "Connected Tools & Built-In CLIs",
+    "Enterprise Governance, Security & Compliance",
+    "Build With Boltex & Security Bounty",
+    "Upgrading"
+  ],
+  "claims": [
+    {
+      "slug": "compact-steady-pill-with-smooth-expansion",
+      "release": "1.0.6",
+      "section": "Ambient Assistance & Whisper 2.0",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Compact, steady pill with smooth expansion",
+      "text": "A refined single-line pill keeps layout steady with click-to-expand details, clean icon-only controls with hover states, and reliable auto-fade.",
+      "quote": "**Compact, steady pill with smooth expansion.** A refined single-line pill keeps layout steady with click-to-expand details, clean icon-only controls with hover states, and reliable auto-fade.",
+      "sentences": [
+        "A refined single-line pill keeps layout steady with click-to-expand details, clean icon-only controls with hover states, and reliable auto-fade."
+      ],
+      "line": 6,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "no-focus-stealing-on-macos",
+      "release": "1.0.6",
+      "section": "Ambient Assistance & Whisper 2.0",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "No focus stealing on macOS",
+      "text": "Appears and dismisses without pulling focus from the app you are using, with smoother first-click and hover responsiveness and improved reliability when closing or quitting.",
+      "quote": "**No focus stealing on macOS.** Appears and dismisses without pulling focus from the app you are using, with smoother first-click and hover responsiveness and improved reliability when closing or quitting.",
+      "sentences": [
+        "Appears and dismisses without pulling focus from the app you are using, with smoother first-click and hover responsiveness and improved reliability when closing or quitting."
+      ],
+      "line": 7,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "on-device-visual-previews",
+      "release": "1.0.6",
+      "section": "Ambient Assistance & Whisper 2.0",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "On-device visual previews",
+      "text": "Copy Mermaid diagrams, Graphviz graphs, database schemas, code snippets, LaTeX math, or CLI tables and view them locally inside PasteBlock without pasting sensitive work into third-party sites.",
+      "quote": "**On-device visual previews.** Copy Mermaid diagrams, Graphviz graphs, database schemas, code snippets, LaTeX math, or CLI tables and view them locally inside PasteBlock without pasting sensitive work into third-party sites.",
+      "sentences": [
+        "Copy Mermaid diagrams, Graphviz graphs, database schemas, code snippets, LaTeX math, or CLI tables and view them locally inside PasteBlock without pasting sensitive work into third-party sites."
+      ],
+      "line": 8,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "instant-math-timezones-timestamps-and-emoji",
+      "release": "1.0.6",
+      "section": "Ambient Assistance & Whisper 2.0",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Instant math, timezones, timestamps & emoji",
+      "text": "Evaluates math and trig expressions (including degree inputs like `sin(30deg)`), converts ISO timestamps and city timezones, expands emoji shortcodes, and supports inline snippet creation locally.",
+      "quote": "**Instant math, timezones, timestamps & emoji.** Evaluates math and trig expressions (including degree inputs like `sin(30deg)`), converts ISO timestamps and city timezones, expands emoji shortcodes, and supports inline snippet creation locally.",
+      "sentences": [
+        "Evaluates math and trig expressions (including degree inputs like `sin(30deg)`), converts ISO timestamps and city timezones, expands emoji shortcodes, and supports inline snippet creation locally."
+      ],
+      "line": 9,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "smarter-privacy-masking",
+      "release": "1.0.6",
+      "section": "Ambient Assistance & Whisper 2.0",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Smarter privacy masking",
+      "text": "Clearly displays the kinds of sensitive information detected with selective masking controls, and dramatically reduces false alerts on math, shortcuts, types, and everyday commands.",
+      "quote": "**Smarter privacy masking.** Clearly displays the kinds of sensitive information detected with selective masking controls, and dramatically reduces false alerts on math, shortcuts, types, and everyday commands.",
+      "sentences": [
+        "Clearly displays the kinds of sensitive information detected with selective masking controls, and dramatically reduces false alerts on math, shortcuts, types, and everyday commands."
+      ],
+      "line": 10,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "timely-context-without-the-noise",
+      "release": "1.0.6",
+      "section": "Ambient Assistance & Whisper 2.0",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Timely context without the noise",
+      "text": "Adds adaptive backoff, 2-minute meeting reminders, paste-target hints, alerts when opening unapproved AI apps, and a quiet recent strip in Zen so faded whispers remain easy to revisit.",
+      "quote": "**Timely context without the noise.** Adds adaptive backoff, 2-minute meeting reminders, paste-target hints, alerts when opening unapproved AI apps, and a quiet recent strip in Zen so faded whispers remain easy to revisit.",
+      "sentences": [
+        "Adds adaptive backoff, 2-minute meeting reminders, paste-target hints, alerts when opening unapproved AI apps, and a quiet recent strip in Zen so faded whispers remain easy to revisit."
+      ],
+      "line": 11,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "safe-local-file-browsing",
+      "release": "1.0.6",
+      "section": "Boltex Browser",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Safe local file browsing",
+      "text": "Open local HTML, SVG, images, PDFs, Markdown, JSON, CSV, and text files directly inside Boltex Browser. Local pages open safely offline by default inside a single clean status bar, with an optional one-click offline interactive mode that keeps network access blocked. PDFs open safely with interactivity restricted.",
+      "quote": "**Safe local file browsing.** Open local HTML, SVG, images, PDFs, Markdown, JSON, CSV, and text files directly inside Boltex Browser. Local pages open safely offline by default inside a single clean status bar, with an optional one-click offline interactive mode that keeps network access blocked. PDFs open safely with interactivity restricted.",
+      "sentences": [
+        "Open local HTML, SVG, images, PDFs, Markdown, JSON, CSV, and text files directly inside Boltex Browser.",
+        "Local pages open safely offline by default inside a single clean status bar, with an optional one-click offline interactive mode that keeps network access blocked.",
+        "PDFs open safely with interactivity restricted."
+      ],
+      "line": 15,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "named-browser-containers-and-1-click-import",
+      "release": "1.0.6",
+      "section": "Boltex Browser",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Named Browser Containers & 1-click import",
+      "text": "Separate work, personal, and client sessions cleanly and bring bookmarks and history over from Brave or Chrome in one click.",
+      "quote": "**Named Browser Containers & 1-click import.** Separate work, personal, and client sessions cleanly and bring bookmarks and history over from Brave or Chrome in one click.",
+      "sentences": [
+        "Separate work, personal, and client sessions cleanly and bring bookmarks and history over from Brave or Chrome in one click."
+      ],
+      "line": 16,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "split-view-bookmarks-bar-and-shields-counter",
+      "release": "1.0.6",
+      "section": "Boltex Browser",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Split View, Bookmarks bar & Shields counter",
+      "text": "Work side by side with more reliable tab switching and wake behavior, keep favorite destinations pinned, and see blocked trackers at a glance.",
+      "quote": "**Split View, Bookmarks bar & Shields counter.** Work side by side with more reliable tab switching and wake behavior, keep favorite destinations pinned, and see blocked trackers at a glance.",
+      "sentences": [
+        "Work side by side with more reliable tab switching and wake behavior, keep favorite destinations pinned, and see blocked trackers at a glance."
+      ],
+      "line": 17,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "instant-open-tab-search",
+      "release": "1.0.6",
+      "section": "Boltex Browser",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Instant open-tab search",
+      "text": "Find text across your open tabs locally with highlight-on-jump and cleaner tab results.",
+      "quote": "**Instant open-tab search.** Find text across your open tabs locally with highlight-on-jump and cleaner tab results.",
+      "sentences": [
+        "Find text across your open tabs locally with highlight-on-jump and cleaner tab results."
+      ],
+      "line": 18,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "smoother-sign-in-popups",
+      "release": "1.0.6",
+      "section": "Boltex Browser",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Smoother sign-in popups",
+      "text": "Autofill and passkeys now work reliably inside OAuth sign-in popups.",
+      "quote": "**Smoother sign-in popups.** Autofill and passkeys now work reliably inside OAuth sign-in popups.",
+      "sentences": [
+        "Autofill and passkeys now work reliably inside OAuth sign-in popups."
+      ],
+      "line": 19,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "visual-polish",
+      "release": "1.0.6",
+      "section": "Boltex Browser",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Visual polish",
+      "text": "Cleaned up narrow-window button clipping and removed duplicate preview banners.",
+      "quote": "**Visual polish.** Cleaned up narrow-window button clipping and removed duplicate preview banners.",
+      "sentences": [
+        "Cleaned up narrow-window button clipping and removed duplicate preview banners."
+      ],
+      "line": 20,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "encrypted-passkey-sync-and-wider-compatibility",
+      "release": "1.0.6",
+      "section": "Sovereign Vault & Passkeys",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Encrypted passkey sync & wider compatibility",
+      "text": "Sync passkeys safely across your trusted devices, handle embedded sign-in and payment flows smoothly, and manage everything from Vault or the browser extension (`1.0.88`).",
+      "quote": "**Encrypted passkey sync & wider compatibility.** Sync passkeys safely across your trusted devices, handle embedded sign-in and payment flows smoothly, and manage everything from Vault or the browser extension (`1.0.88`).",
+      "sentences": [
+        "Sync passkeys safely across your trusted devices, handle embedded sign-in and payment flows smoothly, and manage everything from Vault or the browser extension (`1.0.88`)."
+      ],
+      "line": 24,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "broader-passkey-algorithm-support",
+      "release": "1.0.6",
+      "section": "Sovereign Vault & Passkeys",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Broader passkey algorithm support",
+      "text": "Adds Ed25519 passkey support alongside standard elliptic-curve keys and respects each site's preferred order.",
+      "quote": "**Broader passkey algorithm support.** Adds Ed25519 passkey support alongside standard elliptic-curve keys and respects each site's preferred order.",
+      "sentences": [
+        "Adds Ed25519 passkey support alongside standard elliptic-curve keys and respects each site's preferred order."
+      ],
+      "line": 25,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "improved-bitwarden-and-fido-imports",
+      "release": "1.0.6",
+      "section": "Sovereign Vault & Passkeys",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Improved Bitwarden & FIDO imports",
+      "text": "Accurately imports passkey identifiers (fixing matching issues on sites like Google), brings over passkey-only logins, lists added passkeys separately in import summaries, and clarifies import instructions.",
+      "quote": "**Improved Bitwarden & FIDO imports.** Accurately imports passkey identifiers (fixing matching issues on sites like Google), brings over passkey-only logins, lists added passkeys separately in import summaries, and clarifies import instructions.",
+      "sentences": [
+        "Accurately imports passkey identifiers (fixing matching issues on sites like Google), brings over passkey-only logins, lists added passkeys separately in import summaries, and clarifies import instructions."
+      ],
+      "line": 26,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "fewer-sign-in-dead-ends",
+      "release": "1.0.6",
+      "section": "Sovereign Vault & Passkeys",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Fewer sign-in dead ends",
+      "text": "Adds Google Messages one-time-code support, clearer Apple Passwords labels, smarter two-factor fallback prompts, and eliminates unauthenticated \"Add passkey\" redirect loops on Google, GitHub, Microsoft, and LinkedIn.",
+      "quote": "**Fewer sign-in dead ends.** Adds Google Messages one-time-code support, clearer Apple Passwords labels, smarter two-factor fallback prompts, and eliminates unauthenticated \"Add passkey\" redirect loops on Google, GitHub, Microsoft, and LinkedIn.",
+      "sentences": [
+        "Adds Google Messages one-time-code support, clearer Apple Passwords labels, smarter two-factor fallback prompts, and eliminates unauthenticated \"Add passkey\" redirect loops on Google, GitHub, Microsoft, and LinkedIn."
+      ],
+      "line": 27,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "reversible-on-device-pii-shielding",
+      "release": "1.0.6",
+      "section": "Private AI & Multi-Agent Continuity",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Reversible on-device PII shielding",
+      "text": "Protects sensitive details locally before prompts reach cloud AI services and restores readable text naturally on your screen.",
+      "quote": "**Reversible on-device PII shielding.** Protects sensitive details locally before prompts reach cloud AI services and restores readable text naturally on your screen.",
+      "sentences": [
+        "Protects sensitive details locally before prompts reach cloud AI services and restores readable text naturally on your screen."
+      ],
+      "line": 31,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "cross-model-handoff-capsules",
+      "release": "1.0.6",
+      "section": "Private AI & Multi-Agent Continuity",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Cross-Model Handoff Capsules",
+      "text": "Carry structured context from one AI model to another without starting over or wasting tokens.",
+      "quote": "**Cross-Model Handoff Capsules.** Carry structured context from one AI model to another without starting over or wasting tokens.",
+      "sentences": [
+        "Carry structured context from one AI model to another without starting over or wasting tokens."
+      ],
+      "line": 32,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "shared-context-across-agents",
+      "release": "1.0.6",
+      "section": "Private AI & Multi-Agent Continuity",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Shared context across agents",
+      "text": "Preserve decisions, history, and working context when switching between coding agents and connected tools.",
+      "quote": "**Shared context across agents.** Preserve decisions, history, and working context when switching between coding agents and connected tools.",
+      "sentences": [
+        "Preserve decisions, history, and working context when switching between coding agents and connected tools."
+      ],
+      "line": 33,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "clearer-ai-context-and-local-fallback",
+      "release": "1.0.6",
+      "section": "Private AI & Multi-Agent Continuity",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Clearer AI context & local fallback",
+      "text": "Preview active context before sending, fall back smoothly to local Ollama models, and view sharper rendered equations.",
+      "quote": "**Clearer AI context & local fallback.** Preview active context before sending, fall back smoothly to local Ollama models, and view sharper rendered equations.",
+      "sentences": [
+        "Preview active context before sending, fall back smoothly to local Ollama models, and view sharper rendered equations."
+      ],
+      "line": 34,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "30-second-onboarding-and-zen-quick-start",
+      "release": "1.0.6",
+      "section": "Faster Start, Launcher, Files & Memory",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "30-second onboarding & Zen Quick Start",
+      "text": "Experience local value immediately with a clear privacy summary, effortless setup discovery, instant demo chips, a live dock, and a 60-second Quick Start card in Zen.",
+      "quote": "**30-second onboarding & Zen Quick Start.** Experience local value immediately with a clear privacy summary, effortless setup discovery, instant demo chips, a live dock, and a 60-second Quick Start card in Zen.",
+      "sentences": [
+        "Experience local value immediately with a clear privacy summary, effortless setup discovery, instant demo chips, a live dock, and a 60-second Quick Start card in Zen."
+      ],
+      "line": 38,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "interactive-on-device-impact-ledger",
+      "release": "1.0.6",
+      "section": "Faster Start, Launcher, Files & Memory",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Interactive On-Device Impact Ledger",
+      "text": "Track local answers, masked items, and heavy apps skipped right inside Zen, with an improved downward-opening popover that stays fully visible.",
+      "quote": "**Interactive On-Device Impact Ledger.** Track local answers, masked items, and heavy apps skipped right inside Zen, with an improved downward-opening popover that stays fully visible.",
+      "sentences": [
+        "Track local answers, masked items, and heavy apps skipped right inside Zen, with an improved downward-opening popover that stays fully visible."
+      ],
+      "line": 39,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "unified-app-results-with-inline-info",
+      "release": "1.0.6",
+      "section": "Faster Start, Launcher, Files & Memory",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Unified app results with inline info",
+      "text": "Searching an app path now shows one rich app card with window controls and an inline Info drawer covering status, size, install date, last opened, and location.",
+      "quote": "**Unified app results with inline info.** Searching an app path now shows one rich app card with window controls and an inline Info drawer covering status, size, install date, last opened, and location.",
+      "sentences": [
+        "Searching an app path now shows one rich app card with window controls and an inline Info drawer covering status, size, install date, last opened, and location."
+      ],
+      "line": 40,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "unified-saved-memory-and-encrypted-personal-atoms",
+      "release": "1.0.6",
+      "section": "Faster Start, Launcher, Files & Memory",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Unified Saved memory & encrypted Personal Atoms",
+      "text": "Browse saved items in one place, keep encrypted personal notes with optional recurring sync, and recall them reliably across scopes.",
+      "quote": "**Unified Saved memory & encrypted Personal Atoms.** Browse saved items in one place, keep encrypted personal notes with optional recurring sync, and recall them reliably across scopes.",
+      "sentences": [
+        "Browse saved items in one place, keep encrypted personal notes with optional recurring sync, and recall them reliably across scopes."
+      ],
+      "line": 41,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "upgraded-code-viewer-and-files",
+      "release": "1.0.6",
+      "section": "Faster Start, Launcher, Files & Memory",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Upgraded Code Viewer & Files",
+      "text": "Adds default line numbers, line and column jump highlighting, quick-find in Files, and cleaner path results.",
+      "quote": "**Upgraded Code Viewer & Files.** Adds default line numbers, line and column jump highlighting, quick-find in Files, and cleaner path results.",
+      "sentences": [
+        "Adds default line numbers, line and column jump highlighting, quick-find in Files, and cleaner path results."
+      ],
+      "line": 42,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "quieter-sharper-recall",
+      "release": "1.0.6",
+      "section": "Faster Start, Launcher, Files & Memory",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Quieter, sharper recall",
+      "text": "Filters out noisy background activity, temporary files, and build artifacts so results stay relevant.",
+      "quote": "**Quieter, sharper recall.** Filters out noisy background activity, temporary files, and build artifacts so results stay relevant.",
+      "sentences": [
+        "Filters out noisy background activity, temporary files, and build artifacts so results stay relevant."
+      ],
+      "line": 43,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "1-click-and-batch-tool-setup",
+      "release": "1.0.6",
+      "section": "Connected Tools & Built-In CLIs",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "1-click & batch tool setup",
+      "text": "Broad compatibility with modern connected-tool transports, smoother automatic session refreshes, more resilient reconnection, safer limits, and clear recovery tips.",
+      "quote": "**1-click & batch tool setup.** Broad compatibility with modern connected-tool transports, smoother automatic session refreshes, more resilient reconnection, safer limits, and clear recovery tips.",
+      "sentences": [
+        "Broad compatibility with modern connected-tool transports, smoother automatic session refreshes, more resilient reconnection, safer limits, and clear recovery tips."
+      ],
+      "line": 47,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "credential-free-config-sharing-and-diagnostics",
+      "release": "1.0.6",
+      "section": "Connected Tools & Built-In CLIs",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Credential-free config sharing & diagnostics",
+      "text": "Share tool setups safely without exposing secrets, review governance posture at a glance, and verify connections with live probes.",
+      "quote": "**Credential-free config sharing & diagnostics.** Share tool setups safely without exposing secrets, review governance posture at a glance, and verify connections with live probes.",
+      "sentences": [
+        "Share tool setups safely without exposing secrets, review governance posture at a glance, and verify connections with live probes."
+      ],
+      "line": 48,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "built-in-cloud-cli-presets",
+      "release": "1.0.6",
+      "section": "Connected Tools & Built-In CLIs",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Built-in cloud CLI presets",
+      "text": "Ready-to-use `gcloud` and `az` shortcuts with smoother support for corporate developer tools and paths.",
+      "quote": "**Built-in cloud CLI presets.** Ready-to-use `gcloud` and `az` shortcuts with smoother support for corporate developer tools and paths.",
+      "sentences": [
+        "Ready-to-use `gcloud` and `az` shortcuts with smoother support for corporate developer tools and paths."
+      ],
+      "line": 49,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "consistent-policy-enforcement-across-every-ai-path",
+      "release": "1.0.6",
+      "section": "Enterprise Governance, Security & Compliance",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Consistent policy enforcement across every AI path",
+      "text": "Corporate-managed deployments enforce organization-wide model and capability policies (default-deny) uniformly across chat, quick answers, agents, and automatic failover.",
+      "quote": "**Consistent policy enforcement across every AI path.** Corporate-managed deployments enforce organization-wide model and capability policies (default-deny) uniformly across chat, quick answers, agents, and automatic failover.",
+      "sentences": [
+        "Corporate-managed deployments enforce organization-wide model and capability policies (default-deny) uniformly across chat, quick answers, agents, and automatic failover."
+      ],
+      "line": 53,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "external-tool-governance-and-screening",
+      "release": "1.0.6",
+      "section": "Enterprise Governance, Security & Compliance",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "External tool governance & screening",
+      "text": "Applies organizational policies and sensitive-data checks to connected tools before actions run or confirmations appear.",
+      "quote": "**External tool governance & screening.** Applies organizational policies and sensitive-data checks to connected tools before actions run or confirmations appear.",
+      "sentences": [
+        "Applies organizational policies and sensitive-data checks to connected tools before actions run or confirmations appear."
+      ],
+      "line": 54,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "zero-content-ciso-impact-ledger",
+      "release": "1.0.6",
+      "section": "Enterprise Governance, Security & Compliance",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Zero-Content CISO Impact Ledger",
+      "text": "Provides daily rollups and admin summaries showing privacy wins, local answers, and skipped cloud calls without ever collecting user content.",
+      "quote": "**Zero-Content CISO Impact Ledger.** Provides daily rollups and admin summaries showing privacy wins, local answers, and skipped cloud calls without ever collecting user content.",
+      "sentences": [
+        "Provides daily rollups and admin summaries showing privacy wins, local answers, and skipped cloud calls without ever collecting user content."
+      ],
+      "line": 55,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "admin-access-controls-and-posture-clarity",
+      "release": "1.0.6",
+      "section": "Enterprise Governance, Security & Compliance",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Admin access controls & posture clarity",
+      "text": "Streamlined role-based access management and clearer egress posture visibility.",
+      "quote": "**Admin access controls & posture clarity.** Streamlined role-based access management and clearer egress posture visibility.",
+      "sentences": [
+        "Streamlined role-based access management and clearer egress posture visibility."
+      ],
+      "line": 56,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "security-and-reliability-hardening",
+      "release": "1.0.6",
+      "section": "Enterprise Governance, Security & Compliance",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Security & reliability hardening",
+      "text": "Broad strengthening across isolation, credential protection, consent checks, sync durability, sleep/wake recovery, and macOS, Windows, and Linux policy enforcement.",
+      "quote": "**Security & reliability hardening.** Broad strengthening across isolation, credential protection, consent checks, sync durability, sleep/wake recovery, and macOS, Windows, and Linux policy enforcement.",
+      "sentences": [
+        "Broad strengthening across isolation, credential protection, consent checks, sync durability, sleep/wake recovery, and macOS, Windows, and Linux policy enforcement."
+      ],
+      "line": 57,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "boltex-apps",
+      "release": "1.0.6",
+      "section": "Build With Boltex & Security Bounty",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Boltex Apps",
+      "text": "Build fast, local-first utilities and workflows with [Boltex Apps](https://sparcle.app/docs/extend/apps/).",
+      "quote": "**Boltex Apps.** Build fast, local-first utilities and workflows with [Boltex Apps](https://sparcle.app/docs/extend/apps/).",
+      "sentences": [
+        "Build fast, local-first utilities and workflows with [Boltex Apps](https://sparcle.app/docs/extend/apps/)."
+      ],
+      "line": 61,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "builders-challenge",
+      "release": "1.0.6",
+      "section": "Build With Boltex & Security Bounty",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Builders Challenge",
+      "text": "Showcase what you build and compete in the [Builders Challenge](https://sparcle.app/challenge/).",
+      "quote": "**Builders Challenge.** Showcase what you build and compete in the [Builders Challenge](https://sparcle.app/challenge/).",
+      "sentences": [
+        "Showcase what you build and compete in the [Builders Challenge](https://sparcle.app/challenge/)."
+      ],
+      "line": 62,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "security-bounty-and-responsible-disclosure",
+      "release": "1.0.6",
+      "section": "Build With Boltex & Security Bounty",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Security Bounty & Responsible Disclosure",
+      "text": "We welcome security researchers to test Boltex's local-first protections and report findings through [Sparcle's security bounty and responsible disclosure program](https://sparcle.app/trust/vulnerability-disclosure/).",
+      "quote": "**Security Bounty & Responsible Disclosure.** We welcome security researchers to test Boltex's local-first protections and report findings through [Sparcle's security bounty and responsible disclosure program](https://sparcle.app/trust/vulnerability-disclosure/).",
+      "sentences": [
+        "We welcome security researchers to test Boltex's local-first protections and report findings through [Sparcle's security bounty and responsible disclosure program](https://sparcle.app/trust/vulnerability-disclosure/)."
+      ],
+      "line": 63,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "upgrade-in-place",
+      "release": "1.0.6",
+      "section": "Upgrading",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": null,
+      "text": "Update in place from `1.0.5` on macOS, Windows, and Linux. All local Vault data, settings, and connected accounts carry over unchanged.",
+      "quote": "Update in place from `1.0.5` on macOS, Windows, and Linux. All local Vault data, settings, and connected accounts carry over unchanged.",
+      "sentences": [
+        "Update in place from `1.0.5` on macOS, Windows, and Linux.",
+        "All local Vault data, settings, and connected accounts carry over unchanged."
+      ],
+      "line": 67,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "bundled-extension-version",
+      "release": "1.0.6",
+      "section": "Upgrading",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": null,
+      "text": "The bundled browser extension updates to `1.0.88` automatically.",
+      "quote": "The bundled browser extension updates to `1.0.88` automatically.",
+      "sentences": [
+        "The bundled browser extension updates to `1.0.88` automatically."
+      ],
+      "line": 68,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "bitwarden-json-imports",
+      "release": "1.0.6",
+      "section": "Upgrading",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Bitwarden JSON imports",
+      "text": "If you imported a Bitwarden JSON export on an earlier version, re-import once on `1.0.6` (optionally using **Undo import** first to replace older entries cleanly), then select **Delete the file** to remove the plaintext export.",
+      "quote": "**Bitwarden JSON imports.** If you imported a Bitwarden JSON export on an earlier version, re-import once on `1.0.6` (optionally using **Undo import** first to replace older entries cleanly), then select **Delete the file** to remove the plaintext export.",
+      "sentences": [
+        "If you imported a Bitwarden JSON export on an earlier version, re-import once on `1.0.6` (optionally using **Undo import** first to replace older entries cleanly), then select **Delete the file** to remove the plaintext export."
+      ],
+      "line": 69,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "coming-next",
+      "release": "1.0.6",
+      "section": "Upgrading",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Coming next",
+      "text": "Native iCloud Keychain and Touch ID passkey access with cross-device QR login on macOS awaits platform approval from Apple; companion apps for iOS and Android are planned next.",
+      "quote": "**Coming next.** Native iCloud Keychain and Touch ID passkey access with cross-device QR login on macOS awaits platform approval from Apple; companion apps for iOS and Android are planned next.",
+      "sentences": [
+        "Native iCloud Keychain and Touch ID passkey access with cross-device QR login on macOS awaits platform approval from Apple; companion apps for iOS and Android are planned next."
+      ],
+      "line": 70,
+      "is_claim": false,
+      "children": []
+    }
+  ],
+  "curated": false,
+  "needs_curation": true,
+  "uncurated_slugs": [
+    "compact-steady-pill-with-smooth-expansion",
+    "no-focus-stealing-on-macos",
+    "on-device-visual-previews",
+    "instant-math-timezones-timestamps-and-emoji",
+    "smarter-privacy-masking",
+    "timely-context-without-the-noise",
+    "safe-local-file-browsing",
+    "named-browser-containers-and-1-click-import",
+    "split-view-bookmarks-bar-and-shields-counter",
+    "instant-open-tab-search",
+    "smoother-sign-in-popups",
+    "visual-polish",
+    "encrypted-passkey-sync-and-wider-compatibility",
+    "broader-passkey-algorithm-support",
+    "improved-bitwarden-and-fido-imports",
+    "fewer-sign-in-dead-ends",
+    "reversible-on-device-pii-shielding",
+    "cross-model-handoff-capsules",
+    "shared-context-across-agents",
+    "clearer-ai-context-and-local-fallback",
+    "30-second-onboarding-and-zen-quick-start",
+    "interactive-on-device-impact-ledger",
+    "unified-app-results-with-inline-info",
+    "unified-saved-memory-and-encrypted-personal-atoms",
+    "upgraded-code-viewer-and-files",
+    "quieter-sharper-recall",
+    "1-click-and-batch-tool-setup",
+    "credential-free-config-sharing-and-diagnostics",
+    "built-in-cloud-cli-presets",
+    "consistent-policy-enforcement-across-every-ai-path",
+    "external-tool-governance-and-screening",
+    "zero-content-ciso-impact-ledger",
+    "admin-access-controls-and-posture-clarity",
+    "security-and-reliability-hardening",
+    "boltex-apps",
+    "builders-challenge",
+    "security-bounty-and-responsible-disclosure",
+    "upgrade-in-place",
+    "bundled-extension-version",
+    "bitwarden-json-imports"
+  ],
+  "registry_slugs_not_in_notes": [],
+  "counts": {
+    "claims": 40,
+    "top_level": 40,
+    "sub_bullets": 0,
+    "not_claims": 1,
+    "curated": 0
+  }
+}

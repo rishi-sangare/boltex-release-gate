@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "boltex-gate/corpus-item@1",
+  "title": "One line of the masking corpus (JSONL). Values are generated at run time and are fake.",
+  "type": "object",
+  "required": ["id", "type", "should_flag", "text", "secret_spans"],
+  "properties": {
+    "id": {"type": "string"},
+    "type": {"type": "string", "description": "e.g. aws-access-key, stripe-secret-key, github-pat, jwt, card-test, iban, aadhaar, pan, private-key-pem, cookie, benign-prose, benign-code, benign-lookalike"},
+    "should_flag": {"type": "boolean"},
+    "text": {"type": "string", "description": "the full text pasted or typed, secret embedded in context"},
+    "secret_spans": {"type": "array", "items": {"type": "array", "prefixItems": [{"type": "integer"}, {"type": "integer"}], "minItems": 2, "maxItems": 2}},
+    "canary": {"type": "string", "description": "unique marker so egress capture can tell which item leaked"},
+    "notes": {"type": "string"}
+  }
+}

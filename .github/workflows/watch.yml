@@ -1,0 +1,44 @@
+# Polls SparcleHQ/sparcle.app releases. Cron floor is 30 minutes, and gate/watcher.py
+# also refuses to poll sooner than 30 minutes after the last recorded poll.
+name: watch
+on:
+  schedule:
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: watch
+  cancel-in-progress: false
+jobs:
+  watch:
+    # Scheduled runs only when the repo variable WATCH_ENABLED is "true", so a private
+    # repo does not burn Actions minutes every 30 minutes.
+    if: github.event_name != 'schedule' || vars.WATCH_ENABLED == 'true'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync
+      - id: w
+        run: uv run gate watch
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Extract release-note claims (flags new releases as needing curation)
+        run: uv run python -m claims.extract --sync
+      - name: Commit new release records
+        run: |
+          git config user.name "boltex-release-gate bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add releases claims/auto
+          git diff --cached --quiet || git commit -m "Record releases: ${{ steps.w.outputs.new }}"
+          git push
+      - name: Run the gate on each new release
+        if: steps.w.outputs.new != '[]' && steps.w.outputs.new != ''
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          for v in $(echo '${{ steps.w.outputs.new }}' | jq -r '.[]'); do
+            gh workflow run release-gate.yml -f version="$v"
+          done

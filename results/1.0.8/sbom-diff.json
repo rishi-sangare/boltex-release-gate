@@ -1,0 +1,165 @@
+{
+  "schema": "boltex-gate/sbom-diff@1",
+  "version": "1.0.8",
+  "previous": "1.0.7",
+  "sbom": "bolt-1.0.8.cdx.json",
+  "sbom_sha256": "777b769060b244240e714e20244164f401a6d53a794631eed525e7f8fac27552",
+  "previous_sbom": "bolt-1.0.7.cdx.json",
+  "counts": {
+    "components_old": 2895,
+    "components_new": 2898,
+    "packages_old": 2328,
+    "packages_new": 2331,
+    "added": 3,
+    "removed": 0,
+    "version_changed": 11,
+    "license_changed": 0
+  },
+  "ecosystems_new": {
+    "(no purl: application)": 19,
+    "(no purl: file)": 187,
+    "(no purl: library)": 214,
+    "cargo": 1634,
+    "generic": 1,
+    "github": 31,
+    "golang": 1,
+    "npm": 807,
+    "pypi": 4
+  },
+  "added_by_ecosystem": {
+    "(no purl: file)": 1,
+    "(no purl: library)": 1,
+    "generic": 1
+  },
+  "removed_by_ecosystem": {},
+  "changed_by_ecosystem": {
+    "(no purl: library)": 8,
+    "npm": 3
+  },
+  "added": [
+    {
+      "package": "file:/releases/.pg-remote-staging/linux-x64/18.3.0/bin/postgres",
+      "versions": [
+        ""
+      ],
+      "licenses": []
+    },
+    {
+      "package": "library:bolt-pwa-assets",
+      "versions": [
+        "0.1.0"
+      ],
+      "licenses": []
+    },
+    {
+      "package": "pkg:generic/postgresql",
+      "versions": [
+        "18.3"
+      ],
+      "licenses": []
+    }
+  ],
+  "removed": [],
+  "version_changed": [
+    {
+      "package": "library:bolt",
+      "from": [
+        "1.0.7"
+      ],
+      "to": [
+        "1.0.8"
+      ]
+    },
+    {
+      "package": "library:bolt-admin-core",
+      "from": [
+        "1.0.7"
+      ],
+      "to": [
+        "1.0.8"
+      ]
+    },
+    {
+      "package": "library:bolt-api",
+      "from": [
+        "1.0.7"
+      ],
+      "to": [
+        "1.0.8"
+      ]
+    },
+    {
+      "package": "library:bolt-api-core",
+      "from": [
+        "1.0.7"
+      ],
+      "to": [
+        "1.0.8"
+      ]
+    },
+    {
+      "package": "library:bolt-audit-proof",
+      "from": [
+        "1.0.7"
+      ],
+      "to": [
+        "1.0.8"
+      ]
+    },
+    {
+      "package": "library:bolt-gateway-core",
+      "from": [
+        "1.0.7"
+      ],
+      "to": [
+        "1.0.8"
+      ]
+    },
+    {
+      "package": "library:bolt-mcp-import",
+      "from": [
+        "1.0.7"
+      ],
+      "to": [
+        "1.0.8"
+      ]
+    },
+    {
+      "package": "library:bolt-prompt-guard",
+      "from": [
+        "1.0.7"
+      ],
+      "to": [
+        "1.0.8"
+      ]
+    },
+    {
+      "package": "pkg:npm/bolt",
+      "from": [
+        "1.0.7"
+      ],
+      "to": [
+        "1.0.8"
+      ]
+    },
+    {
+      "package": "pkg:npm/bolt-pwa",
+      "from": [
+        "1.0.7"
+      ],
+      "to": [
+        "1.0.8"
+      ]
+    },
+    {
+      "package": "pkg:npm/es-toolkit",
+      "from": [
+        "1.52.0"
+      ],
+      "to": [
+        "1.54.0"
+      ]
+    }
+  ],
+  "license_changed": []
+}

@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "boltex-gate/result@1",
+  "title": "One suite's results for one Boltex release on one platform",
+  "type": "object",
+  "required": ["schema", "suite", "version", "platform", "started_at", "finished_at", "runner", "summary", "checks"],
+  "properties": {
+    "schema": {"const": "boltex-gate/result@1"},
+    "suite": {"type": "string", "pattern": "^[a-z][a-z0-9-]*$"},
+    "version": {"type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+"},
+    "platform": {"type": "string"},
+    "started_at": {"type": "string"},
+    "finished_at": {"type": "string"},
+    "duration_s": {"type": "number"},
+    "gate_commit": {"type": ["string", "null"]},
+    "runner": {
+      "type": "object",
+      "required": ["os", "ci"],
+      "properties": {
+        "os": {"type": "string"},
+        "os_release": {"type": "string"},
+        "arch": {"type": "string"},
+        "ci": {"type": "boolean"},
+        "runner_name": {"type": ["string", "null"]},
+        "run_url": {"type": ["string", "null"]}
+      }
+    },
+    "summary": {
+      "type": "object",
+      "required": ["pass", "fail", "warn", "skip", "manual", "error"],
+      "additionalProperties": {"type": "integer", "minimum": 0}
+    },
+    "checks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "status"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9_.:@/+-]*$"},
+          "title": {"type": "string"},
+          "status": {"enum": ["pass", "fail", "warn", "skip", "manual", "error"]},
+          "asset": {"type": ["string", "null"]},
+          "expected": {},
+          "actual": {},
+          "metrics": {"type": "object", "additionalProperties": {"type": ["number", "null"]}},
+          "evidence": {"type": "array", "items": {"type": "string"}},
+          "notes": {"type": ["string", "null"]},
+          "sensitive": {"type": "boolean"},
+          "duration_ms": {"type": ["integer", "null"]}
+        }
+      }
+    }
+  }
+}

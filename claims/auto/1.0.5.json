@@ -1,0 +1,227 @@
+{
+  "schema": "boltex-gate/claims-auto@1",
+  "release": "1.0.5",
+  "notes_path": "releases/1.0.5/NOTES.md",
+  "notes_sha256": "936f913cac2e544f62d82a41ec2ca33ec1dff56f7af11b728b519fe7577e59ae",
+  "extractor_version": 1,
+  "summary": "Boltex by Sparcle 1.0.5 and the Boltex browser extension 1.0.75 introduce cert-free cryptographically pinned browser pairing with zero-profile corporate MDM Root CA suppression, Browser Tab Groups, per-browser `/tabs` filtering, automatic extension re-authentication, Enterprise Governance controls, and Windows reliability fixes.",
+  "sections": [
+    "New features",
+    "Security and compliance",
+    "Fixes",
+    "Upgrading"
+  ],
+  "claims": [
+    {
+      "slug": "cert-free-cryptographically-pinned-browser-extension-1-0-75",
+      "release": "1.0.5",
+      "section": "New features",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Cert-free cryptographically pinned browser extension (`1.0.75`)",
+      "text": "Connects Chrome, Brave, Edge, and other desktop browsers to Boltex desktop using a cryptographic P-256 identity key pinned during pairing, enabling live tabs, autofill, and AI paste protection across corporate and personal browser profiles on macOS, Windows, and Linux without requiring a local Root CA installation.",
+      "quote": "**Cert-free cryptographically pinned browser extension (`1.0.75`).** Connects Chrome, Brave, Edge, and other desktop browsers to Boltex desktop using a cryptographic P-256 identity key pinned during pairing, enabling live tabs, autofill, and AI paste protection across corporate and personal browser profiles on macOS, Windows, and Linux without requiring a local Root CA installation.",
+      "sentences": [
+        "Connects Chrome, Brave, Edge, and other desktop browsers to Boltex desktop using a cryptographic P-256 identity key pinned during pairing, enabling live tabs, autofill, and AI paste protection across corporate and personal browser profiles on macOS, Windows, and Linux without requiring a local Root CA installation."
+      ],
+      "line": 6,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "browser-tab-groups-and-ai-chat-polish",
+      "release": "1.0.5",
+      "section": "New features",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Browser Tab Groups & AI Chat polish",
+      "text": "Organize in-app browser tabs into color-coded collapsible workspaces with inline right-click group actions, session persistence, and pinned-safe batch close, alongside hardened SVG, KaTeX, table, and Mermaid rendering in AI Chat.",
+      "quote": "**Browser Tab Groups & AI Chat polish.** Organize in-app browser tabs into color-coded collapsible workspaces with inline right-click group actions, session persistence, and pinned-safe batch close, alongside hardened SVG, KaTeX, table, and Mermaid rendering in AI Chat.",
+      "sentences": [
+        "Organize in-app browser tabs into color-coded collapsible workspaces with inline right-click group actions, session persistence, and pinned-safe batch close, alongside hardened SVG, KaTeX, table, and Mermaid rendering in AI Chat."
+      ],
+      "line": 7,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "per-browser-tabs-filters-and-automatic-extension-re-auth-1-0",
+      "release": "1.0.5",
+      "section": "New features",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Per-browser `/tabs` filters & automatic extension re-auth (`1.0.75`)",
+      "text": "Filter `/tabs` by Boltex or individual connected browsers (`Brave`, `Chrome`, `Edge`, `Arc`, `Opera`, `Safari`, `Firefox`), with automatic local re-authentication and immediate tab sync after desktop restarts.",
+      "quote": "**Per-browser `/tabs` filters & automatic extension re-auth (`1.0.75`).** Filter `/tabs` by Boltex or individual connected browsers (`Brave`, `Chrome`, `Edge`, `Arc`, `Opera`, `Safari`, `Firefox`), with automatic local re-authentication and immediate tab sync after desktop restarts.",
+      "sentences": [
+        "Filter `/tabs` by Boltex or individual connected browsers (`Brave`, `Chrome`, `Edge`, `Arc`, `Opera`, `Safari`, `Firefox`), with automatic local re-authentication and immediate tab sync after desktop restarts."
+      ],
+      "line": 8,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "enterprise-governance-lane-1",
+      "release": "1.0.5",
+      "section": "New features",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Enterprise Governance Lane 1",
+      "text": "Adds live governance configuration with cross-replica epoch reload, atomic bundle apply and policy-version activation with lockout guards, strict caller-identity enforcement with actor provenance, and a read-only enforcement status route.",
+      "quote": "**Enterprise Governance Lane 1.** Adds live governance configuration with cross-replica epoch reload, atomic bundle apply and policy-version activation with lockout guards, strict caller-identity enforcement with actor provenance, and a read-only enforcement status route.",
+      "sentences": [
+        "Adds live governance configuration with cross-replica epoch reload, atomic bundle apply and policy-version activation with lockout guards, strict caller-identity enforcement with actor provenance, and a read-only enforcement status route."
+      ],
+      "line": 9,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "automatic-root-ca-suppression-on-corporate-mdm-devices",
+      "release": "1.0.5",
+      "section": "Security and compliance",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Automatic Root CA suppression on corporate MDM devices",
+      "text": "Enterprise-managed and OS-MDM-enrolled workstations now automatically suppress the local Root CA install prompt and run cleanly over local connections without touching OS trust stores unless an administrator explicitly opts in, while unmanaged personal machines keep the existing certificate option unchanged.",
+      "quote": "**Automatic Root CA suppression on corporate MDM devices.** Enterprise-managed and OS-MDM-enrolled workstations now automatically suppress the local Root CA install prompt and run cleanly over local connections without touching OS trust stores unless an administrator explicitly opts in, while unmanaged personal machines keep the existing certificate option unchanged.",
+      "sentences": [
+        "Enterprise-managed and OS-MDM-enrolled workstations now automatically suppress the local Root CA install prompt and run cleanly over local connections without touching OS trust stores unless an administrator explicitly opts in, while unmanaged personal machines keep the existing certificate option unchanged."
+      ],
+      "line": 13,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "hardened-allowlist-pack-and-embedded-postgresql-guard",
+      "release": "1.0.5",
+      "section": "Security and compliance",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Hardened allowlist pack & embedded PostgreSQL guard",
+      "text": "Allowlist packs now accurately document Unix-socket-only PostgreSQL (zero listening ports, local peer authentication) on macOS and Linux and explicit localhost binding on Windows, remove false-positive tool detections, disable runtime database downloads by default, and include VirusTotal lookup links for all inner macOS executables.",
+      "quote": "**Hardened allowlist pack & embedded PostgreSQL guard.** Allowlist packs now accurately document Unix-socket-only PostgreSQL (zero listening ports, local peer authentication) on macOS and Linux and explicit localhost binding on Windows, remove false-positive tool detections, disable runtime database downloads by default, and include VirusTotal lookup links for all inner macOS executables.",
+      "sentences": [
+        "Allowlist packs now accurately document Unix-socket-only PostgreSQL (zero listening ports, local peer authentication) on macOS and Linux and explicit localhost binding on Windows, remove false-positive tool detections, disable runtime database downloads by default, and include VirusTotal lookup links for all inner macOS executables."
+      ],
+      "line": 14,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "pass-14-defense-in-depth-hardening",
+      "release": "1.0.5",
+      "section": "Security and compliance",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Pass 14 defense-in-depth hardening",
+      "text": "Hardened git isolation, OS sandboxes, API rate limits, quota reservations, DPoP replay protection, gateway egress budgets, PDF DLP guards, markdown sanitization, and pairing keypair recovery.",
+      "quote": "**Pass 14 defense-in-depth hardening.** Hardened git isolation, OS sandboxes, API rate limits, quota reservations, DPoP replay protection, gateway egress budgets, PDF DLP guards, markdown sanitization, and pairing keypair recovery.",
+      "sentences": [
+        "Hardened git isolation, OS sandboxes, API rate limits, quota reservations, DPoP replay protection, gateway egress budgets, PDF DLP guards, markdown sanitization, and pairing keypair recovery."
+      ],
+      "line": 15,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "windows-desktop-reliability",
+      "release": "1.0.5",
+      "section": "Fixes",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Windows desktop reliability",
+      "text": "Fixed embedded PostgreSQL prewarm empty password file handling (`#255`), suppressed transient console window flashes during device checks and MCP tool launches (`#286`, `#288`), and tightened Windows MDM enrollment detection so personal Windows 11 devices do not false-trigger managed policies (`#285`).",
+      "quote": "**Windows desktop reliability.** Fixed embedded PostgreSQL prewarm empty password file handling (`#255`), suppressed transient console window flashes during device checks and MCP tool launches (`#286`, `#288`), and tightened Windows MDM enrollment detection so personal Windows 11 devices do not false-trigger managed policies (`#285`).",
+      "sentences": [
+        "Fixed embedded PostgreSQL prewarm empty password file handling (`#255`), suppressed transient console window flashes during device checks and MCP tool launches (`#286`, `#288`), and tightened Windows MDM enrollment detection so personal Windows 11 devices do not false-trigger managed policies (`#285`)."
+      ],
+      "line": 19,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "launcher-messages-and-settings-ui",
+      "release": "1.0.5",
+      "section": "Fixes",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Launcher, Messages & Settings UI",
+      "text": "Added actionable enterprise policy error banners (`#285`), fixed Settings heading glyph clipping (`#284`), wrapped Messages filter pills cleanly (`#287`), and enabled single-click picker selection in the Tool catalog (`#289`).",
+      "quote": "**Launcher, Messages & Settings UI.** Added actionable enterprise policy error banners (`#285`), fixed Settings heading glyph clipping (`#284`), wrapped Messages filter pills cleanly (`#287`), and enabled single-click picker selection in the Tool catalog (`#289`).",
+      "sentences": [
+        "Added actionable enterprise policy error banners (`#285`), fixed Settings heading glyph clipping (`#284`), wrapped Messages filter pills cleanly (`#287`), and enabled single-click picker selection in the Tool catalog (`#289`)."
+      ],
+      "line": 20,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "upgrade-in-place",
+      "release": "1.0.5",
+      "section": "Upgrading",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": null,
+      "text": "Update in place from `1.0.4` on macOS, Windows, and Linux. All local Vault data, settings, and connected accounts carry over unchanged.",
+      "quote": "Update in place from `1.0.4` on macOS, Windows, and Linux. All local Vault data, settings, and connected accounts carry over unchanged.",
+      "sentences": [
+        "Update in place from `1.0.4` on macOS, Windows, and Linux.",
+        "All local Vault data, settings, and connected accounts carry over unchanged."
+      ],
+      "line": 24,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "bundled-extension-version",
+      "release": "1.0.5",
+      "section": "Upgrading",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": null,
+      "text": "The bundled browser extension updates to `1.0.75` automatically.",
+      "quote": "The bundled browser extension updates to `1.0.75` automatically.",
+      "sentences": [
+        "The bundled browser extension updates to `1.0.75` automatically."
+      ],
+      "line": 25,
+      "is_claim": true,
+      "children": []
+    }
+  ],
+  "curated": false,
+  "needs_curation": true,
+  "uncurated_slugs": [
+    "cert-free-cryptographically-pinned-browser-extension-1-0-75",
+    "browser-tab-groups-and-ai-chat-polish",
+    "per-browser-tabs-filters-and-automatic-extension-re-auth-1-0",
+    "enterprise-governance-lane-1",
+    "automatic-root-ca-suppression-on-corporate-mdm-devices",
+    "hardened-allowlist-pack-and-embedded-postgresql-guard",
+    "pass-14-defense-in-depth-hardening",
+    "windows-desktop-reliability",
+    "launcher-messages-and-settings-ui",
+    "upgrade-in-place",
+    "bundled-extension-version"
+  ],
+  "registry_slugs_not_in_notes": [],
+  "counts": {
+    "claims": 11,
+    "top_level": 11,
+    "sub_bullets": 0,
+    "not_claims": 0,
+    "curated": 0
+  }
+}

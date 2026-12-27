@@ -1,0 +1,55 @@
+{
+  "schema": "boltex-gate/result@1",
+  "fixture": true,
+  "suite": "extension",
+  "version": "1.0.11",
+  "platform": "any",
+  "started_at": "2026-12-27T10:21:00Z",
+  "finished_at": "2026-12-27T10:27:30Z",
+  "duration_s": 390.0,
+  "gate_commit": "fixture-0000000000000000000000000000000000",
+  "runner": {
+    "os": "linux",
+    "os_release": "6.8.0-1017-azure",
+    "arch": "x86_64",
+    "ci": true,
+    "runner_name": "fixture-ubuntu-24.04",
+    "run_url": null
+  },
+  "summary": {
+    "pass": 2,
+    "fail": 0,
+    "warn": 0,
+    "skip": 0,
+    "manual": 0,
+    "error": 0
+  },
+  "checks": [
+    {
+      "id": "extension.load.chrome",
+      "title": "Shipped Chrome extension loads",
+      "status": "pass",
+      "asset": null,
+      "expected": null,
+      "actual": null,
+      "metrics": {},
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "extension.load.firefox",
+      "title": "Shipped Firefox extension loads",
+      "status": "pass",
+      "asset": null,
+      "expected": null,
+      "actual": null,
+      "metrics": {},
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    }
+  ]
+}

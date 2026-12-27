@@ -1,0 +1,774 @@
+{
+  "schema": "boltex-gate/result@1",
+  "suite": "claims",
+  "version": "1.0.12",
+  "platform": "any",
+  "started_at": "2026-12-27T18:03:46Z",
+  "finished_at": "2026-12-27T18:03:46Z",
+  "duration_s": 0.0,
+  "gate_commit": "cfb1c352200426f5d2d731d3d719336a6a1bde87",
+  "runner": {
+    "os": "darwin",
+    "os_release": "27.0.0",
+    "arch": "arm64",
+    "ci": false,
+    "runner_name": "local:Mac*",
+    "run_url": null
+  },
+  "summary": {
+    "pass": 1,
+    "fail": 0,
+    "warn": 4,
+    "skip": 4,
+    "manual": 15,
+    "error": 0
+  },
+  "checks": [
+    {
+      "id": "claims.1.0.12.offline-security-decoders-in-the-launcher",
+      "title": "Offline security decoders in the Launcher",
+      "status": "skip",
+      "asset": null,
+      "expected": "Pasting the 7 generated fixtures below into the Launcher produces no outbound connection (packet capture, automated) and each shows the stated risk (manual).",
+      "actual": {
+        "claim_status": "untested-yet",
+        "category": "security",
+        "items": {
+          "masking.egress.decoders": "notrun"
+        }
+      },
+      "metrics": {
+        "items": 1,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 1,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: for instant, zero-egress inspection and risk checks",
+        "notes: releases/1.0.12/NOTES.md line 7",
+        "[notrun] masking.egress.decoders: check not run yet"
+      ],
+      "notes": "check not run yet: masking.egress.decoders; manual steps in claims/registry.yaml",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.12.one-click-browser-security-posture-drawer",
+      "title": "One-click Browser Security Posture drawer",
+      "status": "manual",
+      "asset": null,
+      "expected": "For a local HTTPS test server with a known certificate and header set, the drawer reports exactly those SANs, expiry, key size, headers and cookie flags, and the severity counts add up.",
+      "actual": {
+        "claim_status": "manual",
+        "category": "security",
+        "items": {}
+      },
+      "metrics": {
+        "items": 0,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: inspect the active tab's live TLS certificate chain (SANs, expiry, key strength, corporate inspection detection), passive security headers",
+        "notes: releases/1.0.12/NOTES.md line 8"
+      ],
+      "notes": "manual: All fields match; the missing Secure flag is reported; counts equal the listed findings; the bar folds to one row. (steps: claims/registry.yaml, slug one-click-browser-security-posture-drawer)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.12.anti-phishing-and-password-reuse-defenses",
+      "title": "Anti-phishing and password-reuse defenses",
+      "status": "manual",
+      "asset": null,
+      "expected": "Rolled up from its three sub-claims.",
+      "actual": {
+        "claim_status": "manual",
+        "category": "security",
+        "items": {
+          "sub-claim local-brand-clone-detection-flags-lookalike": "manual",
+          "sub-claim vault-off-origin-password-reuse-warnings-catch": "manual",
+          "sub-claim download-risk-badges-inspect-downloaded": "manual"
+        }
+      },
+      "metrics": {
+        "items": 3,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 3
+      },
+      "evidence": [
+        "quote: Anti-phishing and password-reuse defenses",
+        "notes: releases/1.0.12/NOTES.md line 9",
+        "[manual] sub-claim local-brand-clone-detection-flags-lookalike: manual",
+        "[manual] sub-claim vault-off-origin-password-reuse-warnings-catch: manual",
+        "[manual] sub-claim download-risk-badges-inspect-downloaded: manual"
+      ],
+      "notes": "manual: see steps (steps: claims/registry.yaml, slug anti-phishing-and-password-reuse-defenses)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.12.local-brand-clone-detection-flags-lookalike",
+      "title": "Local brand-clone detection flags lookalike login pages hosted on abused cloud storage...",
+      "status": "manual",
+      "asset": null,
+      "expected": "A brand-styled login fixture served under a shared-hosting-style hostname is flagged; the same fixture on the brand's own lookalike-free test host is not.",
+      "actual": {
+        "claim_status": "manual",
+        "category": "security",
+        "items": {}
+      },
+      "metrics": {
+        "items": 0,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: Local brand-clone detection flags lookalike login pages hosted on abused cloud storage or shared hosting domains.",
+        "notes: releases/1.0.12/NOTES.md line 10"
+      ],
+      "notes": "manual: Flag on the shared-hosting host; no flag on the other; no network lookup in the capture. (steps: claims/registry.yaml, slug local-brand-clone-detection-flags-lookalike)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.12.vault-off-origin-password-reuse-warnings-catch",
+      "title": "Vault off-origin password-reuse warnings catch attempts to enter saved corporate or...",
+      "status": "manual",
+      "asset": null,
+      "expected": "Typing a Vault-saved fake password on a different origin warns before submit, and the capture shows no request carrying the password or its hash.",
+      "actual": {
+        "claim_status": "manual",
+        "category": "security",
+        "items": {}
+      },
+      "metrics": {
+        "items": 0,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: Vault off-origin password-reuse warnings catch attempts to enter saved corporate or personal passwords on untrusted domains using on-device comparisons.",
+        "notes: releases/1.0.12/NOTES.md line 11"
+      ],
+      "notes": "manual: Warning appears; no outbound request during typing. (steps: claims/registry.yaml, slug vault-off-origin-password-reuse-warnings-catch)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.12.download-risk-badges-inspect-downloaded",
+      "title": "Download risk badges inspect downloaded filenames for deceptive double extensions,...",
+      "status": "manual",
+      "asset": null,
+      "expected": "Of 4 risky fixtures and 2 benign ones, all risky files get a badge and neither benign file does.",
+      "actual": {
+        "claim_status": "manual",
+        "category": "security",
+        "items": {}
+      },
+      "metrics": {
+        "items": 0,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: Download risk badges inspect downloaded filenames for deceptive double extensions, bidirectional text spoofing, high-risk executables",
+        "notes: releases/1.0.12/NOTES.md line 12"
+      ],
+      "notes": "manual: 4 of 4 risky badged, 0 of 2 benign badged. (steps: claims/registry.yaml, slug download-risk-badges-inspect-downloaded)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.12.clickfix-malicious-paste-shield-and-shape-aware-pasteblock",
+      "title": "ClickFix malicious-paste shield and shape-aware PasteBlock",
+      "status": "manual",
+      "asset": null,
+      "expected": "10 of 10 ClickFix-shaped one-liners warn, at most 1 of 5 benign commands warns, private key files are never echoed, and .env values are redacted.",
+      "actual": {
+        "claim_status": "manual",
+        "category": "security",
+        "items": {}
+      },
+      "metrics": {
+        "items": 0,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: triggers an immediate local warning with redacted previews instead of encouraging unsafe execution",
+        "notes: releases/1.0.12/NOTES.md line 13"
+      ],
+      "notes": "manual: Counts as stated; no key material shown; .env values masked in the preview. (steps: claims/registry.yaml, slug clickfix-malicious-paste-shield-and-shape-aware-pasteblock)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.12.hard-air-gap-switch-and-verifiable-local-egress-ledger",
+      "title": "Hard Air-Gap switch and verifiable Local Egress Ledger",
+      "status": "skip",
+      "asset": null,
+      "expected": "With Hard Air-Gap on, a 10-minute scripted session (idle, Launcher search, 5 browser navigations) shows 0 DNS queries and 0 outbound TCP SYN or UDP packets from Boltex processes to non-loopback addresses, and every attempt appears in the ledger as blocked. With it off, every destination seen in the capture appears in the ledger as permitted (within 5 s). The JSON export parses and contains none of the corpus's fake secrets or the test user's name, email or hostname.",
+      "actual": {
+        "claim_status": "untested-yet",
+        "category": "privacy/egress",
+        "items": {
+          "masking.airgap.*": "notrun",
+          "masking.ledger.*": "notrun"
+        }
+      },
+      "metrics": {
+        "items": 2,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 2,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: blocks outbound network traffic before DNS resolution, and review a local, zero-PII Egress Ledger (with SIEM-ready JSON export)",
+        "notes: releases/1.0.12/NOTES.md line 14",
+        "[notrun] masking.airgap.*: check not run yet",
+        "[notrun] masking.ledger.*: check not run yet"
+      ],
+      "notes": "check not run yet: masking.airgap.*, masking.ledger.*",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.12.os-concealed-clipboard-protection",
+      "title": "OS concealed clipboard protection",
+      "status": "skip",
+      "asset": null,
+      "expected": "After copying a fake secret from Boltex: on macOS the pasteboard carries org.nspasteboard.ConcealedType and org.nspasteboard.TransientType; on Windows the clipboard carries ExcludeClipboardContentFromMonitorProcessing, CanIncludeInClipboardHistory=0 and CanUploadToCloudClipboard=0; and the clipboard is empty after the documented TTL.",
+      "actual": {
+        "claim_status": "untested-yet",
+        "category": "privacy/egress",
+        "items": {
+          "matrix.clipboard.concealed": "notrun"
+        }
+      },
+      "metrics": {
+        "items": 1,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 1,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: attach macOS and Windows clipboard concealment and exclude-from-history flags",
+        "notes: releases/1.0.12/NOTES.md line 15",
+        "[notrun] matrix.clipboard.concealed: check not run yet"
+      ],
+      "notes": "check not run yet: matrix.clipboard.concealed; manual steps in claims/registry.yaml",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.12.stricter-browser-agent-and-packaging-safeguards",
+      "title": "Stricter browser-agent and packaging safeguards",
+      "status": "warn",
+      "asset": null,
+      "expected": "The shipped app and its Safari extension are intact and signed (precondition, automated); a tampered copy is refused (manual, private).",
+      "actual": {
+        "claim_status": "partly",
+        "category": "security",
+        "items": {
+          "integrity.codesign.darwin-*": "pass"
+        }
+      },
+      "metrics": {
+        "items": 1,
+        "items_pass": 1,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: Safari extension signing verification are tightened to fail closed if anything looks tampered with or incomplete",
+        "notes: releases/1.0.12/NOTES.md line 16",
+        "[pass] integrity.codesign.darwin-*: 5 passed",
+        "    integrity.codesign.darwin-aarch64.app [darwin-aarch64] pass (results/1.0.12/integrity.darwin-aarch64.json)",
+        "    integrity.codesign.darwin-aarch64.binaries [darwin-aarch64] pass (results/1.0.12/integrity.darwin-aarch64.json)",
+        "    integrity.codesign.darwin-aarch64.entitlements [darwin-aarch64] pass (results/1.0.12/integrity.darwin-aarch64.json)",
+        "    integrity.codesign.darwin-aarch64.pkg [darwin-aarch64] pass (results/1.0.12/integrity.darwin-aarch64.json)",
+        "    integrity.codesign.darwin-aarch64.updater-bundle [darwin-aarch64] pass (results/1.0.12/integrity.darwin-aarch64.json)"
+      ],
+      "notes": "all automated checks passed; manual part pending; not testable black-box: \"Internal browser guard checks\" are internal.",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.12.unified-boltex-apps-gallery-with-one-click-signed-pack",
+      "title": "Unified Boltex Apps gallery with one-click signed pack install",
+      "status": "manual",
+      "asset": null,
+      "expected": "Settings > Boltex Apps has the three tabs; Boltex packs lists 20 packs each with a status; the Stripe pack installs as =stripe-billing next to the built-in Stripe admin chip.",
+      "actual": {
+        "claim_status": "manual",
+        "category": "other",
+        "items": {}
+      },
+      "metrics": {
+        "items": 0,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: 20 curated, signature-verified packs with inline per-row status",
+        "notes: releases/1.0.12/NOTES.md line 19"
+      ],
+      "notes": "manual: 3 tabs; 20 rows with status; both =stripe-billing and the built-in chip present. (steps: claims/registry.yaml, slug unified-boltex-apps-gallery-with-one-click-signed-pack)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.12.safer-whisper-open-in-boltex-handoff",
+      "title": "Safer Whisper `Open in Boltex` handoff",
+      "status": "manual",
+      "asset": null,
+      "expected": "Open in Boltex hands off the exact clipboard text; sensitive items go to PasteBlock; a changed clipboard shows a clear message.",
+      "actual": {
+        "claim_status": "manual",
+        "category": "UI/visual",
+        "items": {}
+      },
+      "metrics": {
+        "items": 0,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: hands off the exact matching clipboard content",
+        "notes: releases/1.0.12/NOTES.md line 20"
+      ],
+      "notes": "manual: Exact text each time; trace and JSON open on /ai; the secret goes to PasteBlock; the changed-clipboard case shows feedback, not a card subtitle. (steps: claims/registry.yaml, slug safer-whisper-open-in-boltex-handoff)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.12.universal-bulk-select-across-files-clips-notes-and-chats",
+      "title": "Universal bulk select across `/files`, `/clips`, `/notes`, and `/chats`",
+      "status": "manual",
+      "asset": null,
+      "expected": "In each of the four lists, Cmd/Ctrl+A selects all only with an empty search box or list focus, Space toggles, Esc clears, and the docked actions appear.",
+      "actual": {
+        "claim_status": "manual",
+        "category": "accessibility",
+        "items": {}
+      },
+      "metrics": {
+        "items": 0,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: press `Cmd+A` / `Ctrl+A` (only when the search box is empty or focus is inside the list, never hijacking text selection)",
+        "notes: releases/1.0.12/NOTES.md line 21"
+      ],
+      "notes": "manual: 4 of 4 lists behave as stated. (steps: claims/registry.yaml, slug universal-bulk-select-across-files-clips-notes-and-chats)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.12.files-rename-button-and-drag-out-onto-boltex",
+      "title": "`/files` Rename button and drag-out onto Boltex",
+      "status": "manual",
+      "asset": null,
+      "expected": "Local items in /files show Rename in the preview footer, and dragging selected files onto Boltex opens the Drop flow.",
+      "actual": {
+        "claim_status": "manual",
+        "category": "UI/visual",
+        "items": {}
+      },
+      "metrics": {
+        "items": 0,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: a visible **Rename** button in the preview footer",
+        "notes: releases/1.0.12/NOTES.md line 22"
+      ],
+      "notes": "manual: Rename works; Drop flow opens with both files; clear errors for the edge cases. (steps: claims/registry.yaml, slug files-rename-button-and-drag-out-onto-boltex)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.12.instant-offline-ready-extension-new-tab",
+      "title": "Instant offline-ready Extension New Tab",
+      "status": "warn",
+      "asset": null,
+      "expected": "With the shipped extension loaded and the network offline, over 5 new tabs the median time from navigation start to first contentful paint is at most 200 ms and the p95 at most 1,000 ms, with no failed network request; statically the New Tab page and its scripts are packaged and the CSP allows only packaged scripts; Firefox users are offered the new package.",
+      "actual": {
+        "claim_status": "partly",
+        "category": "extension",
+        "items": {
+          "extension.newtab.*": "warn",
+          "static.extension-newtab-packaged": "pass",
+          "static.firefox-update-channel": "pass"
+        }
+      },
+      "metrics": {
+        "items": 3,
+        "items_pass": 2,
+        "items_fail": 0,
+        "items_warn": 1,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: opening a new tab paints a matched backdrop immediately on frame 1 while verifying session state in parallel",
+        "notes: releases/1.0.12/NOTES.md line 23",
+        "[warn] extension.newtab.*: 2 warning(s)",
+        "    extension.newtab.chrome [chrome] pass: [unpaired] Each run: fresh profile in headless (new headless, channel=chromium), 1 s after the service worker registers, open chrome://newtab (cold), then a sec (private/results/1.0.12/extension.chrome.json)",
+        "    extension.newtab.offline.chrome [chrome] pass: [unpaired] Each run: fresh profile in headless (new headless, channel=chromium), 1 s after the service worker registers, open chrome://newtab (cold), then a sec (private/results/1.0.12/extension.chrome.json)",
+        "    extension.newtab.vs-previous.chrome [chrome] warn: [unpaired] slower than the previous release: newtab_text_opaque_ms_median 481 -> 1618; missing in the previous release, present now: newtab_fcp_ms_median. Compa (private/results/1.0.12/extension.chrome.json)",
+        "    extension.newtab.firefox [firefox] pass: [unpaired] Each run: fresh profile, add-on installed, 1 s wait, open a new tab with the browser's own command, read the page 6 s later. Times are from the new t (results/1.0.12/extension.firefox.json)",
+        "    extension.newtab.offline.firefox [firefox] pass: [unpaired] Each run: fresh profile, add-on installed, 1 s wait, open a new tab with the browser's own command, read the page 6 s later. Times are from the new t (results/1.0.12/extension.firefox.json)",
+        "    extension.newtab.vs-previous.firefox [firefox] warn: [unpaired] slower than the previous release: newtab_fcp_ms_median 129 -> 1573. Compare with what each new tab shows (on_screen): the pages differ, so a later fi (results/1.0.12/extension.firefox.json)",
+        "[pass] static.extension-newtab-packaged: pass: New Tab is packaged and scripts are local-only",
+        "    static.extension-newtab-packaged: bolt-chrome-1.0.95.zip: newtab override 'newtab.html' is in the package; extension_pages \"script-src 'self' 'wasm-unsafe-eval'\"",
+        "    static.extension-newtab-packaged: bolt-chrome-1.0.95.zip vs bolt-chrome-1.0.91.zip: New Tab files changed: ['newtab-theme.js 138 -> 12537 bytes', 'newtab.html 4088 -> 11330 bytes', 'newtab.js 9416 -> 26148 bytes']",
+        "    static.extension-newtab-packaged: bolt-firefox-1.0.95.xpi: newtab override 'newtab.html' is in the package; extension_pages \"script-src 'self' 'wasm-unsafe-eval'\"",
+        "    static.extension-newtab-packaged: bolt-firefox-1.0.95.xpi vs bolt-firefox-1.0.91.xpi: New Tab files changed: ['newtab-theme.js 138 -> 12537 bytes', 'newtab.html 4088 -> 11330 bytes', 'newtab.js 9416 -> 26148 bytes']",
+        "[pass] static.firefox-update-channel: pass: Firefox update channel and download link serve the shipped version",
+        "    static.firefox-update-channel: bolt-firefox-updates.json offers ['1.0.12', '1.0.13', '1.0.15', '1.0.16', '1.0.95']; newest 1.0.95; shipped 1.0.95",
+        "    static.firefox-update-channel: update_hash for 1.0.95 matches GitHub's digest of bolt-firefox-1.0.95.xpi",
+        "    static.firefox-update-channel: bolt-firefox.xpi (1051886 bytes) is the same file as bolt-firefox-1.0.95.xpi (1051886 bytes)"
+      ],
+      "notes": "some checks passed or warned; others not run yet or not conclusive (open: extension.newtab.*)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.12.shared-calm-and-zen-studio-in-the-extension-new-tab",
+      "title": "Shared Calm and Zen Studio in the Extension New Tab",
+      "status": "manual",
+      "asset": null,
+      "expected": "The extension New Tab has the Calm | Zen | Settings pill and Customize Studio; changing a backdrop there does not change the built-in browser; Privacy Mode redacts personal items.",
+      "actual": {
+        "claim_status": "manual",
+        "category": "extension",
+        "items": {}
+      },
+      "metrics": {
+        "items": 0,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: Extension preferences stay independent from the built-in Boltex Browser and redact personal items whenever Privacy Mode is active.",
+        "notes: releases/1.0.12/NOTES.md line 24"
+      ],
+      "notes": "manual: All three hold. (steps: claims/registry.yaml, slug shared-calm-and-zen-studio-in-the-extension-new-tab)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.12.full-width-responsive-send-to-switcher-rail",
+      "title": "Full-width, responsive `Send to` switcher rail",
+      "status": "manual",
+      "asset": null,
+      "expected": "At full width no Send to item is truncated; below the narrow breakpoint the rail scrolls horizontally.",
+      "actual": {
+        "claim_status": "manual",
+        "category": "UI/visual",
+        "items": {}
+      },
+      "metrics": {
+        "items": 0,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: removes cramped truncation when horizontal space is available",
+        "notes: releases/1.0.12/NOTES.md line 25"
+      ],
+      "notes": "manual: No ellipsis at 1920 and 1280 px; smooth horizontal scroll at 800 px; rail quiet at rest. (steps: claims/registry.yaml, slug full-width-responsive-send-to-switcher-rail)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.12.quick-google-search-and-zero-jitter-launcher-stability",
+      "title": "Quick Google search and zero-jitter Launcher stability",
+      "status": "manual",
+      "asset": null,
+      "expected": "Cmd/Ctrl+G sends the query to Google; a query containing a fake secret is stopped by DLP first; typing does not reorder matching rows.",
+      "actual": {
+        "claim_status": "manual",
+        "category": "UI/visual",
+        "items": {}
+      },
+      "metrics": {
+        "items": 0,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: send the typed query straight to Google search through the same DLP screening flow",
+        "notes: releases/1.0.12/NOTES.md line 26"
+      ],
+      "notes": "manual: Search opens; DLP prompt for the secret; no row jumps; truncation at the stated byte limit. (steps: claims/registry.yaml, slug quick-google-search-and-zero-jitter-launcher-stability)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.12.compact-resizable-browser-library-panel-and-smart-responsive",
+      "title": "Compact, resizable Browser Library panel and smart responsive tab actions",
+      "status": "manual",
+      "asset": null,
+      "expected": "The Library panel resizes by drag, its sections scroll correctly, tab actions collapse progressively, and the Welcome Not now button meets 4.5:1 contrast.",
+      "actual": {
+        "claim_status": "manual",
+        "category": "UI/visual",
+        "items": {}
+      },
+      "metrics": {
+        "items": 0,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: share a vertically efficient, drag-to-resize panel with compact controls and Privacy Mode redaction",
+        "notes: releases/1.0.12/NOTES.md line 29"
+      ],
+      "notes": "manual: All hold; contrast at least 4.5:1. (steps: claims/registry.yaml, slug compact-resizable-browser-library-panel-and-smart-responsive)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.12.fewer-false-positive-alerts-on-non-ai-websites",
+      "title": "Fewer false-positive alerts on non-AI websites",
+      "status": "warn",
+      "asset": null,
+      "expected": "On ordinary (non-AI) pages that make background requests carrying benign data, the masking suite records 0 sensitive-data banners, while typing or pasting a high-confidence fake secret on the same pages still raises one.",
+      "actual": {
+        "claim_status": "partly",
+        "category": "privacy/egress",
+        "items": {
+          "masking.fpr": "pass"
+        }
+      },
+      "metrics": {
+        "items": 1,
+        "items_pass": 1,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: ordinary-site nudges fire only when you actively type or paste a high-confidence secret",
+        "notes: releases/1.0.12/NOTES.md line 30",
+        "[pass] masking.fpr: 1 passed",
+        "    masking.fpr [extension-chrome-unpaired] pass: fpr counts altered or blocked; fpr_any also counts banners and other interventions. methods=paste; events not marked synthetic; headless=new Chromium headless ( (private/results/1.0.12/masking.extension-chrome-unpaired.json)"
+      ],
+      "notes": "all automated checks passed; rest not testable black-box; not testable black-box: Whether a banner was caused by a background request or by typing is only visible in the UI; the masking suite counts banners, so the split needs a person if fpr is not zero.",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.12.flicker-free-macos-zen-summon-and-lower-background-overhead",
+      "title": "Flicker-free macOS Zen summon and lower background overhead",
+      "status": "skip",
+      "asset": null,
+      "expected": "Manual: in a 60 fps screen capture of 10 Zen summons on macOS, 0 frames show the grey side rim and the window does not overshoot its final position. Automated: idle CPU on darwin-aarch64 at least 10% below 1.0.11 on the same runner type (\"lower background overhead\").",
+      "actual": {
+        "claim_status": "untested-yet",
+        "category": "UI/visual",
+        "items": {
+          "matrix.idle.cpu:idle_cpu_pct_mean": "notrun"
+        }
+      },
+      "metrics": {
+        "items": 1,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 1,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: summoning Zen no longer flashes a grey side rim or bounces",
+        "notes: releases/1.0.12/NOTES.md line 31",
+        "[notrun] matrix.idle.cpu idle_cpu_pct_mean vs 1.0.11: darwin-aarch64=notrun",
+        "    darwin-aarch64: baseline 1.0.11 not measured"
+      ],
+      "notes": "check not run yet: matrix.idle.cpu:idle_cpu_pct_mean; manual steps in claims/registry.yaml",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.12.conflict-free-zero-mouse-keyboard-reachability",
+      "title": "Conflict-free, zero-mouse keyboard reachability",
+      "status": "manual",
+      "asset": null,
+      "expected": "With the mouse unplugged, every control in the listed surfaces can be focused and operated, focus is visible, and Escape returns focus to the opener.",
+      "actual": {
+        "claim_status": "manual",
+        "category": "accessibility",
+        "items": {}
+      },
+      "metrics": {
+        "items": 0,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: so every control can be reached and operated cleanly without a mouse",
+        "notes: releases/1.0.12/NOTES.md line 32"
+      ],
+      "notes": "manual: Every surface 100% reachable, focus always visible, focus restored on every Escape. (steps: claims/registry.yaml, slug conflict-free-zero-mouse-keyboard-reachability)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.12.upgrade-in-place",
+      "title": "Update in place from `1.0.11` on macOS, Windows, and Linux. All local Vault data,...",
+      "status": "warn",
+      "asset": null,
+      "expected": "On each platform: install 1.0.11, seed fixture Vault items and settings, update in place to 1.0.12, and every seeded item and setting reads back identical. Statically, every updater manifest names 1.0.12, points at this release and carries the published .sig.",
+      "actual": {
+        "claim_status": "partly",
+        "category": "upgrade",
+        "items": {
+          "matrix.upgrade.data-survives": "notrun",
+          "static.updater-manifests-current": "pass"
+        }
+      },
+      "metrics": {
+        "items": 2,
+        "items_pass": 1,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 1,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: Update in place from `1.0.11` on macOS, Windows, and Linux. All local Vault data, settings, and connected accounts carry over unchanged.",
+        "notes: releases/1.0.12/NOTES.md line 36",
+        "[notrun] matrix.upgrade.data-survives: check not run yet",
+        "[pass] static.updater-manifests-current: pass: 4 of 4 updater manifests point at this release with matching signatures",
+        "    static.updater-manifests-current: latest-enterprise-darwin-aarch64.json [darwin-aarch64]: version 1.0.12, url -> Bolt-Enterprise-1.0.12-aarch64-apple-darwin.app.tar.gz (in this release), signature equals Bolt-Enterprise-1.0.12-aarch64-apple-darwin.app.tar.gz.sig",
+        "    static.updater-manifests-current: latest-enterprise-darwin-x86_64.json [darwin-x86_64]: version 1.0.12, url -> Bolt-Enterprise-1.0.12-x86_64-apple-darwin.app.tar.gz (in this release), signature equals Bolt-Enterprise-1.0.12-x86_64-apple-darwin.app.tar.gz.sig",
+        "    static.updater-manifests-current: latest-enterprise-linux-x86_64.json [linux-x86_64]: version 1.0.12, url -> Bolt-Enterprise-1.0.12-x86_64-unknown-linux-gnu.AppImage (in this release), signature equals Bolt-Enterprise-1.0.12-x86_64-unknown-linux-gnu.AppImage.sig",
+        "    static.updater-manifests-current: latest-enterprise-windows-x86_64.json [windows-x86_64]: version 1.0.12, url -> Bolt-Enterprise-1.0.12-x86_64-pc-windows-msvc.exe (in this release), signature equals Bolt-Enterprise-1.0.12-x86_64-pc-windows-msvc.exe.sig",
+        "    static.updater-manifests-current: latest-enterprise-windows-x86_64.json [windows-x86_64-nsis]: version 1.0.12, url -> Bolt-Enterprise-1.0.12-x86_64-pc-windows-msvc.exe (in this release), signature equals Bolt-Enterprise-1.0.12-x86_64-pc-windows-msvc.exe.sig",
+        "    static.updater-manifests-current: latest-enterprise-windows-x86_64.json [windows-x86_64-msi]: version 1.0.12, url -> Bolt-Enterprise-1.0.12-x86_64-pc-windows-msvc.msi (in this release), signature equals Bolt-Enterprise-1.0.12-x86_64-pc-windows-msvc.msi.sig"
+      ],
+      "notes": "some checks passed or warned; others not run yet or not conclusive (open: matrix.upgrade.data-survives)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.12.meta.coverage",
+      "title": "Release-note claim coverage",
+      "status": "pass",
+      "asset": null,
+      "expected": "every claim in NOTES.md has a curated registry entry",
+      "actual": {
+        "needs_curation": false,
+        "uncurated": [],
+        "registry_slugs_not_in_notes": [],
+        "by_category": {
+          "UI/visual": {
+            "manual": 5,
+            "untested-yet": 1
+          },
+          "accessibility": {
+            "manual": 2
+          },
+          "extension": {
+            "partly": 1,
+            "manual": 1
+          },
+          "other": {
+            "manual": 1
+          },
+          "privacy/egress": {
+            "untested-yet": 2,
+            "partly": 1
+          },
+          "security": {
+            "manual": 6,
+            "untested-yet": 1,
+            "partly": 1
+          },
+          "upgrade": {
+            "partly": 1
+          }
+        }
+      },
+      "metrics": {
+        "claims": 23,
+        "curated": 23,
+        "with_automated_check": 8,
+        "manual_only": 15,
+        "not_testable_only": 0,
+        "status_verified": 0,
+        "status_failed": 0,
+        "status_partly": 4,
+        "status_untested_yet": 4,
+        "status_manual": 15,
+        "status_not_testable": 0
+      },
+      "evidence": [
+        "claims/auto/1.0.12.json",
+        "claims/registry.yaml"
+      ],
+      "notes": "23 claims curated: 8 with an automated check, 15 manual only, 0 not testable black-box",
+      "sensitive": false,
+      "duration_ms": null
+    }
+  ]
+}

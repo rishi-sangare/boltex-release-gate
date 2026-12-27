@@ -1,0 +1,81 @@
+# Runs every suite against one Boltex release and commits the results.
+# Started by watch.yml for each new release, or by hand.
+name: release-gate
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Boltex version (default: latest recorded)"
+        required: false
+        default: ""
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: release-gate-${{ inputs.version || 'latest' }}
+  cancel-in-progress: false
+jobs:
+  resolve:
+    runs-on: ubuntu-24.04
+    outputs:
+      version: ${{ steps.v.outputs.version }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - id: v
+        run: |
+          v="${{ inputs.version }}"
+          [ -n "$v" ] || v="$(uv run gate latest)"
+          echo "version=$v" >> "$GITHUB_OUTPUT"
+
+  integrity:
+    needs: resolve
+    uses: ./.github/workflows/integrity.yml
+    with:
+      version: ${{ needs.resolve.outputs.version }}
+
+  matrix:
+    needs: resolve
+    uses: ./.github/workflows/matrix.yml
+    with:
+      version: ${{ needs.resolve.outputs.version }}
+
+  extension:
+    needs: resolve
+    uses: ./.github/workflows/extension.yml
+    with:
+      version: ${{ needs.resolve.outputs.version }}
+
+  collect:
+    needs: [resolve, integrity, matrix, extension]
+    if: always() && needs.resolve.result == 'success'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: results-*
+          path: _artifacts
+      - name: Merge result files into results/<version>/
+        run: |
+          v="${{ needs.resolve.outputs.version }}"
+          mkdir -p "results/$v"
+          # Keep sub-folders (extension-screens/) intact.
+          for d in _artifacts/*/results/"$v"; do
+            [ -d "$d" ] && cp -Rv "$d/." "results/$v/"
+          done
+      - name: Evaluate release-note claims
+        run: uv run python -m claims.evaluate --version "${{ needs.resolve.outputs.version }}"
+      - name: Drop anything marked sensitive from public results
+        run: uv run python -m gate.scrub
+      - run: uv run gate validate
+      - name: Commit results
+        run: |
+          git config user.name "boltex-release-gate bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add results
+          git diff --cached --quiet || git commit -m "Results for ${{ needs.resolve.outputs.version }}"
+          git pull --rebase -X theirs  # this run's results win over older copies
+          git push

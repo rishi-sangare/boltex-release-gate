@@ -1,0 +1,446 @@
+{
+  "schema": "boltex-gate/claims-auto@1",
+  "release": "1.0.10",
+  "notes_path": "releases/1.0.10/NOTES.md",
+  "notes_sha256": "6f87c1d23a4ad65a4cdb8587b6e2d43383468791b3b8c7cbc111627de81780c9",
+  "extractor_version": 1,
+  "summary": "Boltex by Sparcle 1.0.10 is a major security, performance, and polish release across macOS, Windows, and Linux. It introduces sovereign offline threat and phishing protection powered by the Boltex Signed Security & Filter Pack (checked 100% locally on your device with zero URL or browsing history egress), dramatically reduces idle RAM, idle CPU, and local database disk usage, trims installer download size, polishes Zen and Quiet View ergonomics, keeps mid-turn AI messages visibly queued, resolves Command Mode layering with the Notes Editor, adds inert Enterprise-only EDR and SIEM posture packs, and closes a comprehensive suite of security and cross-platform packaging fixes.",
+  "sections": [
+    "Sovereign Threat & Phishing Protection (Zero URL Egress)",
+    "Dramatically Lighter on Disk, Memory & Battery",
+    "Faster, Smoother Desktop, Zen & Browser Experience",
+    "AI Chat, Command Mode & Home Node Reliability",
+    "Enterprise EDR & SIEM Readiness (Enterprise Only)",
+    "Security & Cross-Platform Hardening",
+    "Upgrading"
+  ],
+  "claims": [
+    {
+      "slug": "boltex-signed-security-and-filter-pack",
+      "release": "1.0.10",
+      "section": "Sovereign Threat & Phishing Protection (Zero URL Egress)",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Boltex Signed Security & Filter Pack",
+      "text": "Bundled with a curated 35,000-domain phishing, malware, and malvertising snapshot and designed for cryptographically verified runtime updates. Boltex fetches signed static security lists to your device and checks every link locally in memory. Your URLs and browsing history never leave your machine.",
+      "quote": "**Boltex Signed Security & Filter Pack.** Bundled with a curated 35,000-domain phishing, malware, and malvertising snapshot and designed for cryptographically verified runtime updates. Boltex fetches signed static security lists to your device and checks every link locally in memory. Your URLs and browsing history never leave your machine.",
+      "sentences": [
+        "Bundled with a curated 35,000-domain phishing, malware, and malvertising snapshot and designed for cryptographically verified runtime updates.",
+        "Boltex fetches signed static security lists to your device and checks every link locally in memory.",
+        "Your URLs and browsing history never leave your machine."
+      ],
+      "line": 6,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "live-warnings-while-typing-and-before-navigation",
+      "release": "1.0.10",
+      "section": "Sovereign Threat & Phishing Protection (Zero URL Egress)",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Live warnings while typing and before navigation",
+      "text": "Detects look-alike IDN homographs, Punycode spoofs, mixed-script attacks, userinfo `@` authority spoofing, brand deception, typosquats, dangerous executable schemes, raw public IP login links, and risky open redirects across both the Boltex Browser address bar and Launcher. Shows an inline warning banner while typing, blocks navigation with a clear confirmation dialog defaulting to the safe option (with an explicit override if you still wish to continue), and offers a one-click escape to the real site from the in-tab banner.",
+      "quote": "**Live warnings while typing and before navigation.** Detects look-alike IDN homographs, Punycode spoofs, mixed-script attacks, userinfo `@` authority spoofing, brand deception, typosquats, dangerous executable schemes, raw public IP login links, and risky open redirects across both the Boltex Browser address bar and Launcher. Shows an inline warning banner while typing, blocks navigation with a clear confirmation dialog defaulting to the safe option (with an explicit override if you still wish to continue), and offers a one-click escape to the real site from the in-tab banner.",
+      "sentences": [
+        "Detects look-alike IDN homographs, Punycode spoofs, mixed-script attacks, userinfo `@` authority spoofing, brand deception, typosquats, dangerous executable schemes, raw public IP login links, and risky open redirects across both the Boltex Browser address bar and Launcher.",
+        "Shows an inline warning banner while typing, blocks navigation with a clear confirmation dialog defaulting to the safe option (with an explicit override if you still wish to continue), and offers a one-click escape to the real site from the in-tab banner."
+      ],
+      "line": 7,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "clear-homograph-breakdown-in-launcher",
+      "release": "1.0.10",
+      "section": "Sovereign Threat & Phishing Protection (Zero URL Egress)",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Clear homograph breakdown in Launcher",
+      "text": "Fixes preview masking on look-alike detections so you can immediately see the spoofed characters, the actual destination host, and clear actions to open the real site or copy the clean plain URL.",
+      "quote": "**Clear homograph breakdown in Launcher.** Fixes preview masking on look-alike detections so you can immediately see the spoofed characters, the actual destination host, and clear actions to open the real site or copy the clean plain URL.",
+      "sentences": [
+        "Fixes preview masking on look-alike detections so you can immediately see the spoofed characters, the actual destination host, and clear actions to open the real site or copy the clean plain URL."
+      ],
+      "line": 8,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "default-on-controls-in-settings",
+      "release": "1.0.10",
+      "section": "Sovereign Threat & Phishing Protection (Zero URL Egress)",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Default-on controls in Settings",
+      "text": "Adds an **Offline threat & phishing shield** toggle (default on) and a **Boltex Signed Security & Filter Pack** status row with an **Update lists now** button under Desktop App > Boltex browser > Ad & tracker blocker. Air-gapped deployments automatically skip background refreshes and continue protecting locally.",
+      "quote": "**Default-on controls in Settings.** Adds an **Offline threat & phishing shield** toggle (default on) and a **Boltex Signed Security & Filter Pack** status row with an **Update lists now** button under Desktop App > Boltex browser > Ad & tracker blocker. Air-gapped deployments automatically skip background refreshes and continue protecting locally.",
+      "sentences": [
+        "Adds an **Offline threat & phishing shield** toggle (default on) and a **Boltex Signed Security & Filter Pack** status row with an **Update lists now** button under Desktop App > Boltex browser > Ad & tracker blocker.",
+        "Air-gapped deployments automatically skip background refreshes and continue protecting locally."
+      ],
+      "line": 9,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "major-local-database-disk-savings",
+      "release": "1.0.10",
+      "section": "Dramatically Lighter on Disk, Memory & Battery",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Major local database disk savings",
+      "text": "Drops a redundant background index, bounds per-session growth caps, and adds safe automatic bloat reclamation for desktop storage to prevent runaway disk growth over long-running usage.",
+      "quote": "**Major local database disk savings.** Drops a redundant background index, bounds per-session growth caps, and adds safe automatic bloat reclamation for desktop storage to prevent runaway disk growth over long-running usage.",
+      "sentences": [
+        "Drops a redundant background index, bounds per-session growth caps, and adds safe automatic bloat reclamation for desktop storage to prevent runaway disk growth over long-running usage."
+      ],
+      "line": 13,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "lower-idle-memory-and-zero-background-leaks",
+      "release": "1.0.10",
+      "section": "Dramatically Lighter on Disk, Memory & Battery",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Lower idle memory and zero background leaks",
+      "text": "Defers heavy vision and text search models until first use, unloads them automatically after 2 minutes of idle time, removes eager boot warmup, and fixes macOS background object autorelease draining.",
+      "quote": "**Lower idle memory and zero background leaks.** Defers heavy vision and text search models until first use, unloads them automatically after 2 minutes of idle time, removes eager boot warmup, and fixes macOS background object autorelease draining.",
+      "sentences": [
+        "Defers heavy vision and text search models until first use, unloads them automatically after 2 minutes of idle time, removes eager boot warmup, and fixes macOS background object autorelease draining."
+      ],
+      "line": 14,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "lower-idle-cpu",
+      "release": "1.0.10",
+      "section": "Dramatically Lighter on Disk, Memory & Battery",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Lower idle CPU",
+      "text": "Buckets non-urgent relative timestamps to a 60-second cadence instead of repainting every second and skips redundant JSON serialization during idle heartbeats.",
+      "quote": "**Lower idle CPU.** Buckets non-urgent relative timestamps to a 60-second cadence instead of repainting every second and skips redundant JSON serialization during idle heartbeats.",
+      "sentences": [
+        "Buckets non-urgent relative timestamps to a 60-second cadence instead of repainting every second and skips redundant JSON serialization during idle heartbeats."
+      ],
+      "line": 15,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "quieter-cleaner-logs",
+      "release": "1.0.10",
+      "section": "Dramatically Lighter on Disk, Memory & Battery",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Quieter, cleaner logs",
+      "text": "Downgrades routine per-frame debug messages and strips sensitive payload fields from structured diagnostics.",
+      "quote": "**Quieter, cleaner logs.** Downgrades routine per-frame debug messages and strips sensitive payload fields from structured diagnostics.",
+      "sentences": [
+        "Downgrades routine per-frame debug messages and strips sensitive payload fields from structured diagnostics."
+      ],
+      "line": 16,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "smaller-macos-downloads-and-leaner-release-builds",
+      "release": "1.0.10",
+      "section": "Dramatically Lighter on Disk, Memory & Battery",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Smaller macOS downloads and leaner release builds",
+      "text": "Moves macOS installers to native Apple LZMA compression and removes unused runtime weight from default Apple Silicon builds while optimizing compression for bundled web assets.",
+      "quote": "**Smaller macOS downloads and leaner release builds.** Moves macOS installers to native Apple LZMA compression and removes unused runtime weight from default Apple Silicon builds while optimizing compression for bundled web assets.",
+      "sentences": [
+        "Moves macOS installers to native Apple LZMA compression and removes unused runtime weight from default Apple Silicon builds while optimizing compression for bundled web assets."
+      ],
+      "line": 17,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "60fps-zen-and-mode-transitions",
+      "release": "1.0.10",
+      "section": "Faster, Smoother Desktop, Zen & Browser Experience",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "60fps Zen and mode transitions",
+      "text": "Eliminates geometry jitter when switching between Zen and Full modes, scopes GPU compositor hints cleanly to active transitions, and polishes the concentric rounded Zen framed rim with dark-backdrop contrast on pinned notes strips.",
+      "quote": "**60fps Zen and mode transitions.** Eliminates geometry jitter when switching between Zen and Full modes, scopes GPU compositor hints cleanly to active transitions, and polishes the concentric rounded Zen framed rim with dark-backdrop contrast on pinned notes strips.",
+      "sentences": [
+        "Eliminates geometry jitter when switching between Zen and Full modes, scopes GPU compositor hints cleanly to active transitions, and polishes the concentric rounded Zen framed rim with dark-backdrop contrast on pinned notes strips."
+      ],
+      "line": 21,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "refined-quiet-view-and-center-search-bar",
+      "release": "1.0.10",
+      "section": "Faster, Smoother Desktop, Zen & Browser Experience",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Refined Quiet View and Center Search Bar",
+      "text": "Adds a taller, bolder center search bar above the Zen Tab, centers Zen vertically across transitions, replaces static weather clutter with shared Quiet View toggles for clock, quick actions, and local answers, and adds helpful hover tooltips plus consistent Enter and Tab behavior on launcher queries.",
+      "quote": "**Refined Quiet View and Center Search Bar.** Adds a taller, bolder center search bar above the Zen Tab, centers Zen vertically across transitions, replaces static weather clutter with shared Quiet View toggles for clock, quick actions, and local answers, and adds helpful hover tooltips plus consistent Enter and Tab behavior on launcher queries.",
+      "sentences": [
+        "Adds a taller, bolder center search bar above the Zen Tab, centers Zen vertically across transitions, replaces static weather clutter with shared Quiet View toggles for clock, quick actions, and local answers, and adds helpful hover tooltips plus consistent Enter and Tab behavior on launcher queries."
+      ],
+      "line": 22,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "inline-tab-folders-with-zero-shift",
+      "release": "1.0.10",
+      "section": "Faster, Smoother Desktop, Zen & Browser Experience",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Inline tab folders with zero shift",
+      "text": "Groups related tabs inside compact borderless-when-inactive folder capsules with subtle active top accents, inset focus outlines, and zero horizontal shift on adjacent tab titles when switching tabs. Standalone and Personal tabs remain unchanged.",
+      "quote": "**Inline tab folders with zero shift.** Groups related tabs inside compact borderless-when-inactive folder capsules with subtle active top accents, inset focus outlines, and zero horizontal shift on adjacent tab titles when switching tabs. Standalone and Personal tabs remain unchanged.",
+      "sentences": [
+        "Groups related tabs inside compact borderless-when-inactive folder capsules with subtle active top accents, inset focus outlines, and zero horizontal shift on adjacent tab titles when switching tabs.",
+        "Standalone and Personal tabs remain unchanged."
+      ],
+      "line": 23,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "responsive-toolbar-labels-and-unique-profile-colors",
+      "release": "1.0.10",
+      "section": "Faster, Smoother Desktop, Zen & Browser Experience",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Responsive toolbar labels and unique profile colors",
+      "text": "Adds an intermediate icon-plus-label toolbar stage on standard laptop widths, compacts the shields pill to icon plus count (full breakdown on hover), converts bookmarks bar density controls into an icon-only segmented pill, and fixes profile/container color resolution so Work, Staging, and custom profiles each wear a distinct top accent bar.",
+      "quote": "**Responsive toolbar labels and unique profile colors.** Adds an intermediate icon-plus-label toolbar stage on standard laptop widths, compacts the shields pill to icon plus count (full breakdown on hover), converts bookmarks bar density controls into an icon-only segmented pill, and fixes profile/container color resolution so Work, Staging, and custom profiles each wear a distinct top accent bar.",
+      "sentences": [
+        "Adds an intermediate icon-plus-label toolbar stage on standard laptop widths, compacts the shields pill to icon plus count (full breakdown on hover), converts bookmarks bar density controls into an icon-only segmented pill, and fixes profile/container color resolution so Work, Staging, and custom profiles each wear a distinct top accent bar."
+      ],
+      "line": 24,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "always-wide-address-bar",
+      "release": "1.0.10",
+      "section": "Faster, Smoother Desktop, Zen & Browser Experience",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Always-wide address bar",
+      "text": "Keeps the address bar spacious while right-side browser actions gracefully step down to compact icons at narrower widths.",
+      "quote": "**Always-wide address bar.** Keeps the address bar spacious while right-side browser actions gracefully step down to compact icons at narrower widths.",
+      "sentences": [
+        "Keeps the address bar spacious while right-side browser actions gracefully step down to compact icons at narrower widths."
+      ],
+      "line": 25,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "page-zoom-vs-app-zoom",
+      "release": "1.0.10",
+      "section": "Faster, Smoother Desktop, Zen & Browser Experience",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Page zoom vs. app zoom",
+      "text": "Pressing `Cmd`/`Ctrl` `+`, `-`, or `0` while viewing a webpage in Boltex Browser now zooms only the active page (tracked per tab) instead of resizing the Boltex app frame, while zooming outside a webpage continues to scale Boltex.",
+      "quote": "**Page zoom vs. app zoom.** Pressing `Cmd`/`Ctrl` `+`, `-`, or `0` while viewing a webpage in Boltex Browser now zooms only the active page (tracked per tab) instead of resizing the Boltex app frame, while zooming outside a webpage continues to scale Boltex.",
+      "sentences": [
+        "Pressing `Cmd`/`Ctrl` `+`, `-`, or `0` while viewing a webpage in Boltex Browser now zooms only the active page (tracked per tab) instead of resizing the Boltex app frame, while zooming outside a webpage continues to scale Boltex."
+      ],
+      "line": 26,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "one-click-ethical-browser-switch-and-address-bar-history",
+      "release": "1.0.10",
+      "section": "Faster, Smoother Desktop, Zen & Browser Experience",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "One-click ethical browser switch and address bar history",
+      "text": "Wires imported browser history directly into Boltex's address bar autocomplete and upgrades the Switch Wizard so bookmarks, history, and paired browser open tabs can be brought over in one click with checkboxes. Open tabs are saved cleanly as metadata (a dated bookmark folder plus address bar search entries) without opening live tabs or touching cookies, sessions, or browser password databases.",
+      "quote": "**One-click ethical browser switch and address bar history.** Wires imported browser history directly into Boltex's address bar autocomplete and upgrades the Switch Wizard so bookmarks, history, and paired browser open tabs can be brought over in one click with checkboxes. Open tabs are saved cleanly as metadata (a dated bookmark folder plus address bar search entries) without opening live tabs or touching cookies, sessions, or browser password databases.",
+      "sentences": [
+        "Wires imported browser history directly into Boltex's address bar autocomplete and upgrades the Switch Wizard so bookmarks, history, and paired browser open tabs can be brought over in one click with checkboxes.",
+        "Open tabs are saved cleanly as metadata (a dated bookmark folder plus address bar search entries) without opening live tabs or touching cookies, sessions, or browser password databases."
+      ],
+      "line": 27,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "visible-mid-turn-message-queueing",
+      "release": "1.0.10",
+      "section": "AI Chat, Command Mode & Home Node Reliability",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Visible mid-turn message queueing",
+      "text": "Sending a message while an agent is busy now queues visibly in the thread with options to wait for automatic turn handoff or cancel and dispatch immediately, preserving sticky agent mode and preventing duplicate user bubbles on reload or session-delete leaks.",
+      "quote": "**Visible mid-turn message queueing.** Sending a message while an agent is busy now queues visibly in the thread with options to wait for automatic turn handoff or cancel and dispatch immediately, preserving sticky agent mode and preventing duplicate user bubbles on reload or session-delete leaks.",
+      "sentences": [
+        "Sending a message while an agent is busy now queues visibly in the thread with options to wait for automatic turn handoff or cancel and dispatch immediately, preserving sticky agent mode and preventing duplicate user bubbles on reload or session-delete leaks."
+      ],
+      "line": 31,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "command-mode-and-notes-editor-fixes",
+      "release": "1.0.10",
+      "section": "AI Chat, Command Mode & Home Node Reliability",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Command Mode and Notes Editor fixes",
+      "text": "Raises Command Mode outlines and hint badges above the Notes Editor overlay, keeps the click-to-exit Off pill visible during Find and Go-To, and cleanly handles modal dialogs so top-layer controls never turn inert.",
+      "quote": "**Command Mode and Notes Editor fixes.** Raises Command Mode outlines and hint badges above the Notes Editor overlay, keeps the click-to-exit Off pill visible during Find and Go-To, and cleanly handles modal dialogs so top-layer controls never turn inert.",
+      "sentences": [
+        "Raises Command Mode outlines and hint badges above the Notes Editor overlay, keeps the click-to-exit Off pill visible during Find and Go-To, and cleanly handles modal dialogs so top-layer controls never turn inert."
+      ],
+      "line": 32,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "always-on-home-node-and-remote-server-resilience",
+      "release": "1.0.10",
+      "section": "AI Chat, Command Mode & Home Node Reliability",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Always-On Home Node and remote server resilience",
+      "text": "Persists Home Node configuration under strict device-only locking before mutating runtime state, isolates watcher loop generations so overlapping restarts never drop active sleep assertions, improves Linux systemd idle-inhibit teardown to stop orphan child processes, treats SSO auth challenges on remote health probes as reachable, and adds automatic background reconnection retries on transient startup failures.",
+      "quote": "**Always-On Home Node and remote server resilience.** Persists Home Node configuration under strict device-only locking before mutating runtime state, isolates watcher loop generations so overlapping restarts never drop active sleep assertions, improves Linux systemd idle-inhibit teardown to stop orphan child processes, treats SSO auth challenges on remote health probes as reachable, and adds automatic background reconnection retries on transient startup failures.",
+      "sentences": [
+        "Persists Home Node configuration under strict device-only locking before mutating runtime state, isolates watcher loop generations so overlapping restarts never drop active sleep assertions, improves Linux systemd idle-inhibit teardown to stop orphan child processes, treats SSO auth challenges on remote health probes as reachable, and adds automatic background reconnection retries on transient startup failures."
+      ],
+      "line": 33,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "strictly-enterprise-only-posture-integrations",
+      "release": "1.0.10",
+      "section": "Enterprise EDR & SIEM Readiness (Enterprise Only)",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Strictly Enterprise-only posture integrations",
+      "text": "Ships read-only trust pack builders for CrowdStrike, SentinelOne, Microsoft Defender, Santa, and Apple Endpoint Security, offline Santa attestation verification, and zero-PII OCSF v1.3.0 posture event builders. Unmanaged and free desktop installations remain a pure inert no-op with zero network or traffic impact.",
+      "quote": "**Strictly Enterprise-only posture integrations.** Ships read-only trust pack builders for CrowdStrike, SentinelOne, Microsoft Defender, Santa, and Apple Endpoint Security, offline Santa attestation verification, and zero-PII OCSF v1.3.0 posture event builders. Unmanaged and free desktop installations remain a pure inert no-op with zero network or traffic impact.",
+      "sentences": [
+        "Ships read-only trust pack builders for CrowdStrike, SentinelOne, Microsoft Defender, Santa, and Apple Endpoint Security, offline Santa attestation verification, and zero-PII OCSF v1.3.0 posture event builders.",
+        "Unmanaged and free desktop installations remain a pure inert no-op with zero network or traffic impact."
+      ],
+      "line": 37,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "policy-redirect-and-local-link-hardening",
+      "release": "1.0.10",
+      "section": "Security & Cross-Platform Hardening",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Policy, redirect, and local-link hardening",
+      "text": "Refuses narrowing or header edits on non-floor Cedar forbid rules, checks percent-decoded URL components on cross-origin redirect secret checks, loops percent-decoding to fixpoint when validating local deep links, rejects duplicate forwarded mutual TLS verification headers, and fixes a UTF-8 char-boundary edge case in SMS verification code matching.",
+      "quote": "**Policy, redirect, and local-link hardening.** Refuses narrowing or header edits on non-floor Cedar forbid rules, checks percent-decoded URL components on cross-origin redirect secret checks, loops percent-decoding to fixpoint when validating local deep links, rejects duplicate forwarded mutual TLS verification headers, and fixes a UTF-8 char-boundary edge case in SMS verification code matching.",
+      "sentences": [
+        "Refuses narrowing or header edits on non-floor Cedar forbid rules, checks percent-decoded URL components on cross-origin redirect secret checks, loops percent-decoding to fixpoint when validating local deep links, rejects duplicate forwarded mutual TLS verification headers, and fixes a UTF-8 char-boundary edge case in SMS verification code matching."
+      ],
+      "line": 41,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "packaging-and-release-guard-fixes",
+      "release": "1.0.10",
+      "section": "Security & Cross-Platform Hardening",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Packaging and release-guard fixes",
+      "text": "Fixes macOS bash 3.2 unbound array expansions and top-level scope issues in DMG packaging and notarization finalization scripts, and includes the release profile inside strict background service validation.",
+      "quote": "**Packaging and release-guard fixes.** Fixes macOS bash 3.2 unbound array expansions and top-level scope issues in DMG packaging and notarization finalization scripts, and includes the release profile inside strict background service validation.",
+      "sentences": [
+        "Fixes macOS bash 3.2 unbound array expansions and top-level scope issues in DMG packaging and notarization finalization scripts, and includes the release profile inside strict background service validation."
+      ],
+      "line": 42,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "additional-security-hardening",
+      "release": "1.0.10",
+      "section": "Security & Cross-Platform Hardening",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Additional security hardening",
+      "text": "Hardens settings file write locking during enterprise server URL updates, firewall diff-apply protections, LAN coordinator fingerprint checks, WebRTC farbling, and admin MCP catalog authorization guards.",
+      "quote": "**Additional security hardening.** Hardens settings file write locking during enterprise server URL updates, firewall diff-apply protections, LAN coordinator fingerprint checks, WebRTC farbling, and admin MCP catalog authorization guards.",
+      "sentences": [
+        "Hardens settings file write locking during enterprise server URL updates, firewall diff-apply protections, LAN coordinator fingerprint checks, WebRTC farbling, and admin MCP catalog authorization guards."
+      ],
+      "line": 43,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "upgrade-in-place",
+      "release": "1.0.10",
+      "section": "Upgrading",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": null,
+      "text": "Update in place from `1.0.9` on macOS, Windows, and Linux. All local Vault data, settings, and connected accounts carry over unchanged.",
+      "quote": "Update in place from `1.0.9` on macOS, Windows, and Linux. All local Vault data, settings, and connected accounts carry over unchanged.",
+      "sentences": [
+        "Update in place from `1.0.9` on macOS, Windows, and Linux.",
+        "All local Vault data, settings, and connected accounts carry over unchanged."
+      ],
+      "line": 47,
+      "is_claim": true,
+      "children": []
+    }
+  ],
+  "curated": true,
+  "needs_curation": false,
+  "uncurated_slugs": [],
+  "registry_slugs_not_in_notes": [],
+  "counts": {
+    "claims": 24,
+    "top_level": 24,
+    "sub_bullets": 0,
+    "not_claims": 0,
+    "curated": 24
+  }
+}

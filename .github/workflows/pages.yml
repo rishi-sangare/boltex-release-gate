@@ -1,0 +1,50 @@
+# Builds the results site from releases/ and results/ and deploys it to GitHub Pages.
+# GitHub Pages on a free plan needs the repository to be public. Enable it once under
+# Settings > Pages > Build and deployment > Source: "GitHub Actions".
+# The build refuses fixture data (tests/) and private results, so only real runs are published.
+name: pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync
+      - run: uv run pytest -q tests/dashboard
+      - name: Build site
+        # Evidence and source links point at the exact commit that was built.
+        run: uv run python -m dashboard.build --repo-url "https://github.com/${{ github.repository }}/blob/${{ github.sha }}/"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dashboard-site
+          path: dashboard/dist
+          retention-days: 7
+      # Pages needs a public repo on the free plan. While private, the site is built,
+      # tested and kept as an artifact, and the deploy steps are skipped.
+      - uses: actions/configure-pages@v5
+        if: ${{ !github.event.repository.private }}
+      - uses: actions/upload-pages-artifact@v3
+        if: ${{ !github.event.repository.private }}
+        with:
+          path: dashboard/dist
+  deploy:
+    needs: build
+    if: ${{ !github.event.repository.private }}
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

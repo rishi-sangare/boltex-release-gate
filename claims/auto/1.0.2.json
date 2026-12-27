@@ -1,0 +1,245 @@
+{
+  "schema": "boltex-gate/claims-auto@1",
+  "release": "1.0.2",
+  "notes_path": "releases/1.0.2/NOTES.md",
+  "notes_sha256": "efb53ee263733080ebf37b36607057822ffd2ce91d060830fb69def485bdbd1a",
+  "extractor_version": 1,
+  "summary": "Boltex by Sparcle 1.0.2 and the Boltex browser extension 1.0.66 deliver a comprehensive security hardening update across browser egress guards, desktop execution controls, local PII masking, document ingestion, and enterprise governance.",
+  "sections": [
+    "Security and compliance",
+    "Improvements",
+    "Upgrading",
+    "Security acknowledgements"
+  ],
+  "claims": [
+    {
+      "slug": "browser-extension-and-desktop-browser-protection-1-0-66",
+      "release": "1.0.2",
+      "section": "Security and compliance",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Browser extension and desktop browser protection (`1.0.66`)",
+      "text": "Hardened upload, paste, input, and network egress screening across isolated frames (`about:`, `blob:`), streaming channels, and URL query inspection to ensure policies are consistently enforced before content leaves the browser.",
+      "quote": "**Browser extension and desktop browser protection (`1.0.66`).** Hardened upload, paste, input, and network egress screening across isolated frames (`about:`, `blob:`), streaming channels, and URL query inspection to ensure policies are consistently enforced before content leaves the browser.",
+      "sentences": [
+        "Hardened upload, paste, input, and network egress screening across isolated frames (`about:`, `blob:`), streaming channels, and URL query inspection to ensure policies are consistently enforced before content leaves the browser."
+      ],
+      "line": 6,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "expanded-pii-and-secret-masking",
+      "release": "1.0.2",
+      "section": "Security and compliance",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Expanded PII and secret masking",
+      "text": "Updated shared local and server-side detection patterns for modern API credentials, escape sequences, and structured JSON payloads so sensitive values are masked cleanly without corrupting valid requests.",
+      "quote": "**Expanded PII and secret masking.** Updated shared local and server-side detection patterns for modern API credentials, escape sequences, and structured JSON payloads so sensitive values are masked cleanly without corrupting valid requests.",
+      "sentences": [
+        "Updated shared local and server-side detection patterns for modern API credentials, escape sequences, and structured JSON payloads so sensitive values are masked cleanly without corrupting valid requests."
+      ],
+      "line": 7,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "tightened-desktop-execution-and-os-sandboxes",
+      "release": "1.0.2",
+      "section": "Security and compliance",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Tightened desktop execution and OS sandboxes",
+      "text": "Strengthened command classification, environment variable restrictions, path traversal and link resolution checks, secret store boundaries, and per-platform sandbox restrictions across macOS, Linux, and Windows.",
+      "quote": "**Tightened desktop execution and OS sandboxes.** Strengthened command classification, environment variable restrictions, path traversal and link resolution checks, secret store boundaries, and per-platform sandbox restrictions across macOS, Linux, and Windows.",
+      "sentences": [
+        "Strengthened command classification, environment variable restrictions, path traversal and link resolution checks, secret store boundaries, and per-platform sandbox restrictions across macOS, Linux, and Windows."
+      ],
+      "line": 8,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "hardened-enterprise-governance-and-admin-boundaries",
+      "release": "1.0.2",
+      "section": "Security and compliance",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Hardened enterprise governance and admin boundaries",
+      "text": "Enforced strict outbound destination validation across model catalogs, external connectors, webhooks, and custom object storage endpoints, alongside tighter tenant and administrative role isolation.",
+      "quote": "**Hardened enterprise governance and admin boundaries.** Enforced strict outbound destination validation across model catalogs, external connectors, webhooks, and custom object storage endpoints, alongside tighter tenant and administrative role isolation.",
+      "sentences": [
+        "Enforced strict outbound destination validation across model catalogs, external connectors, webhooks, and custom object storage endpoints, alongside tighter tenant and administrative role isolation."
+      ],
+      "line": 9,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "bounded-document-and-archive-extraction",
+      "release": "1.0.2",
+      "section": "Security and compliance",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Bounded document and archive extraction",
+      "text": "Added stricter streaming decompression limits and structural validation across PDF and Office archive extraction to prevent resource exhaustion on malformed files.",
+      "quote": "**Bounded document and archive extraction.** Added stricter streaming decompression limits and structural validation across PDF and Office archive extraction to prevent resource exhaustion on malformed files.",
+      "sentences": [
+        "Added stricter streaming decompression limits and structural validation across PDF and Office archive extraction to prevent resource exhaustion on malformed files."
+      ],
+      "line": 10,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "unified-extension-and-server-rule-coverage",
+      "release": "1.0.2",
+      "section": "Improvements",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Unified extension and server rule coverage",
+      "text": "Synchronized the built-in pattern catalog between the Boltex browser extension (`1.0.66`) and Boltex services so offline and connected protections stay aligned.",
+      "quote": "**Unified extension and server rule coverage.** Synchronized the built-in pattern catalog between the Boltex browser extension (`1.0.66`) and Boltex services so offline and connected protections stay aligned.",
+      "sentences": [
+        "Synchronized the built-in pattern catalog between the Boltex browser extension (`1.0.66`) and Boltex services so offline and connected protections stay aligned."
+      ],
+      "line": 14,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "windows-msi-upgrade-cleanup-for-legacy-bolt-installs",
+      "release": "1.0.2",
+      "section": "Improvements",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Windows MSI upgrade cleanup for legacy Bolt installs",
+      "text": "Automatically uninstalls earlier pre-rebrand Windows MSI installations (`Bolt <= 1.0.0`) when upgrading to Boltex `1.0.2` via `.msi`, preventing side-by-side installations.",
+      "quote": "**Windows MSI upgrade cleanup for legacy Bolt installs.** Automatically uninstalls earlier pre-rebrand Windows MSI installations (`Bolt <= 1.0.0`) when upgrading to Boltex `1.0.2` via `.msi`, preventing side-by-side installations.",
+      "sentences": [
+        "Automatically uninstalls earlier pre-rebrand Windows MSI installations (`Bolt <= 1.0.0`) when upgrading to Boltex `1.0.2` via `.msi`, preventing side-by-side installations."
+      ],
+      "line": 15,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "windows-linux-application-menu-and-installer-polish",
+      "release": "1.0.2",
+      "section": "Improvements",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Windows/Linux application menu and installer polish",
+      "text": "Added a **Quit Boltex** menu item to the Windows/Linux application menu and updated the Windows PowerShell CLI installer for broader Windows PowerShell 5.1 compatibility.",
+      "quote": "**Windows/Linux application menu and installer polish.** Added a **Quit Boltex** menu item to the Windows/Linux application menu and updated the Windows PowerShell CLI installer for broader Windows PowerShell 5.1 compatibility.",
+      "sentences": [
+        "Added a **Quit Boltex** menu item to the Windows/Linux application menu and updated the Windows PowerShell CLI installer for broader Windows PowerShell 5.1 compatibility."
+      ],
+      "line": 16,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "clearer-disk-encryption-banner-guidance",
+      "release": "1.0.2",
+      "section": "Improvements",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Clearer disk-encryption banner guidance",
+      "text": "Named each platform's native encryption setting (`BitLocker` / `Device encryption` on Windows, `FileVault` on macOS, `LUKS` on Linux) when disk encryption status cannot be automatically verified.",
+      "quote": "**Clearer disk-encryption banner guidance.** Named each platform's native encryption setting (`BitLocker` / `Device encryption` on Windows, `FileVault` on macOS, `LUKS` on Linux) when disk encryption status cannot be automatically verified.",
+      "sentences": [
+        "Named each platform's native encryption setting (`BitLocker` / `Device encryption` on Windows, `FileVault` on macOS, `LUKS` on Linux) when disk encryption status cannot be automatically verified."
+      ],
+      "line": 17,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "graph-filtering-accuracy-and-installer-parity",
+      "release": "1.0.2",
+      "section": "Improvements",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Graph filtering accuracy and installer parity",
+      "text": "Fixed entity-kind graph filtering when filtering out root node types and synchronized CLI installer download verification with the primary desktop installer.",
+      "quote": "**Graph filtering accuracy and installer parity.** Fixed entity-kind graph filtering when filtering out root node types and synchronized CLI installer download verification with the primary desktop installer.",
+      "sentences": [
+        "Fixed entity-kind graph filtering when filtering out root node types and synchronized CLI installer download verification with the primary desktop installer."
+      ],
+      "line": 18,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "upgrade-in-place",
+      "release": "1.0.2",
+      "section": "Upgrading",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": null,
+      "text": "Update in place from `1.0.1` on macOS, Windows, and Linux. All local Vault data, settings, and connected accounts carry over unchanged.",
+      "quote": "Update in place from `1.0.1` on macOS, Windows, and Linux. All local Vault data, settings, and connected accounts carry over unchanged.",
+      "sentences": [
+        "Update in place from `1.0.1` on macOS, Windows, and Linux.",
+        "All local Vault data, settings, and connected accounts carry over unchanged."
+      ],
+      "line": 22,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "bundled-extension-version",
+      "release": "1.0.2",
+      "section": "Upgrading",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": null,
+      "text": "The bundled browser extension updates to `1.0.66` automatically.",
+      "quote": "The bundled browser extension updates to `1.0.66` automatically.",
+      "sentences": [
+        "The bundled browser extension updates to `1.0.66` automatically."
+      ],
+      "line": 23,
+      "is_claim": true,
+      "children": []
+    }
+  ],
+  "curated": false,
+  "needs_curation": true,
+  "uncurated_slugs": [
+    "browser-extension-and-desktop-browser-protection-1-0-66",
+    "expanded-pii-and-secret-masking",
+    "tightened-desktop-execution-and-os-sandboxes",
+    "hardened-enterprise-governance-and-admin-boundaries",
+    "bounded-document-and-archive-extraction",
+    "unified-extension-and-server-rule-coverage",
+    "windows-msi-upgrade-cleanup-for-legacy-bolt-installs",
+    "windows-linux-application-menu-and-installer-polish",
+    "clearer-disk-encryption-banner-guidance",
+    "graph-filtering-accuracy-and-installer-parity",
+    "upgrade-in-place",
+    "bundled-extension-version"
+  ],
+  "registry_slugs_not_in_notes": [],
+  "counts": {
+    "claims": 12,
+    "top_level": 12,
+    "sub_bullets": 0,
+    "not_claims": 0,
+    "curated": 0
+  }
+}

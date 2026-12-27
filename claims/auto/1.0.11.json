@@ -1,0 +1,585 @@
+{
+  "schema": "boltex-gate/claims-auto@1",
+  "release": "1.0.11",
+  "notes_path": "releases/1.0.11/NOTES.md",
+  "notes_sha256": "cdc9488cbd1f7527b1a77d6b4eb34d09941f4aeea1c6d24b4b116f7de2edd9f3",
+  "extractor_version": 1,
+  "summary": "Boltex by Sparcle 1.0.11 is a major reliability, privacy, and polish release across macOS, Windows, Linux, and browser extensions. It delivers zero-loss tab sleep and exact-position tab restoration in the built-in browser, improves real-site and video meeting compatibility, unifies QR sharing and Device Handoff into a single dialog everywhere, strengthens Private browsing and enterprise automation isolation, and deepens cross-browser extension support.",
+  "sections": [
+    "Highlights",
+    "Highlights > Faster, More Reliable Built-in Browser",
+    "Highlights > Unified Device Handoff (QR, Send, and Receive)",
+    "Highlights > Privacy, Isolation, and Security",
+    "Highlights > Sync and Browser Extensions",
+    "Highlights > Additional Bug Fixes",
+    "Upgrading"
+  ],
+  "claims": [
+    {
+      "slug": "zero-loss-tab-sleep-and-restore-across-macos-windows",
+      "release": "1.0.11",
+      "section": "Highlights",
+      "subsection": "Faster, More Reliable Built-in Browser",
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Zero-loss tab sleep and restore across macOS, Windows, and Linux",
+      "text": "Protected active tabs (local development servers, Figma, Google Docs, live video calls, and pages with unsaved work) are no longer reloaded or cleared when idle tab management runs. Windows and Linux now match macOS with full form-draft and scroll-position preservation on wake.",
+      "quote": "**Zero-loss tab sleep and restore across macOS, Windows, and Linux:** Protected active tabs (local development servers, Figma, Google Docs, live video calls, and pages with unsaved work) are no longer reloaded or cleared when idle tab management runs. Windows and Linux now match macOS with full form-draft and scroll-position preservation on wake.",
+      "sentences": [
+        "Protected active tabs (local development servers, Figma, Google Docs, live video calls, and pages with unsaved work) are no longer reloaded or cleared when idle tab management runs.",
+        "Windows and Linux now match macOS with full form-draft and scroll-position preservation on wake."
+      ],
+      "line": 7,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "reopen-closed-tabs-in-their-exact-position",
+      "release": "1.0.11",
+      "section": "Highlights",
+      "subsection": "Faster, More Reliable Built-in Browser",
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Reopen closed tabs in their exact position",
+      "text": "`Cmd+Shift+T` (macOS) or `Ctrl+Shift+T` (Windows and Linux) restores closed tabs right back to their original tab position while respecting pinned tabs, and restores their container assignment and tab group if the group still exists.",
+      "quote": "**Reopen closed tabs in their exact position:** `Cmd+Shift+T` (macOS) or `Ctrl+Shift+T` (Windows and Linux) restores closed tabs right back to their original tab position while respecting pinned tabs, and restores their container assignment and tab group if the group still exists.",
+      "sentences": [
+        "`Cmd+Shift+T` (macOS) or `Ctrl+Shift+T` (Windows and Linux) restores closed tabs right back to their original tab position while respecting pinned tabs, and restores their container assignment and tab group if the group still exists."
+      ],
+      "line": 8,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "better-real-site-and-video-meeting-compatibility",
+      "release": "1.0.11",
+      "section": "Highlights",
+      "subsection": "Faster, More Reliable Built-in Browser",
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Better real-site and video meeting compatibility",
+      "text": "",
+      "quote": "**Better real-site and video meeting compatibility:**",
+      "sentences": [],
+      "line": 9,
+      "is_claim": true,
+      "children": [
+        "fixed-youtube-search-showing-youre-offline",
+        "fixed-windows-camera-and-microphone-permission",
+        "improved-google-meet-zoom-web-figma",
+        "added-clear-per-tab-crash-and-load-failure"
+      ]
+    },
+    {
+      "slug": "fixed-youtube-search-showing-youre-offline",
+      "release": "1.0.11",
+      "section": "Highlights",
+      "subsection": "Faster, More Reliable Built-in Browser",
+      "kind": "sub-bullet",
+      "parent": "better-real-site-and-video-meeting-compatibility",
+      "lead_in": null,
+      "text": "Fixed YouTube search showing \"You're offline\" on Windows when privacy and DLP protections are enabled.",
+      "quote": "Fixed YouTube search showing \"You're offline\" on Windows when privacy and DLP protections are enabled.",
+      "sentences": [
+        "Fixed YouTube search showing \"You're offline\" on Windows when privacy and DLP protections are enabled."
+      ],
+      "line": 10,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "fixed-windows-camera-and-microphone-permission",
+      "release": "1.0.11",
+      "section": "Highlights",
+      "subsection": "Faster, More Reliable Built-in Browser",
+      "kind": "sub-bullet",
+      "parent": "better-real-site-and-video-meeting-compatibility",
+      "lead_in": null,
+      "text": "Fixed Windows camera and microphone permission prompts failing to respond cleanly on meeting sites, and allowed same-origin HTTPS frames to request media permissions properly.",
+      "quote": "Fixed Windows camera and microphone permission prompts failing to respond cleanly on meeting sites, and allowed same-origin HTTPS frames to request media permissions properly.",
+      "sentences": [
+        "Fixed Windows camera and microphone permission prompts failing to respond cleanly on meeting sites, and allowed same-origin HTTPS frames to request media permissions properly."
+      ],
+      "line": 11,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "improved-google-meet-zoom-web-figma",
+      "release": "1.0.11",
+      "section": "Highlights",
+      "subsection": "Faster, More Reliable Built-in Browser",
+      "kind": "sub-bullet",
+      "parent": "better-real-site-and-video-meeting-compatibility",
+      "lead_in": null,
+      "text": "Improved Google Meet, Zoom Web, Figma, and WebGL app compatibility with safer anti-fingerprinting defaults and reliable WebSocket connections under DLP protection.",
+      "quote": "Improved Google Meet, Zoom Web, Figma, and WebGL app compatibility with safer anti-fingerprinting defaults and reliable WebSocket connections under DLP protection.",
+      "sentences": [
+        "Improved Google Meet, Zoom Web, Figma, and WebGL app compatibility with safer anti-fingerprinting defaults and reliable WebSocket connections under DLP protection."
+      ],
+      "line": 12,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "added-clear-per-tab-crash-and-load-failure",
+      "release": "1.0.11",
+      "section": "Highlights",
+      "subsection": "Faster, More Reliable Built-in Browser",
+      "kind": "sub-bullet",
+      "parent": "better-real-site-and-video-meeting-compatibility",
+      "lead_in": null,
+      "text": "Added clear, per-tab crash and load-failure recovery pages (with Retry) across macOS, Windows, and Linux without blanking healthy Split View panes.",
+      "quote": "Added clear, per-tab crash and load-failure recovery pages (with Retry) across macOS, Windows, and Linux without blanking healthy Split View panes.",
+      "sentences": [
+        "Added clear, per-tab crash and load-failure recovery pages (with Retry) across macOS, Windows, and Linux without blanking healthy Split View panes."
+      ],
+      "line": 13,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "first-run-new-tab-and-one-click-browser-switcher",
+      "release": "1.0.11",
+      "section": "Highlights",
+      "subsection": "Faster, More Reliable Built-in Browser",
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "First-run New Tab and one-click Browser Switcher",
+      "text": "First-time users see a quiet, dismissible overview highlighting Boltex's speed, privacy, and built-in capabilities, with one-click access to import bookmarks, history, open tabs, and passwords. **\"Import from another browser...\"** remains available anytime inside Customize Studio.",
+      "quote": "**First-run New Tab and one-click Browser Switcher:** First-time users see a quiet, dismissible overview highlighting Boltex's speed, privacy, and built-in capabilities, with one-click access to import bookmarks, history, open tabs, and passwords. **\"Import from another browser...\"** remains available anytime inside Customize Studio.",
+      "sentences": [
+        "First-time users see a quiet, dismissible overview highlighting Boltex's speed, privacy, and built-in capabilities, with one-click access to import bookmarks, history, open tabs, and passwords.",
+        "**\"Import from another browser...\"** remains available anytime inside Customize Studio."
+      ],
+      "line": 14,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "smoother-launch-hover-and-rendering-polish",
+      "release": "1.0.11",
+      "section": "Highlights",
+      "subsection": "Faster, More Reliable Built-in Browser",
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Smoother launch, hover, and rendering polish",
+      "text": "",
+      "quote": "**Smoother launch, hover, and rendering polish:**",
+      "sentences": [],
+      "line": 15,
+      "is_claim": true,
+      "children": [
+        "replaced-the-brief-blank-startup-flash",
+        "shared-toolbar-tooltips-now-use-a-gentle",
+        "improved-webkit-sharpness-reduced-unnecessary"
+      ]
+    },
+    {
+      "slug": "replaced-the-brief-blank-startup-flash",
+      "release": "1.0.11",
+      "section": "Highlights",
+      "subsection": "Faster, More Reliable Built-in Browser",
+      "kind": "sub-bullet",
+      "parent": "smoother-launch-hover-and-rendering-polish",
+      "lead_in": null,
+      "text": "Replaced the brief blank startup flash in Light and Dark themes with a subtle embossed Boltex backdrop that fades seamlessly into the app.",
+      "quote": "Replaced the brief blank startup flash in Light and Dark themes with a subtle embossed Boltex backdrop that fades seamlessly into the app.",
+      "sentences": [
+        "Replaced the brief blank startup flash in Light and Dark themes with a subtle embossed Boltex backdrop that fades seamlessly into the app."
+      ],
+      "line": 16,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "shared-toolbar-tooltips-now-use-a-gentle",
+      "release": "1.0.11",
+      "section": "Highlights",
+      "subsection": "Faster, More Reliable Built-in Browser",
+      "kind": "sub-bullet",
+      "parent": "smoother-launch-hover-and-rendering-polish",
+      "lead_in": null,
+      "text": "Shared toolbar tooltips now use a gentle 360 ms hover dwell (60 ms across adjacent buttons, instant for keyboard focus) and smooth 60fps fade transitions so passing the cursor over a toolbar no longer causes distracting flashes.",
+      "quote": "Shared toolbar tooltips now use a gentle 360 ms hover dwell (60 ms across adjacent buttons, instant for keyboard focus) and smooth 60fps fade transitions so passing the cursor over a toolbar no longer causes distracting flashes.",
+      "sentences": [
+        "Shared toolbar tooltips now use a gentle 360 ms hover dwell (60 ms across adjacent buttons, instant for keyboard focus) and smooth 60fps fade transitions so passing the cursor over a toolbar no longer causes distracting flashes."
+      ],
+      "line": 17,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "improved-webkit-sharpness-reduced-unnecessary",
+      "release": "1.0.11",
+      "section": "Highlights",
+      "subsection": "Faster, More Reliable Built-in Browser",
+      "kind": "sub-bullet",
+      "parent": "smoother-launch-hover-and-rendering-polish",
+      "lead_in": null,
+      "text": "Improved WebKit sharpness, reduced unnecessary glass repainting, and eliminated focus theft during Split View divider dragging and window resizing.",
+      "quote": "Improved WebKit sharpness, reduced unnecessary glass repainting, and eliminated focus theft during Split View divider dragging and window resizing.",
+      "sentences": [
+        "Improved WebKit sharpness, reduced unnecessary glass repainting, and eliminated focus theft during Split View divider dragging and window resizing."
+      ],
+      "line": 18,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "keyboard-split-view-and-container-fixes",
+      "release": "1.0.11",
+      "section": "Highlights",
+      "subsection": "Faster, More Reliable Built-in Browser",
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Keyboard, Split View, and container fixes",
+      "text": "Added `Cmd+Shift+N` / `Ctrl+Shift+N` for New Private Tab, kept essential browser shortcuts (`Cmd+W`, `Cmd+L`, `Cmd+T`, `Cmd+1..9`, `Ctrl+Tab`) working inside embedded frames and popup windows, improved tab-strip keyboard navigation, preserved tab container assignments across app restarts, and fixed Split View pane reveals and non-web tab handling.",
+      "quote": "**Keyboard, Split View, and container fixes:** Added `Cmd+Shift+N` / `Ctrl+Shift+N` for New Private Tab, kept essential browser shortcuts (`Cmd+W`, `Cmd+L`, `Cmd+T`, `Cmd+1..9`, `Ctrl+Tab`) working inside embedded frames and popup windows, improved tab-strip keyboard navigation, preserved tab container assignments across app restarts, and fixed Split View pane reveals and non-web tab handling.",
+      "sentences": [
+        "Added `Cmd+Shift+N` / `Ctrl+Shift+N` for New Private Tab, kept essential browser shortcuts (`Cmd+W`, `Cmd+L`, `Cmd+T`, `Cmd+1..9`, `Ctrl+Tab`) working inside embedded frames and popup windows, improved tab-strip keyboard navigation, preserved tab container assignments across app restarts, and fixed Split View pane reveals and non-web tab handling."
+      ],
+      "line": 19,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "one-unified-dialog-everywhere",
+      "release": "1.0.11",
+      "section": "Highlights",
+      "subsection": "Unified Device Handoff (QR, Send, and Receive)",
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "One unified dialog everywhere",
+      "text": "Merged QR sharing and Device Handoff into a single dialog reachable from the footer, `Cmd+Opt+.` / `Ctrl+Alt+.`, browser toolbar, and system tray.",
+      "quote": "**One unified dialog everywhere:** Merged QR sharing and Device Handoff into a single dialog reachable from the footer, `Cmd+Opt+.` / `Ctrl+Alt+.`, browser toolbar, and system tray.",
+      "sentences": [
+        "Merged QR sharing and Device Handoff into a single dialog reachable from the footer, `Cmd+Opt+.` / `Ctrl+Alt+.`, browser toolbar, and system tray."
+      ],
+      "line": 22,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "clear-limits-and-drag-and-drop",
+      "release": "1.0.11",
+      "section": "Highlights",
+      "subsection": "Unified Device Handoff (QR, Send, and Receive)",
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Clear limits and drag-and-drop",
+      "text": "Share up to **2.9 KB** offline via QR code, or send and receive up to **64 KB** of end-to-end encrypted text and text files between your linked devices (with DLP screening and clear rejection for oversized or binary files).",
+      "quote": "**Clear limits and drag-and-drop:** Share up to **2.9 KB** offline via QR code, or send and receive up to **64 KB** of end-to-end encrypted text and text files between your linked devices (with DLP screening and clear rejection for oversized or binary files).",
+      "sentences": [
+        "Share up to **2.9 KB** offline via QR code, or send and receive up to **64 KB** of end-to-end encrypted text and text files between your linked devices (with DLP screening and clear rejection for oversized or binary files)."
+      ],
+      "line": 23,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "on-demand-receive-and-cleaner-targeting",
+      "release": "1.0.11",
+      "section": "Highlights",
+      "subsection": "Unified Device Handoff (QR, Send, and Receive)",
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "On-demand Receive and cleaner targeting",
+      "text": "Receive fetches only on demand (no automatic background polling on window focus), backs off gracefully on rate limits, explains clearly when Sync needs connecting or a second device needs linking, and never pulls in stale selections from hidden views or Private tabs.",
+      "quote": "**On-demand Receive and cleaner targeting:** Receive fetches only on demand (no automatic background polling on window focus), backs off gracefully on rate limits, explains clearly when Sync needs connecting or a second device needs linking, and never pulls in stale selections from hidden views or Private tabs.",
+      "sentences": [
+        "Receive fetches only on demand (no automatic background polling on window focus), backs off gracefully on rate limits, explains clearly when Sync needs connecting or a second device needs linking, and never pulls in stale selections from hidden views or Private tabs."
+      ],
+      "line": 24,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "delete-browsing-data-works-reliably-with-open-tabs",
+      "release": "1.0.11",
+      "section": "Highlights",
+      "subsection": "Privacy, Isolation, and Security",
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Delete Browsing Data works reliably with open tabs",
+      "text": "Clearing cookies and browsing data now succeeds with tabs open, cleans non-default container cookies safely without wiping unrelated site data, and clears saved favicons and recently closed tabs.",
+      "quote": "**Delete Browsing Data works reliably with open tabs:** Clearing cookies and browsing data now succeeds with tabs open, cleans non-default container cookies safely without wiping unrelated site data, and clears saved favicons and recently closed tabs.",
+      "sentences": [
+        "Clearing cookies and browsing data now succeeds with tabs open, cleans non-default container cookies safely without wiping unrelated site data, and clears saved favicons and recently closed tabs."
+      ],
+      "line": 27,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "stronger-private-browsing-isolation",
+      "release": "1.0.11",
+      "section": "Highlights",
+      "subsection": "Privacy, Isolation, and Security",
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Stronger Private browsing isolation",
+      "text": "Private tabs no longer appear in Downloads, Launcher search, Device Handoff, startup logs, saved media-permission files, or persisted tab groups.",
+      "quote": "**Stronger Private browsing isolation:** Private tabs no longer appear in Downloads, Launcher search, Device Handoff, startup logs, saved media-permission files, or persisted tab groups.",
+      "sentences": [
+        "Private tabs no longer appear in Downloads, Launcher search, Device Handoff, startup logs, saved media-permission files, or persisted tab groups."
+      ],
+      "line": 28,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "safer-enterprise-ai-browser-automation",
+      "release": "1.0.11",
+      "section": "Highlights",
+      "subsection": "Privacy, Isolation, and Security",
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Safer enterprise AI browser automation",
+      "text": "External agent connections now prefer local device sockets, enforce strict caller verification and Windows Named Pipe permissions, honor enterprise policies and remote Lock and Wipe commands safely by default, and keep \"Hide View\" separate from stopping a live session. The global `Cmd+Shift+.` / `Ctrl+Shift+.` stop shortcut now works reliably across the app, including during open-consent prompts.",
+      "quote": "**Safer enterprise AI browser automation:** External agent connections now prefer local device sockets, enforce strict caller verification and Windows Named Pipe permissions, honor enterprise policies and remote Lock and Wipe commands safely by default, and keep \"Hide View\" separate from stopping a live session. The global `Cmd+Shift+.` / `Ctrl+Shift+.` stop shortcut now works reliably across the app, including during open-consent prompts.",
+      "sentences": [
+        "External agent connections now prefer local device sockets, enforce strict caller verification and Windows Named Pipe permissions, honor enterprise policies and remote Lock and Wipe commands safely by default, and keep \"Hide View\" separate from stopping a live session.",
+        "The global `Cmd+Shift+.` / `Ctrl+Shift+.` stop shortcut now works reliably across the app, including during open-consent prompts."
+      ],
+      "line": 29,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "stronger-web-and-mcp-protections",
+      "release": "1.0.11",
+      "section": "Highlights",
+      "subsection": "Privacy, Isolation, and Security",
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Stronger web and MCP protections",
+      "text": "Tightened threat-intel update signature verification, notification permission origin validation, privacy firewall scrubbing for browser automation inputs, and international character link and filename handling.",
+      "quote": "**Stronger web and MCP protections:** Tightened threat-intel update signature verification, notification permission origin validation, privacy firewall scrubbing for browser automation inputs, and international character link and filename handling.",
+      "sentences": [
+        "Tightened threat-intel update signature verification, notification permission origin validation, privacy firewall scrubbing for browser automation inputs, and international character link and filename handling."
+      ],
+      "line": 30,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "resilient-multi-device-and-org-sync",
+      "release": "1.0.11",
+      "section": "Highlights",
+      "subsection": "Sync and Browser Extensions",
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Resilient multi-device and org sync",
+      "text": "Fixed write failures after removing a device from an organization sync bucket, added retry backoff on rate limits, refreshed bookmarks and other-device tabs immediately on sync arrival, and made settings sync state writes atomic.",
+      "quote": "**Resilient multi-device and org sync:** Fixed write failures after removing a device from an organization sync bucket, added retry backoff on rate limits, refreshed bookmarks and other-device tabs immediately on sync arrival, and made settings sync state writes atomic.",
+      "sentences": [
+        "Fixed write failures after removing a device from an organization sync bucket, added retry backoff on rate limits, refreshed bookmarks and other-device tabs immediately on sync arrival, and made settings sync state writes atomic."
+      ],
+      "line": 33,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "browser-extension-hardening-chrome-edge-brave-firefox-safari",
+      "release": "1.0.11",
+      "section": "Highlights",
+      "subsection": "Sync and Browser Extensions",
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Browser extension hardening (Chrome, Edge, Brave, Firefox, Safari)",
+      "text": "",
+      "quote": "**Browser extension hardening (Chrome, Edge, Brave, Firefox, Safari):**",
+      "sentences": [],
+      "line": 34,
+      "is_claim": true,
+      "children": [
+        "added-firefox-and-vivaldi-support-for-open-tabs",
+        "hardened-pairing-connections-redacted-sensitive",
+        "updated-the-signed-universal-macos-safari"
+      ]
+    },
+    {
+      "slug": "added-firefox-and-vivaldi-support-for-open-tabs",
+      "release": "1.0.11",
+      "section": "Highlights",
+      "subsection": "Sync and Browser Extensions",
+      "kind": "sub-bullet",
+      "parent": "browser-extension-hardening-chrome-edge-brave-firefox-safari",
+      "lead_in": null,
+      "text": "Added Firefox and Vivaldi support for open-tabs sync and fixed cross-browser and cross-profile tab actions so closing a tab always targets the right browser.",
+      "quote": "Added Firefox and Vivaldi support for open-tabs sync and fixed cross-browser and cross-profile tab actions so closing a tab always targets the right browser.",
+      "sentences": [
+        "Added Firefox and Vivaldi support for open-tabs sync and fixed cross-browser and cross-profile tab actions so closing a tab always targets the right browser."
+      ],
+      "line": 35,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "hardened-pairing-connections-redacted-sensitive",
+      "release": "1.0.11",
+      "section": "Highlights",
+      "subsection": "Sync and Browser Extensions",
+      "kind": "sub-bullet",
+      "parent": "browser-extension-hardening-chrome-edge-brave-firefox-safari",
+      "lead_in": null,
+      "text": "Hardened pairing connections, redacted sensitive details from logs, tightened Firefox and Safari origin pinning, and eliminated duplicate content-script injection.",
+      "quote": "Hardened pairing connections, redacted sensitive details from logs, tightened Firefox and Safari origin pinning, and eliminated duplicate content-script injection.",
+      "sentences": [
+        "Hardened pairing connections, redacted sensitive details from logs, tightened Firefox and Safari origin pinning, and eliminated duplicate content-script injection."
+      ],
+      "line": 36,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "updated-the-signed-universal-macos-safari",
+      "release": "1.0.11",
+      "section": "Highlights",
+      "subsection": "Sync and Browser Extensions",
+      "kind": "sub-bullet",
+      "parent": "browser-extension-hardening-chrome-edge-brave-firefox-safari",
+      "lead_in": null,
+      "text": "Updated the signed universal macOS Safari extension with full enterprise managed policy support.",
+      "quote": "Updated the signed universal macOS Safari extension with full enterprise managed policy support.",
+      "sentences": [
+        "Updated the signed universal macOS Safari extension with full enterprise managed policy support."
+      ],
+      "line": 37,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "fixed-signing-out-and-switching-google-accounts",
+      "release": "1.0.11",
+      "section": "Highlights",
+      "subsection": "Additional Bug Fixes",
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": null,
+      "text": "Fixed signing out and switching Google accounts on desktop.",
+      "quote": "Fixed signing out and switching Google accounts on desktop.",
+      "sentences": [
+        "Fixed signing out and switching Google accounts on desktop."
+      ],
+      "line": 40,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "fixed-kept-sensitive-clips-count-not-updating",
+      "release": "1.0.11",
+      "section": "Highlights",
+      "subsection": "Additional Bug Fixes",
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": null,
+      "text": "Fixed Kept Sensitive Clips count not updating immediately after Keep or Stop Keeping actions.",
+      "quote": "Fixed Kept Sensitive Clips count not updating immediately after Keep or Stop Keeping actions.",
+      "sentences": [
+        "Fixed Kept Sensitive Clips count not updating immediately after Keep or Stop Keeping actions."
+      ],
+      "line": 41,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "fixed-dark-mode-cancel-button-contrast",
+      "release": "1.0.11",
+      "section": "Highlights",
+      "subsection": "Additional Bug Fixes",
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": null,
+      "text": "Fixed dark-mode Cancel button contrast in the Edit Content dialog.",
+      "quote": "Fixed dark-mode Cancel button contrast in the Edit Content dialog.",
+      "sentences": [
+        "Fixed dark-mode Cancel button contrast in the Edit Content dialog."
+      ],
+      "line": 42,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "isolated-background-ai-rate-limit-cooldowns",
+      "release": "1.0.11",
+      "section": "Highlights",
+      "subsection": "Additional Bug Fixes",
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": null,
+      "text": "Isolated background AI rate-limit cooldowns so they no longer block interactive chat responses, and improved error clarity without exposing internal request details.",
+      "quote": "Isolated background AI rate-limit cooldowns so they no longer block interactive chat responses, and improved error clarity without exposing internal request details.",
+      "sentences": [
+        "Isolated background AI rate-limit cooldowns so they no longer block interactive chat responses, and improved error clarity without exposing internal request details."
+      ],
+      "line": 43,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "fixed-filter-pill-wrapping-in-messages-ask",
+      "release": "1.0.11",
+      "section": "Highlights",
+      "subsection": "Additional Bug Fixes",
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": null,
+      "text": "Fixed filter pill wrapping in Messages, \"Ask AI\" button overflow on Priority cards, and clock and hint overlap in Quiet View.",
+      "quote": "Fixed filter pill wrapping in Messages, \"Ask AI\" button overflow on Priority cards, and clock and hint overlap in Quiet View.",
+      "sentences": [
+        "Fixed filter pill wrapping in Messages, \"Ask AI\" button overflow on Priority cards, and clock and hint overlap in Quiet View."
+      ],
+      "line": 44,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "cleaned-up-cross-surface-leaks-across-browser",
+      "release": "1.0.11",
+      "section": "Highlights",
+      "subsection": "Additional Bug Fixes",
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": null,
+      "text": "Cleaned up cross-surface leaks across Browser New Tab, Customize Studio, Bookmarks Bar, Private container badge, Local HTML \"View source\", and Global Zen.",
+      "quote": "Cleaned up cross-surface leaks across Browser New Tab, Customize Studio, Bookmarks Bar, Private container badge, Local HTML \"View source\", and Global Zen.",
+      "sentences": [
+        "Cleaned up cross-surface leaks across Browser New Tab, Customize Studio, Bookmarks Bar, Private container badge, Local HTML \"View source\", and Global Zen."
+      ],
+      "line": 45,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "upgrade-in-place",
+      "release": "1.0.11",
+      "section": "Upgrading",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": null,
+      "text": "Update in place from `1.0.10` on macOS, Windows, and Linux. All local Vault data, settings, and connected accounts carry over unchanged.",
+      "quote": "Update in place from `1.0.10` on macOS, Windows, and Linux. All local Vault data, settings, and connected accounts carry over unchanged.",
+      "sentences": [
+        "Update in place from `1.0.10` on macOS, Windows, and Linux.",
+        "All local Vault data, settings, and connected accounts carry over unchanged."
+      ],
+      "line": 49,
+      "is_claim": true,
+      "children": []
+    }
+  ],
+  "curated": true,
+  "needs_curation": false,
+  "uncurated_slugs": [],
+  "registry_slugs_not_in_notes": [],
+  "counts": {
+    "claims": 32,
+    "top_level": 22,
+    "sub_bullets": 10,
+    "not_claims": 0,
+    "curated": 32
+  }
+}

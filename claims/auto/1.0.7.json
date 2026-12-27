@@ -1,0 +1,699 @@
+{
+  "schema": "boltex-gate/claims-auto@1",
+  "release": "1.0.7",
+  "notes_path": "releases/1.0.7/NOTES.md",
+  "notes_sha256": "34e48b88ed0e8a1497235394406bb5d2d248a09e5925898c5c4fd208a60439d7",
+  "extractor_version": 1,
+  "summary": "Boltex by Sparcle 1.0.7 and the Boltex browser extension (`1.0.89`) introduce our zero-CDP Sovereign Browser Agent, an offline MacAdmins Inspector and Santa rule-pack generator, a unified offline Inspectors workbench, compliance evaluation against the [Cardinal Agent Review Profile 0.1](https://aisec-advisory.com/cardinal/), payment card autofill, inline file editor safety with local reverse-delta history, and broad reliability and security hardening across macOS, Windows, and Linux.",
+  "sections": [
+    "Zero-CDP Sovereign Browser Agent",
+    "MacAdmins Toolkit & Santa Readiness",
+    "Unified Offline Inspectors Workbench",
+    "Compliance, Cardinal 0.1 & Offline Proof Verifier",
+    "Payment Card Autofill",
+    "AI Reliability, Agents, Browser Persistence & File History",
+    "Security & Performance Hardening",
+    "Build With Boltex & Security Bounty",
+    "Upgrading"
+  ],
+  "claims": [
+    {
+      "slug": "most-automated-browser-tools-rely-on-remote",
+      "release": "1.0.7",
+      "section": "Zero-CDP Sovereign Browser Agent",
+      "subsection": null,
+      "kind": "paragraph",
+      "parent": null,
+      "lead_in": null,
+      "text": "Most automated browser tools rely on remote debugging ports, raw page dumps, or screenshot loops that expose active browser sessions locally, consume large prompt budgets, and risk sending sensitive page contents to model providers.",
+      "quote": "Most automated browser tools rely on remote debugging ports, raw page dumps, or screenshot loops that expose active browser sessions locally, consume large prompt budgets, and risk sending sensitive page contents to model providers.",
+      "sentences": [
+        "Most automated browser tools rely on remote debugging ports, raw page dumps, or screenshot loops that expose active browser sessions locally, consume large prompt budgets, and risk sending sensitive page contents to model providers."
+      ],
+      "line": 6,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "zero-open-debugging-ports",
+      "release": "1.0.7",
+      "section": "Zero-CDP Sovereign Browser Agent",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Zero open debugging ports",
+      "text": "Runs automated browsing inside isolated, offscreen ephemeral sessions with no remote debugging port anywhere on the device, keeping local sessions safe from hijacking and letting MacAdmins keep anti-debugging Santa rules enabled fleet-wide.",
+      "quote": "**Zero open debugging ports.** Runs automated browsing inside isolated, offscreen ephemeral sessions with no remote debugging port anywhere on the device, keeping local sessions safe from hijacking and letting MacAdmins keep anti-debugging Santa rules enabled fleet-wide.",
+      "sentences": [
+        "Runs automated browsing inside isolated, offscreen ephemeral sessions with no remote debugging port anywhere on the device, keeping local sessions safe from hijacking and letting MacAdmins keep anti-debugging Santa rules enabled fleet-wide."
+      ],
+      "line": 8,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "substantial-token-and-cost-savings",
+      "release": "1.0.7",
+      "section": "Zero-CDP Sovereign Browser Agent",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Substantial token and cost savings",
+      "text": "Emits a compact, indexed semantic outline of the page instead of raw markup or repeated full-page screenshots, cutting prompt size and step latency sharply.",
+      "quote": "**Substantial token and cost savings.** Emits a compact, indexed semantic outline of the page instead of raw markup or repeated full-page screenshots, cutting prompt size and step latency sharply.",
+      "sentences": [
+        "Emits a compact, indexed semantic outline of the page instead of raw markup or repeated full-page screenshots, cutting prompt size and step latency sharply."
+      ],
+      "line": 9,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "assume-prompt-leak-privacy-shielding",
+      "release": "1.0.7",
+      "section": "Zero-CDP Sovereign Browser Agent",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Assume-prompt-leak privacy shielding",
+      "text": "Masks sensitive details and sensitive address parameters locally on device before content leaves the computer, uses unlinkable per-session placeholders, and clears ephemeral session state on close.",
+      "quote": "**Assume-prompt-leak privacy shielding.** Masks sensitive details and sensitive address parameters locally on device before content leaves the computer, uses unlinkable per-session placeholders, and clears ephemeral session state on close.",
+      "sentences": [
+        "Masks sensitive details and sensitive address parameters locally on device before content leaves the computer, uses unlinkable per-session placeholders, and clears ephemeral session state on close."
+      ],
+      "line": 10,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "strict-origin-and-action-guardrails",
+      "release": "1.0.7",
+      "section": "Zero-CDP Sovereign Browser Agent",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Strict origin and action guardrails",
+      "text": "Enforces encrypted origin allowlists, blocks internal and private network targets, guards against outbound data exfiltration, supports blind Vault filling without exposing secrets to models, and gates sensitive actions behind single-use human approvals.",
+      "quote": "**Strict origin and action guardrails.** Enforces encrypted origin allowlists, blocks internal and private network targets, guards against outbound data exfiltration, supports blind Vault filling without exposing secrets to models, and gates sensitive actions behind single-use human approvals.",
+      "sentences": [
+        "Enforces encrypted origin allowlists, blocks internal and private network targets, guards against outbound data exfiltration, supports blind Vault filling without exposing secrets to models, and gates sensitive actions behind single-use human approvals."
+      ],
+      "line": 11,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "live-human-oversight",
+      "release": "1.0.7",
+      "section": "Zero-CDP Sovereign Browser Agent",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Live human oversight",
+      "text": "Displays a clear Pause, Take over, and Stop banner whenever an automated session is running, even while you work in another tab, and keeps automated pages offscreen so they never steal focus.",
+      "quote": "**Live human oversight.** Displays a clear Pause, Take over, and Stop banner whenever an automated session is running, even while you work in another tab, and keeps automated pages offscreen so they never steal focus.",
+      "sentences": [
+        "Displays a clear Pause, Take over, and Stop banner whenever an automated session is running, even while you work in another tab, and keeps automated pages offscreen so they never steal focus."
+      ],
+      "line": 12,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "offline-app-installer-and-disk-image-inspector",
+      "release": "1.0.7",
+      "section": "MacAdmins Toolkit & Santa Readiness",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Offline app, installer, and disk image inspector",
+      "text": "Drop a macOS app bundle, installer package, or disk image onto the launcher or open **Packages & Santa** inside **Settings > Inspectors** to review code signing, notarization, Gatekeeper assessment, entitlements, and embedded binaries completely offline.",
+      "quote": "**Offline app, installer, and disk image inspector.** Drop a macOS app bundle, installer package, or disk image onto the launcher or open **Packages & Santa** inside **Settings > Inspectors** to review code signing, notarization, Gatekeeper assessment, entitlements, and embedded binaries completely offline.",
+      "sentences": [
+        "Drop a macOS app bundle, installer package, or disk image onto the launcher or open **Packages & Santa** inside **Settings > Inspectors** to review code signing, notarization, Gatekeeper assessment, entitlements, and embedded binaries completely offline."
+      ],
+      "line": 16,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "ready-to-deploy-santa-rule-packs",
+      "release": "1.0.7",
+      "section": "MacAdmins Toolkit & Santa Readiness",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Ready-to-deploy Santa rule packs",
+      "text": "Generates signing, team, hash, and binary rule packs locally without false invalid verdicts from extended-attribute metadata, with an instant pending preview while deeper checks finish in the background.",
+      "quote": "**Ready-to-deploy Santa rule packs.** Generates signing, team, hash, and binary rule packs locally without false invalid verdicts from extended-attribute metadata, with an instant pending preview while deeper checks finish in the background.",
+      "sentences": [
+        "Generates signing, team, hash, and binary rule packs locally without false invalid verdicts from extended-attribute metadata, with an instant pending preview while deeper checks finish in the background."
+      ],
+      "line": 17,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "offline-configuration-profile-verifier-and-comparison",
+      "release": "1.0.7",
+      "section": "MacAdmins Toolkit & Santa Readiness",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Offline configuration profile verifier and comparison",
+      "text": "Inspect and compare mobile configuration and property list profiles entirely offline.",
+      "quote": "**Offline configuration profile verifier and comparison.** Inspect and compare mobile configuration and property list profiles entirely offline.",
+      "sentences": [
+        "Inspect and compare mobile configuration and property list profiles entirely offline."
+      ],
+      "line": 18,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "santa-lockdown-cold-start-hygiene",
+      "release": "1.0.7",
+      "section": "MacAdmins Toolkit & Santa Readiness",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Santa Lockdown cold-start hygiene",
+      "text": "Switched initial command-line availability checks to passive file checks so clean installs avoid unexpected lockdown prompts.",
+      "quote": "**Santa Lockdown cold-start hygiene.** Switched initial command-line availability checks to passive file checks so clean installs avoid unexpected lockdown prompts.",
+      "sentences": [
+        "Switched initial command-line availability checks to passive file checks so clean installs avoid unexpected lockdown prompts."
+      ],
+      "line": 19,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "santa-v2026-11-readiness",
+      "release": "1.0.7",
+      "section": "MacAdmins Toolkit & Santa Readiness",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Santa v2026.11 readiness",
+      "text": "Aligned with updated Santa log permissions and fail-closed rule evaluation behavior.",
+      "quote": "**Santa v2026.11 readiness.** Aligned with updated Santa log permissions and fail-closed rule evaluation behavior.",
+      "sentences": [
+        "Aligned with updated Santa log permissions and fail-closed rule evaluation behavior."
+      ],
+      "line": 20,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "one-clean-home-across-platforms",
+      "release": "1.0.7",
+      "section": "Unified Offline Inspectors Workbench",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "One clean home across platforms",
+      "text": "Consolidated developer, profile, audit proof, and package inspectors under **Settings > Inspectors**, with older links redirecting seamlessly.",
+      "quote": "**One clean home across platforms.** Consolidated developer, profile, audit proof, and package inspectors under **Settings > Inspectors**, with older links redirecting seamlessly.",
+      "sentences": [
+        "Consolidated developer, profile, audit proof, and package inspectors under **Settings > Inspectors**, with older links redirecting seamlessly."
+      ],
+      "line": 24,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "har-waterfall-inspector",
+      "release": "1.0.7",
+      "section": "Unified Offline Inspectors Workbench",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "HAR Waterfall Inspector",
+      "text": "Inspect network captures offline with deep redaction of secrets, tokens, and hashes.",
+      "quote": "**HAR Waterfall Inspector.** Inspect network captures offline with deep redaction of secrets, tokens, and hashes.",
+      "sentences": [
+        "Inspect network captures offline with deep redaction of secrets, tokens, and hashes."
+      ],
+      "line": 25,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "schema-less-protobuf-wire-decoder",
+      "release": "1.0.7",
+      "section": "Unified Offline Inspectors Workbench",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Schema-less Protobuf Wire Decoder",
+      "text": "Inspect raw wire payloads locally without requiring schema files.",
+      "quote": "**Schema-less Protobuf Wire Decoder.** Inspect raw wire payloads locally without requiring schema files.",
+      "sentences": [
+        "Inspect raw wire payloads locally without requiring schema files."
+      ],
+      "line": 26,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "api-collection-importer",
+      "release": "1.0.7",
+      "section": "Unified Offline Inspectors Workbench",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "API collection importer",
+      "text": "Import Postman, Open API, and curl requests offline with automatic Vault secret migration.",
+      "quote": "**API collection importer.** Import Postman, Open API, and curl requests offline with automatic Vault secret migration.",
+      "sentences": [
+        "Import Postman, Open API, and curl requests offline with automatic Vault secret migration."
+      ],
+      "line": 27,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "graphql-formatter-and-smarter-paste-cleanup",
+      "release": "1.0.7",
+      "section": "Unified Offline Inspectors Workbench",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "GraphQL formatter and smarter paste cleanup",
+      "text": "Format queries cleanly alongside a widened plain and rich editor and improved email copying.",
+      "quote": "**GraphQL formatter and smarter paste cleanup.** Format queries cleanly alongside a widened plain and rich editor and improved email copying.",
+      "sentences": [
+        "Format queries cleanly alongside a widened plain and rich editor and improved email copying."
+      ],
+      "line": 28,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "profile-diff-and-audit-proof-verifier",
+      "release": "1.0.7",
+      "section": "Unified Offline Inspectors Workbench",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Profile Diff and Audit Proof Verifier",
+      "text": "Compare configuration profiles and verify signed evidence packs offline from the same workbench, with **Packages & Santa** shown on macOS.",
+      "quote": "**Profile Diff and Audit Proof Verifier.** Compare configuration profiles and verify signed evidence packs offline from the same workbench, with **Packages & Santa** shown on macOS.",
+      "sentences": [
+        "Compare configuration profiles and verify signed evidence packs offline from the same workbench, with **Packages & Santa** shown on macOS."
+      ],
+      "line": 29,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "free-offline-proof-verifier",
+      "release": "1.0.7",
+      "section": "Compliance, Cardinal 0.1 & Offline Proof Verifier",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Free offline proof verifier",
+      "text": "Cryptographically verify signed Boltex evidence bundles locally with zero network dependency.",
+      "quote": "**Free offline proof verifier.** Cryptographically verify signed Boltex evidence bundles locally with zero network dependency.",
+      "sentences": [
+        "Cryptographically verify signed Boltex evidence bundles locally with zero network dependency."
+      ],
+      "line": 33,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "cardinal-agent-review-profile-0-1-evaluation",
+      "release": "1.0.7",
+      "section": "Compliance, Cardinal 0.1 & Offline Proof Verifier",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Cardinal Agent Review Profile 0.1 evaluation",
+      "text": "Adds fail-closed evaluation and multi-framework evidence packs aligned with [Cardinal Agent Review Profile 0.1](https://aisec-advisory.com/cardinal/) from AISec Advisory.",
+      "quote": "**Cardinal Agent Review Profile 0.1 evaluation.** Adds fail-closed evaluation and multi-framework evidence packs aligned with [Cardinal Agent Review Profile 0.1](https://aisec-advisory.com/cardinal/) from AISec Advisory.",
+      "sentences": [
+        "Adds fail-closed evaluation and multi-framework evidence packs aligned with [Cardinal Agent Review Profile 0.1](https://aisec-advisory.com/cardinal/) from AISec Advisory."
+      ],
+      "line": 34,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "privacy-preserving-diagnostic-codes",
+      "release": "1.0.7",
+      "section": "Compliance, Cardinal 0.1 & Offline Proof Verifier",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Privacy-preserving diagnostic codes",
+      "text": "Replaces raw internal error text across the interface with concise structured reference codes.",
+      "quote": "**Privacy-preserving diagnostic codes.** Replaces raw internal error text across the interface with concise structured reference codes.",
+      "sentences": [
+        "Replaces raw internal error text across the interface with concise structured reference codes."
+      ],
+      "line": 35,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "new-right-click-card-fill",
+      "release": "1.0.7",
+      "section": "Payment Card Autofill",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "New right-click card fill",
+      "text": "Added **Fill card from Boltex** under the browser extension context menu for both standard checkout pages and embedded payment frames.",
+      "quote": "**New right-click card fill.** Added **Fill card from Boltex** under the browser extension context menu for both standard checkout pages and embedded payment frames.",
+      "sentences": [
+        "Added **Fill card from Boltex** under the browser extension context menu for both standard checkout pages and embedded payment frames."
+      ],
+      "line": 39,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "broader-checkout-detection",
+      "release": "1.0.7",
+      "section": "Payment Card Autofill",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Broader checkout detection",
+      "text": "Recognizes name, expiration month/year, and security code fields across common real-world layouts, wrapper labels, dropdown date selectors, and checkout forms that include an optional account password box.",
+      "quote": "**Broader checkout detection.** Recognizes name, expiration month/year, and security code fields across common real-world layouts, wrapper labels, dropdown date selectors, and checkout forms that include an optional account password box.",
+      "sentences": [
+        "Recognizes name, expiration month/year, and security code fields across common real-world layouts, wrapper labels, dropdown date selectors, and checkout forms that include an optional account password box."
+      ],
+      "line": 40,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "embedded-browser-parity",
+      "release": "1.0.7",
+      "section": "Payment Card Autofill",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Embedded browser parity",
+      "text": "Brings matching expiration date formatting, wrapper-label lookup, and dropdown date filling directly into Boltex Browser.",
+      "quote": "**Embedded browser parity.** Brings matching expiration date formatting, wrapper-label lookup, and dropdown date filling directly into Boltex Browser.",
+      "sentences": [
+        "Brings matching expiration date formatting, wrapper-label lookup, and dropdown date filling directly into Boltex Browser."
+      ],
+      "line": 41,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "cleaner-container-switcher",
+      "release": "1.0.7",
+      "section": "Payment Card Autofill",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Cleaner container switcher",
+      "text": "Collapses the duplicate active container badge whenever the expanded container strip is visible.",
+      "quote": "**Cleaner container switcher.** Collapses the duplicate active container badge whenever the expanded container strip is visible.",
+      "sentences": [
+        "Collapses the duplicate active container badge whenever the expanded container strip is visible."
+      ],
+      "line": 42,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "more-reliable-ai-turns",
+      "release": "1.0.7",
+      "section": "AI Reliability, Agents, Browser Persistence & File History",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "More reliable AI turns",
+      "text": "Updated default context sizing for remote custom models, eliminated unnecessary tool-list padding, preserved date and time context across multi-step replies, improved structured tool-call recovery, and expanded suggestion headroom for reasoning models.",
+      "quote": "**More reliable AI turns.** Updated default context sizing for remote custom models, eliminated unnecessary tool-list padding, preserved date and time context across multi-step replies, improved structured tool-call recovery, and expanded suggestion headroom for reasoning models.",
+      "sentences": [
+        "Updated default context sizing for remote custom models, eliminated unnecessary tool-list padding, preserved date and time context across multi-step replies, improved structured tool-call recovery, and expanded suggestion headroom for reasoning models."
+      ],
+      "line": 46,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "durable-coding-agent-sessions",
+      "release": "1.0.7",
+      "section": "AI Reliability, Agents, Browser Persistence & File History",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Durable coding-agent sessions",
+      "text": "Keeps local coding-agent sessions intact across server metadata checks, improves permission prompting with clear allow-once, session, and deny choices, and keeps resolved approvals and step details collapsed by default until expanded.",
+      "quote": "**Durable coding-agent sessions.** Keeps local coding-agent sessions intact across server metadata checks, improves permission prompting with clear allow-once, session, and deny choices, and keeps resolved approvals and step details collapsed by default until expanded.",
+      "sentences": [
+        "Keeps local coding-agent sessions intact across server metadata checks, improves permission prompting with clear allow-once, session, and deny choices, and keeps resolved approvals and step details collapsed by default until expanded."
+      ],
+      "line": 47,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "persistent-personal-browser-logins",
+      "release": "1.0.7",
+      "section": "AI Reliability, Agents, Browser Persistence & File History",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Persistent personal browser logins",
+      "text": "Uses the native default browser data store for the personal container so logins stay signed in cleanly and avoid duplicate linked devices.",
+      "quote": "**Persistent personal browser logins.** Uses the native default browser data store for the personal container so logins stay signed in cleanly and avoid duplicate linked devices.",
+      "sentences": [
+        "Uses the native default browser data store for the personal container so logins stay signed in cleanly and avoid duplicate linked devices."
+      ],
+      "line": 48,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "local-reverse-delta-file-history",
+      "release": "1.0.7",
+      "section": "AI Reliability, Agents, Browser Persistence & File History",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Local reverse-delta file history",
+      "text": "Tracks up to 20 lossless edits per file (within a 10 MB local budget and zero backup clutter in your folders) for files edited from Boltex, with a History comparison and restore drawer, one-click undo save, in-editor undo and redo controls, native Rust syntax highlighting, non-destructive jump-line highlighting, and cleaner exact-file autocomplete.",
+      "quote": "**Local reverse-delta file history.** Tracks up to 20 lossless edits per file (within a 10 MB local budget and zero backup clutter in your folders) for files edited from Boltex, with a History comparison and restore drawer, one-click undo save, in-editor undo and redo controls, native Rust syntax highlighting, non-destructive jump-line highlighting, and cleaner exact-file autocomplete.",
+      "sentences": [
+        "Tracks up to 20 lossless edits per file (within a 10 MB local budget and zero backup clutter in your folders) for files edited from Boltex, with a History comparison and restore drawer, one-click undo save, in-editor undo and redo controls, native Rust syntax highlighting, non-destructive jump-line highlighting, and cleaner exact-file autocomplete."
+      ],
+      "line": 49,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "everyday-polish-and-recovery",
+      "release": "1.0.7",
+      "section": "AI Reliability, Agents, Browser Persistence & File History",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Everyday polish and recovery",
+      "text": "Bounded the extension checking spinner to 45 seconds with a Cancel button, cleared stale engine-stopped banners automatically once health recovers, added a Restart anyway override to the update prompt, stopped stale tab-scope chips from reappearing on cold restart, synced Whisper with your theme and accent color, and added 8 new capability guides inside Help.",
+      "quote": "**Everyday polish and recovery.** Bounded the extension checking spinner to 45 seconds with a Cancel button, cleared stale engine-stopped banners automatically once health recovers, added a Restart anyway override to the update prompt, stopped stale tab-scope chips from reappearing on cold restart, synced Whisper with your theme and accent color, and added 8 new capability guides inside Help.",
+      "sentences": [
+        "Bounded the extension checking spinner to 45 seconds with a Cancel button, cleared stale engine-stopped banners automatically once health recovers, added a Restart anyway override to the update prompt, stopped stale tab-scope chips from reappearing on cold restart, synced Whisper with your theme and accent color, and added 8 new capability guides inside Help."
+      ],
+      "line": 50,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "faster-lighter-interface",
+      "release": "1.0.7",
+      "section": "Security & Performance Hardening",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Faster, lighter interface",
+      "text": "Lazy-loaded barcode decoding, syntax highlighting languages, and layout overlays while trimming unused legacy font assets.",
+      "quote": "**Faster, lighter interface.** Lazy-loaded barcode decoding, syntax highlighting languages, and layout overlays while trimming unused legacy font assets.",
+      "sentences": [
+        "Lazy-loaded barcode decoding, syntax highlighting languages, and layout overlays while trimming unused legacy font assets."
+      ],
+      "line": 54,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "stronger-isolation-and-redaction",
+      "release": "1.0.7",
+      "section": "Security & Performance Hardening",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Stronger isolation and redaction",
+      "text": "Tightened policy enforcement, sandbox restrictions, outbound exfiltration checks, archive safety checks, and sensitive-data redaction across inspectors, drop previews, and autofill flows.",
+      "quote": "**Stronger isolation and redaction.** Tightened policy enforcement, sandbox restrictions, outbound exfiltration checks, archive safety checks, and sensitive-data redaction across inspectors, drop previews, and autofill flows.",
+      "sentences": [
+        "Tightened policy enforcement, sandbox restrictions, outbound exfiltration checks, archive safety checks, and sensitive-data redaction across inspectors, drop previews, and autofill flows."
+      ],
+      "line": 55,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "boltex-apps",
+      "release": "1.0.7",
+      "section": "Build With Boltex & Security Bounty",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Boltex Apps",
+      "text": "Build fast, local-first utilities and workflows with [Boltex Apps](https://sparcle.app/docs/extend/apps/).",
+      "quote": "**Boltex Apps.** Build fast, local-first utilities and workflows with [Boltex Apps](https://sparcle.app/docs/extend/apps/).",
+      "sentences": [
+        "Build fast, local-first utilities and workflows with [Boltex Apps](https://sparcle.app/docs/extend/apps/)."
+      ],
+      "line": 59,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "builders-challenge",
+      "release": "1.0.7",
+      "section": "Build With Boltex & Security Bounty",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Builders Challenge",
+      "text": "Showcase what you build and compete in the [Builders Challenge](https://sparcle.app/challenge/).",
+      "quote": "**Builders Challenge.** Showcase what you build and compete in the [Builders Challenge](https://sparcle.app/challenge/).",
+      "sentences": [
+        "Showcase what you build and compete in the [Builders Challenge](https://sparcle.app/challenge/)."
+      ],
+      "line": 60,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "security-bounty-and-responsible-disclosure",
+      "release": "1.0.7",
+      "section": "Build With Boltex & Security Bounty",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Security Bounty & Responsible Disclosure",
+      "text": "We welcome security researchers to test Boltex's local-first protections and report findings through [Sparcle's security bounty and responsible disclosure program](https://sparcle.app/trust/vulnerability-disclosure/).",
+      "quote": "**Security Bounty & Responsible Disclosure.** We welcome security researchers to test Boltex's local-first protections and report findings through [Sparcle's security bounty and responsible disclosure program](https://sparcle.app/trust/vulnerability-disclosure/).",
+      "sentences": [
+        "We welcome security researchers to test Boltex's local-first protections and report findings through [Sparcle's security bounty and responsible disclosure program](https://sparcle.app/trust/vulnerability-disclosure/)."
+      ],
+      "line": 61,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "upgrade-in-place",
+      "release": "1.0.7",
+      "section": "Upgrading",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": null,
+      "text": "Update in place from `1.0.6` on macOS, Windows, and Linux. All local Vault data, settings, and connected accounts carry over unchanged.",
+      "quote": "Update in place from `1.0.6` on macOS, Windows, and Linux. All local Vault data, settings, and connected accounts carry over unchanged.",
+      "sentences": [
+        "Update in place from `1.0.6` on macOS, Windows, and Linux.",
+        "All local Vault data, settings, and connected accounts carry over unchanged."
+      ],
+      "line": 65,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "bundled-extension-version",
+      "release": "1.0.7",
+      "section": "Upgrading",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": null,
+      "text": "The bundled browser extension updates to `1.0.89` automatically.",
+      "quote": "The bundled browser extension updates to `1.0.89` automatically.",
+      "sentences": [
+        "The bundled browser extension updates to `1.0.89` automatically."
+      ],
+      "line": 66,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "coming-next",
+      "release": "1.0.7",
+      "section": "Upgrading",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Coming next",
+      "text": "Native iCloud Keychain and Touch ID passkey access with cross-device QR login on macOS awaits platform approval from Apple; companion apps for iOS and Android are planned next.",
+      "quote": "**Coming next.** Native iCloud Keychain and Touch ID passkey access with cross-device QR login on macOS awaits platform approval from Apple; companion apps for iOS and Android are planned next.",
+      "sentences": [
+        "Native iCloud Keychain and Touch ID passkey access with cross-device QR login on macOS awaits platform approval from Apple; companion apps for iOS and Android are planned next."
+      ],
+      "line": 67,
+      "is_claim": false,
+      "children": []
+    }
+  ],
+  "curated": false,
+  "needs_curation": true,
+  "uncurated_slugs": [
+    "most-automated-browser-tools-rely-on-remote",
+    "zero-open-debugging-ports",
+    "substantial-token-and-cost-savings",
+    "assume-prompt-leak-privacy-shielding",
+    "strict-origin-and-action-guardrails",
+    "live-human-oversight",
+    "offline-app-installer-and-disk-image-inspector",
+    "ready-to-deploy-santa-rule-packs",
+    "offline-configuration-profile-verifier-and-comparison",
+    "santa-lockdown-cold-start-hygiene",
+    "santa-v2026-11-readiness",
+    "one-clean-home-across-platforms",
+    "har-waterfall-inspector",
+    "schema-less-protobuf-wire-decoder",
+    "api-collection-importer",
+    "graphql-formatter-and-smarter-paste-cleanup",
+    "profile-diff-and-audit-proof-verifier",
+    "free-offline-proof-verifier",
+    "cardinal-agent-review-profile-0-1-evaluation",
+    "privacy-preserving-diagnostic-codes",
+    "new-right-click-card-fill",
+    "broader-checkout-detection",
+    "embedded-browser-parity",
+    "cleaner-container-switcher",
+    "more-reliable-ai-turns",
+    "durable-coding-agent-sessions",
+    "persistent-personal-browser-logins",
+    "local-reverse-delta-file-history",
+    "everyday-polish-and-recovery",
+    "faster-lighter-interface",
+    "stronger-isolation-and-redaction",
+    "boltex-apps",
+    "builders-challenge",
+    "security-bounty-and-responsible-disclosure",
+    "upgrade-in-place",
+    "bundled-extension-version"
+  ],
+  "registry_slugs_not_in_notes": [],
+  "counts": {
+    "claims": 36,
+    "top_level": 36,
+    "sub_bullets": 0,
+    "not_claims": 1,
+    "curated": 0
+  }
+}

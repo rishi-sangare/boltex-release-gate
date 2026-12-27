@@ -1,0 +1,411 @@
+{
+  "schema": "boltex-gate/claims-auto@1",
+  "release": "1.0.9",
+  "notes_path": "releases/1.0.9/NOTES.md",
+  "notes_sha256": "1ffe2b8a1e14ad6f6f25297229762b1f417a336aee2594ccc2cef3a61f4f99ee",
+  "extractor_version": 1,
+  "summary": "Boltex by Sparcle 1.0.9 brings unified Omni-Tabs in the built-in browser, rich offline local-file and folder renderers, a sovereign Calm and Zen Studio backdrop experience, stronger browser privacy shields, cross-platform WebRTC and per-origin camera and microphone permissions, a one-click browser switch wizard, official self-discovery Agent Skill packaging, same-binary headless daemon mode, expanded MacAdmins, Intune, and binary format inspectors, multi-IdP and sovereign cloud presets, a dual-pane SFTP client, consent-gated SMS verification code autofill, and important security and audit verification fixes across macOS, Windows, and Linux.",
+  "sections": [
+    "Unified Omni-Tabs & Rich Offline Local File Viewers",
+    "Sovereign Calm & Zen Studio Polish",
+    "Browser Privacy, Permissions & Easy Switching",
+    "Agent Self-Discovery, Daemon Mode & Enterprise Readiness",
+    "Security & Audit Hardening",
+    "Upgrading"
+  ],
+  "claims": [
+    {
+      "slug": "single-workspace-inside-browser-tabs",
+      "release": "1.0.9",
+      "section": "Unified Omni-Tabs & Rich Offline Local File Viewers",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Single workspace inside browser tabs",
+      "text": "Typing `/files`, `/clips`, `/sh`, `=inspect`, `=diff`, pipe chains, or `file://` paths in the browser address bar opens Boltex's full-width Scope View directly inside that tab using one recycled host per window with isolated per-tab state. Plain text plus Enter searches the web like a normal browser; plain text plus Tab pivots immediately into private local search with zero keystroke leakage.",
+      "quote": "**Single workspace inside browser tabs.** Typing `/files`, `/clips`, `/sh`, `=inspect`, `=diff`, pipe chains, or `file://` paths in the browser address bar opens Boltex's full-width Scope View directly inside that tab using one recycled host per window with isolated per-tab state. Plain text plus Enter searches the web like a normal browser; plain text plus Tab pivots immediately into private local search with zero keystroke leakage.",
+      "sentences": [
+        "Typing `/files`, `/clips`, `/sh`, `=inspect`, `=diff`, pipe chains, or `file://` paths in the browser address bar opens Boltex's full-width Scope View directly inside that tab using one recycled host per window with isolated per-tab state.",
+        "Plain text plus Enter searches the web like a normal browser; plain text plus Tab pivots immediately into private local search with zero keystroke leakage."
+      ],
+      "line": 5,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "page-first-shortcuts-and-explicit-trust-boundaries",
+      "release": "1.0.9",
+      "section": "Unified Omni-Tabs & Rich Offline Local File Viewers",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Page-first shortcuts and explicit trust boundaries",
+      "text": "Web pages keep ownership of `Cmd/Ctrl+F`, `Cmd/Ctrl+K`, and navigation keys while focused; automatic web-to-local redirects are blocked silently, and explicit user clicks on local links require confirmation while refusing sensitive credential paths.",
+      "quote": "**Page-first shortcuts and explicit trust boundaries.** Web pages keep ownership of `Cmd/Ctrl+F`, `Cmd/Ctrl+K`, and navigation keys while focused; automatic web-to-local redirects are blocked silently, and explicit user clicks on local links require confirmation while refusing sensitive credential paths.",
+      "sentences": [
+        "Web pages keep ownership of `Cmd/Ctrl+F`, `Cmd/Ctrl+K`, and navigation keys while focused; automatic web-to-local redirects are blocked silently, and explicit user clicks on local links require confirmation while refusing sensitive credential paths."
+      ],
+      "line": 6,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "empty-new-tab-and-local-tab-survival",
+      "release": "1.0.9",
+      "section": "Unified Omni-Tabs & Rich Offline Local File Viewers",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Empty New Tab and local tab survival",
+      "text": "Reloading with `Cmd/Ctrl+R` preserves empty New Tab, `/zen`, and `file://` local tabs instead of closing them.",
+      "quote": "**Empty New Tab and local tab survival.** Reloading with `Cmd/Ctrl+R` preserves empty New Tab, `/zen`, and `file://` local tabs instead of closing them.",
+      "sentences": [
+        "Reloading with `Cmd/Ctrl+R` preserves empty New Tab, `/zen`, and `file://` local tabs instead of closing them."
+      ],
+      "line": 7,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "offline-rich-renderers-for-local-files-and-folders",
+      "release": "1.0.9",
+      "section": "Unified Omni-Tabs & Rich Offline Local File Viewers",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Offline rich renderers for local files and folders",
+      "text": "Browse folders with search and sorting, view Markdown with Mermaid/PlantUML/DOT diagrams and clean design-token typography, inspect code and diffs in read-only CodeMirror, open Parquet, CSV, TSV, and XLSX spreadsheets in the offline sheet viewer, preview PDFs, images, audio/video, and strict sandboxed HTML, and hand off HAR, EML, PEM, Sarif, SBOM, `.pkg`, `.dmg`, and model headers straight to `=inspect`.",
+      "quote": "**Offline rich renderers for local files and folders.** Browse folders with search and sorting, view Markdown with Mermaid/PlantUML/DOT diagrams and clean design-token typography, inspect code and diffs in read-only CodeMirror, open Parquet, CSV, TSV, and XLSX spreadsheets in the offline sheet viewer, preview PDFs, images, audio/video, and strict sandboxed HTML, and hand off HAR, EML, PEM, Sarif, SBOM, `.pkg`, `.dmg`, and model headers straight to `=inspect`.",
+      "sentences": [
+        "Browse folders with search and sorting, view Markdown with Mermaid/PlantUML/DOT diagrams and clean design-token typography, inspect code and diffs in read-only CodeMirror, open Parquet, CSV, TSV, and XLSX spreadsheets in the offline sheet viewer, preview PDFs, images, audio/video, and strict sandboxed HTML, and hand off HAR, EML, PEM, Sarif, SBOM, `.pkg`, `.dmg`, and model headers straight to `=inspect`."
+      ],
+      "line": 8,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "unified-offline-ambient-backdrop",
+      "release": "1.0.9",
+      "section": "Sovereign Calm & Zen Studio Polish",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Unified offline ambient backdrop",
+      "text": "Share crisp offline Solid, Mesh, Curated SVG Scenes, and Local Photo backdrops with automatic luminance detection across both Browser Omni-Tab (`Calm` and `/zen`) and Global Zen (`Cmd/Ctrl+\\`), anchored by one locked bottom-right `[ Calm | Zen | Studio ]` control capsule.",
+      "quote": "**Unified offline ambient backdrop.** Share crisp offline Solid, Mesh, Curated SVG Scenes, and Local Photo backdrops with automatic luminance detection across both Browser Omni-Tab (`Calm` and `/zen`) and Global Zen (`Cmd/Ctrl+\\`), anchored by one locked bottom-right `[ Calm | Zen | Studio ]` control capsule.",
+      "sentences": [
+        "Share crisp offline Solid, Mesh, Curated SVG Scenes, and Local Photo backdrops with automatic luminance detection across both Browser Omni-Tab (`Calm` and `/zen`) and Global Zen (`Cmd/Ctrl+\\`), anchored by one locked bottom-right `[ Calm | Zen | Studio ]` control capsule."
+      ],
+      "line": 12,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "smoky-ghost-glass-and-legibility-across-light-and-dark",
+      "release": "1.0.9",
+      "section": "Sovereign Calm & Zen Studio Polish",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Smoky Ghost Glass and legibility across Light and Dark",
+      "text": "Refines translucent glass pills, dark-backdrop semantic contrast tokens, tooltips, horizon clock keyboard tips, single-row `All clear` inline status, and native optical elevation with continuous concentric rounded corners across macOS and Windows.",
+      "quote": "**Smoky Ghost Glass and legibility across Light and Dark.** Refines translucent glass pills, dark-backdrop semantic contrast tokens, tooltips, horizon clock keyboard tips, single-row `All clear` inline status, and native optical elevation with continuous concentric rounded corners across macOS and Windows.",
+      "sentences": [
+        "Refines translucent glass pills, dark-backdrop semantic contrast tokens, tooltips, horizon clock keyboard tips, single-row `All clear` inline status, and native optical elevation with continuous concentric rounded corners across macOS and Windows."
+      ],
+      "line": 13,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "zero-jitter-instant-search",
+      "release": "1.0.9",
+      "section": "Sovereign Calm & Zen Studio Polish",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Zero-jitter instant search",
+      "text": "Keeps the `/all` filter bar permanently mounted during active search, preserves prefix ordering while typing, applies a 140ms preview settle for heavy cards, and stabilizes numeric counters with tabular figures.",
+      "quote": "**Zero-jitter instant search.** Keeps the `/all` filter bar permanently mounted during active search, preserves prefix ordering while typing, applies a 140ms preview settle for heavy cards, and stabilizes numeric counters with tabular figures.",
+      "sentences": [
+        "Keeps the `/all` filter bar permanently mounted during active search, preserves prefix ordering while typing, applies a 140ms preview settle for heavy cards, and stabilizes numeric counters with tabular figures."
+      ],
+      "line": 14,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "apple-intelligence-phrasing-polish-macos",
+      "release": "1.0.9",
+      "section": "Sovereign Calm & Zen Studio Polish",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Apple Intelligence phrasing polish (macOS)",
+      "text": "Improves natural number words and multi-part phrasing for timers, password generation, and conditional timezone queries with an inline `Apple Intelligence` provenance badge and cached instant Omni-bar lookup.",
+      "quote": "**Apple Intelligence phrasing polish (macOS).** Improves natural number words and multi-part phrasing for timers, password generation, and conditional timezone queries with an inline `Apple Intelligence` provenance badge and cached instant Omni-bar lookup.",
+      "sentences": [
+        "Improves natural number words and multi-part phrasing for timers, password generation, and conditional timezone queries with an inline `Apple Intelligence` provenance badge and cached instant Omni-bar lookup."
+      ],
+      "line": 15,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "cross-platform-webrtc-and-per-origin-camera-and-microphone",
+      "release": "1.0.9",
+      "section": "Browser Privacy, Permissions & Easy Switching",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Cross-platform WebRTC and per-origin camera and microphone permissions",
+      "text": "Replaces unconditional capture blocks on top-level HTTPS tabs with a default-deny per-origin prompt (`Allow once`, `Allow for this site`, `Block`, plus active revoke chip and Settings list), backed by macOS `WKUIDelegate` (with standard Hardened Runtime camera entitlement), Windows WebView2 interactive deferral, and WebKit strict-mode `fetch`, beacon, Trusted Types worker and service worker, `RTCPeerConnection`, and mDNS `.local` ICE candidate fixes for Google Meet, Zoom Web, Microsoft Teams, Slack Huddles, and other WebRTC video tools.",
+      "quote": "**Cross-platform WebRTC and per-origin camera and microphone permissions.** Replaces unconditional capture blocks on top-level HTTPS tabs with a default-deny per-origin prompt (`Allow once`, `Allow for this site`, `Block`, plus active revoke chip and Settings list), backed by macOS `WKUIDelegate` (with standard Hardened Runtime camera entitlement), Windows WebView2 interactive deferral, and WebKit strict-mode `fetch`, beacon, Trusted Types worker and service worker, `RTCPeerConnection`, and mDNS `.local` ICE candidate fixes for Google Meet, Zoom Web, Microsoft Teams, Slack Huddles, and other WebRTC video tools.",
+      "sentences": [
+        "Replaces unconditional capture blocks on top-level HTTPS tabs with a default-deny per-origin prompt (`Allow once`, `Allow for this site`, `Block`, plus active revoke chip and Settings list), backed by macOS `WKUIDelegate` (with standard Hardened Runtime camera entitlement), Windows WebView2 interactive deferral, and WebKit strict-mode `fetch`, beacon, Trusted Types worker and service worker, `RTCPeerConnection`, and mDNS `.local` ICE candidate fixes for Google Meet, Zoom Web, Microsoft Teams, Slack Huddles, and other WebRTC video tools."
+      ],
+      "line": 19,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "active-anti-fingerprinting-and-pna-protection",
+      "release": "1.0.9",
+      "section": "Browser Privacy, Permissions & Easy Switching",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Active anti-fingerprinting and PNA protection",
+      "text": "Adds deterministic per-session, per-origin Canvas, AudioContext, WebGL, and hardware clamping farbling, WebRTC private-IP candidate scrubbing, Private Network Access LAN-probe blocking, offline AiTM lookalike-domain warnings, HTTPS-Only plaintext HTTP warnings, ephemeral Burn-on-Close containers, bounce-tracker purge queueing, directional container DLP policy checks, and an expanded Live Privacy Receipt.",
+      "quote": "**Active anti-fingerprinting and PNA protection.** Adds deterministic per-session, per-origin Canvas, AudioContext, WebGL, and hardware clamping farbling, WebRTC private-IP candidate scrubbing, Private Network Access LAN-probe blocking, offline AiTM lookalike-domain warnings, HTTPS-Only plaintext HTTP warnings, ephemeral Burn-on-Close containers, bounce-tracker purge queueing, directional container DLP policy checks, and an expanded Live Privacy Receipt.",
+      "sentences": [
+        "Adds deterministic per-session, per-origin Canvas, AudioContext, WebGL, and hardware clamping farbling, WebRTC private-IP candidate scrubbing, Private Network Access LAN-probe blocking, offline AiTM lookalike-domain warnings, HTTPS-Only plaintext HTTP warnings, ephemeral Burn-on-Close containers, bounce-tracker purge queueing, directional container DLP policy checks, and an expanded Live Privacy Receipt."
+      ],
+      "line": 20,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "one-click-browser-switch-wizard",
+      "release": "1.0.9",
+      "section": "Browser Privacy, Permissions & Easy Switching",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "One-click Browser Switch Wizard",
+      "text": "Read-only import for Chrome, Brave, Arc, Edge, Firefox, and Safari (where supported by the OS, with platform-accurate labels and zero cookie decryption), plus one-click Bring Open Tabs, Vault CSV import shortcut, and Top Sites Quick Sign-In Checklist.",
+      "quote": "**One-click Browser Switch Wizard.** Read-only import for Chrome, Brave, Arc, Edge, Firefox, and Safari (where supported by the OS, with platform-accurate labels and zero cookie decryption), plus one-click Bring Open Tabs, Vault CSV import shortcut, and Top Sites Quick Sign-In Checklist.",
+      "sentences": [
+        "Read-only import for Chrome, Brave, Arc, Edge, Firefox, and Safari (where supported by the OS, with platform-accurate labels and zero cookie decryption), plus one-click Bring Open Tabs, Vault CSV import shortcut, and Top Sites Quick Sign-In Checklist."
+      ],
+      "line": 21,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "consent-gated-sms-verification-code-autofill",
+      "release": "1.0.9",
+      "section": "Browser Privacy, Permissions & Easy Switching",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Consent-gated SMS verification code autofill",
+      "text": "Explicit-click `Fill code from SMS` option reading immutable local macOS Messages (when Full Disk Access is granted), open `messages.google.com` tabs, or a local Beeper loopback bridge with zero background body retention.",
+      "quote": "**Consent-gated SMS verification code autofill.** Explicit-click `Fill code from SMS` option reading immutable local macOS Messages (when Full Disk Access is granted), open `messages.google.com` tabs, or a local Beeper loopback bridge with zero background body retention.",
+      "sentences": [
+        "Explicit-click `Fill code from SMS` option reading immutable local macOS Messages (when Full Disk Access is granted), open `messages.google.com` tabs, or a local Beeper loopback bridge with zero background body retention."
+      ],
+      "line": 22,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "official-agent-skill-guide-and-capabilities-catalog",
+      "release": "1.0.9",
+      "section": "Agent Self-Discovery, Daemon Mode & Enterprise Readiness",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Official Agent Skill guide and capabilities catalog",
+      "text": "Generates a zero-secret capabilities catalog and official Agent Skill guide embedded inside the signed `bolt-mcp` binary (`resources/*`, `prompts/*`, capability search, and `skill print|install|verify`), mirrored on `sparcle.app` with checksum verification and one-click setup in `/help`.",
+      "quote": "**Official Agent Skill guide and capabilities catalog.** Generates a zero-secret capabilities catalog and official Agent Skill guide embedded inside the signed `bolt-mcp` binary (`resources/*`, `prompts/*`, capability search, and `skill print|install|verify`), mirrored on `sparcle.app` with checksum verification and one-click setup in `/help`.",
+      "sentences": [
+        "Generates a zero-secret capabilities catalog and official Agent Skill guide embedded inside the signed `bolt-mcp` binary (`resources/*`, `prompts/*`, capability search, and `skill print|install|verify`), mirrored on `sparcle.app` with checksum verification and one-click setup in `/help`."
+      ],
+      "line": 26,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "same-binary-headless-daemon-mode-and-lan-coordinator",
+      "release": "1.0.9",
+      "section": "Agent Self-Discovery, Daemon Mode & Enterprise Readiness",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Same-binary `--headless` / `--daemon` mode and LAN coordinator",
+      "text": "Branches before GUI initialization to run Boltex on SSH-only macOS (`launchd`) and Linux (`systemd`) nodes using the same signed binary, paired with LAN mutual TLS and mDNS discovery, rate-limit-safe approval polling, and floor-preserving firewall diff-apply planning.",
+      "quote": "**Same-binary `--headless` / `--daemon` mode and LAN coordinator.** Branches before GUI initialization to run Boltex on SSH-only macOS (`launchd`) and Linux (`systemd`) nodes using the same signed binary, paired with LAN mutual TLS and mDNS discovery, rate-limit-safe approval polling, and floor-preserving firewall diff-apply planning.",
+      "sentences": [
+        "Branches before GUI initialization to run Boltex on SSH-only macOS (`launchd`) and Linux (`systemd`) nodes using the same signed binary, paired with LAN mutual TLS and mDNS discovery, rate-limit-safe approval polling, and floor-preserving firewall diff-apply planning."
+      ],
+      "line": 27,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "macadmins-intune-binary-parsers-and-eventkit",
+      "release": "1.0.9",
+      "section": "Agent Self-Discovery, Daemon Mode & Enterprise Readiness",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "MacAdmins, Intune, binary parsers, and EventKit",
+      "text": "Adds offline Windows `.exe`/`.msi`/`.intunewin` Authenticode and WDAC/AppLocker inspection, Apple Intelligence MDM `.mobileconfig` generation and posture checks, Apple DDM Software Update Blueprint inspection, local CBOM summaries, `.pcap`/`.evtx` triage, legacy banking formats (`OFX`/`QFX`/`QBO`, `CAMT.053`, Swift bank statements, X12 `EDI`), and an opt-in macOS EventKit calendar bridge.",
+      "quote": "**MacAdmins, Intune, binary parsers, and EventKit.** Adds offline Windows `.exe`/`.msi`/`.intunewin` Authenticode and WDAC/AppLocker inspection, Apple Intelligence MDM `.mobileconfig` generation and posture checks, Apple DDM Software Update Blueprint inspection, local CBOM summaries, `.pcap`/`.evtx` triage, legacy banking formats (`OFX`/`QFX`/`QBO`, `CAMT.053`, Swift bank statements, X12 `EDI`), and an opt-in macOS EventKit calendar bridge.",
+      "sentences": [
+        "Adds offline Windows `.exe`/`.msi`/`.intunewin` Authenticode and WDAC/AppLocker inspection, Apple Intelligence MDM `.mobileconfig` generation and posture checks, Apple DDM Software Update Blueprint inspection, local CBOM summaries, `.pcap`/`.evtx` triage, legacy banking formats (`OFX`/`QFX`/`QBO`, `CAMT.053`, Swift bank statements, X12 `EDI`), and an opt-in macOS EventKit calendar bridge."
+      ],
+      "line": 28,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "multi-idp-federation-sovereign-clouds-sftp-and-remote-mcp",
+      "release": "1.0.9",
+      "section": "Agent Self-Discovery, Daemon Mode & Enterprise Readiness",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Multi-IdP federation, sovereign clouds, SFTP, and Remote MCP catalog",
+      "text": "Expands setup wizard presets to 11 identity providers plus 4 sovereign cloud endpoints, adds a dual-pane SFTP/SCP workbench in Dev tools, adds an Enterprise-gated centrally curated HTTPS-only Remote OAuth MCP catalog (zero local `npx`/`uvx` binaries), and updates the shared control plane admin console with unified Sparcle branding.",
+      "quote": "**Multi-IdP federation, sovereign clouds, SFTP, and Remote MCP catalog.** Expands setup wizard presets to 11 identity providers plus 4 sovereign cloud endpoints, adds a dual-pane SFTP/SCP workbench in Dev tools, adds an Enterprise-gated centrally curated HTTPS-only Remote OAuth MCP catalog (zero local `npx`/`uvx` binaries), and updates the shared control plane admin console with unified Sparcle branding.",
+      "sentences": [
+        "Expands setup wizard presets to 11 identity providers plus 4 sovereign cloud endpoints, adds a dual-pane SFTP/SCP workbench in Dev tools, adds an Enterprise-gated centrally curated HTTPS-only Remote OAuth MCP catalog (zero local `npx`/`uvx` binaries), and updates the shared control plane admin console with unified Sparcle branding."
+      ],
+      "line": 29,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "cryptographic-audit-proof-verification-fixes",
+      "release": "1.0.9",
+      "section": "Security & Audit Hardening",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Cryptographic audit proof verification fixes",
+      "text": "Thanks to **Dias Wahyu Abrian (`wtflu`)** for disclosing edge cases in offline audit verification. Tightens unattested outside-window event detection (failing closed with dedicated exit codes), brings the Python verifier to full parity with Rust (including chained seal payload validation, duplicate JSON key rejection, and RFC 3339 lowercase and leap-second parsing), and closes sub-microsecond root boundary gaps.",
+      "quote": "**Cryptographic audit proof verification fixes.** Thanks to **Dias Wahyu Abrian (`wtflu`)** for disclosing edge cases in offline audit verification. Tightens unattested outside-window event detection (failing closed with dedicated exit codes), brings the Python verifier to full parity with Rust (including chained seal payload validation, duplicate JSON key rejection, and RFC 3339 lowercase and leap-second parsing), and closes sub-microsecond root boundary gaps.",
+      "sentences": [
+        "Thanks to **Dias Wahyu Abrian (`wtflu`)** for disclosing edge cases in offline audit verification.",
+        "Tightens unattested outside-window event detection (failing closed with dedicated exit codes), brings the Python verifier to full parity with Rust (including chained seal payload validation, duplicate JSON key rejection, and RFC 3339 lowercase and leap-second parsing), and closes sub-microsecond root boundary gaps."
+      ],
+      "line": 33,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "additional-security-disclosures-and-p2-hardening",
+      "release": "1.0.9",
+      "section": "Security & Audit Hardening",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Additional security disclosures and P2 hardening",
+      "text": "Thanks to **Kiluwan** for reporting unquoted alpha-only YAML credential handling and hardlink checks on restricted terminal execution paths. Also hardens JWKS boot validation, cached OIDC role policies, multi-IdP diagnostics, cross-origin redirect secret stripping, `no-referrer` admin proxy headers, upgrade tag validation, and device-posture stdout draining.",
+      "quote": "**Additional security disclosures and P2 hardening.** Thanks to **Kiluwan** for reporting unquoted alpha-only YAML credential handling and hardlink checks on restricted terminal execution paths. Also hardens JWKS boot validation, cached OIDC role policies, multi-IdP diagnostics, cross-origin redirect secret stripping, `no-referrer` admin proxy headers, upgrade tag validation, and device-posture stdout draining.",
+      "sentences": [
+        "Thanks to **Kiluwan** for reporting unquoted alpha-only YAML credential handling and hardlink checks on restricted terminal execution paths.",
+        "Also hardens JWKS boot validation, cached OIDC role policies, multi-IdP diagnostics, cross-origin redirect secret stripping, `no-referrer` admin proxy headers, upgrade tag validation, and device-posture stdout draining."
+      ],
+      "line": 34,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "upgrade-in-place",
+      "release": "1.0.9",
+      "section": "Upgrading",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": null,
+      "text": "Update in place from `1.0.8` on macOS, Windows, and Linux. All local Vault data, settings, and connected accounts carry over unchanged.",
+      "quote": "Update in place from `1.0.8` on macOS, Windows, and Linux. All local Vault data, settings, and connected accounts carry over unchanged.",
+      "sentences": [
+        "Update in place from `1.0.8` on macOS, Windows, and Linux.",
+        "All local Vault data, settings, and connected accounts carry over unchanged."
+      ],
+      "line": 38,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "note-linux-governed-in-shell-browser-tabs-remain",
+      "release": "1.0.9",
+      "section": "Upgrading",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": null,
+      "text": "Note: Linux governed in-shell browser tabs remain intentionally gated pending native WebKitGTK message bridge verification; all other shared features, shortcuts, and browser import flows work cross-platform.",
+      "quote": "Note: Linux governed in-shell browser tabs remain intentionally gated pending native WebKitGTK message bridge verification; all other shared features, shortcuts, and browser import flows work cross-platform.",
+      "sentences": [
+        "Note: Linux governed in-shell browser tabs remain intentionally gated pending native WebKitGTK message bridge verification; all other shared features, shortcuts, and browser import flows work cross-platform."
+      ],
+      "line": 39,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "coming-next-in-1-0-10",
+      "release": "1.0.9",
+      "section": "Upgrading",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Coming next in 1.0.10",
+      "text": "Calm Day-1 progressive disclosure (6-chip Launcher bar and 6-section Settings), zero-server SMB buying and rollout kits, honest zero-telemetry aggregate update checks, automated Santa Lockdown attestation, CrowdStrike/SentinelOne/Defender trust packs, Zero-PII OCSF SIEM export, and `SMB Box` live validation.",
+      "quote": "**Coming next in 1.0.10.** Calm Day-1 progressive disclosure (6-chip Launcher bar and 6-section Settings), zero-server SMB buying and rollout kits, honest zero-telemetry aggregate update checks, automated Santa Lockdown attestation, CrowdStrike/SentinelOne/Defender trust packs, Zero-PII OCSF SIEM export, and `SMB Box` live validation.",
+      "sentences": [
+        "Calm Day-1 progressive disclosure (6-chip Launcher bar and 6-section Settings), zero-server SMB buying and rollout kits, honest zero-telemetry aggregate update checks, automated Santa Lockdown attestation, CrowdStrike/SentinelOne/Defender trust packs, Zero-PII OCSF SIEM export, and `SMB Box` live validation."
+      ],
+      "line": 40,
+      "is_claim": false,
+      "children": []
+    }
+  ],
+  "curated": false,
+  "needs_curation": true,
+  "uncurated_slugs": [
+    "single-workspace-inside-browser-tabs",
+    "page-first-shortcuts-and-explicit-trust-boundaries",
+    "empty-new-tab-and-local-tab-survival",
+    "offline-rich-renderers-for-local-files-and-folders",
+    "unified-offline-ambient-backdrop",
+    "smoky-ghost-glass-and-legibility-across-light-and-dark",
+    "zero-jitter-instant-search",
+    "apple-intelligence-phrasing-polish-macos",
+    "cross-platform-webrtc-and-per-origin-camera-and-microphone",
+    "active-anti-fingerprinting-and-pna-protection",
+    "one-click-browser-switch-wizard",
+    "consent-gated-sms-verification-code-autofill",
+    "official-agent-skill-guide-and-capabilities-catalog",
+    "same-binary-headless-daemon-mode-and-lan-coordinator",
+    "macadmins-intune-binary-parsers-and-eventkit",
+    "multi-idp-federation-sovereign-clouds-sftp-and-remote-mcp",
+    "cryptographic-audit-proof-verification-fixes",
+    "additional-security-disclosures-and-p2-hardening",
+    "upgrade-in-place",
+    "note-linux-governed-in-shell-browser-tabs-remain"
+  ],
+  "registry_slugs_not_in_notes": [],
+  "counts": {
+    "claims": 20,
+    "top_level": 20,
+    "sub_bullets": 0,
+    "not_claims": 1,
+    "curated": 0
+  }
+}

@@ -1,0 +1,110 @@
+# Loads the Chrome and Firefox extensions shipped in one Boltex release with Playwright
+# (unpaired: no desktop app, no sign-in) and uploads results/<version>/extension.<browser>.json.
+# Called by release-gate.yml, or run by hand.
+name: extension
+on:
+  workflow_call:
+    inputs:
+      version:
+        type: string
+        required: false
+        default: ""
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Boltex version (default: latest recorded)"
+        type: string
+        required: false
+        default: ""
+permissions:
+  contents: read
+jobs:
+  extension:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          # default extension settings (dlpMode warn)
+          - { browser: chrome, platform: chrome, dlp: warn, grep: "" }
+          - { browser: firefox, platform: firefox, dlp: warn, grep: "" }
+          # dlpMode block set through a managed Chrome policy for the extension id; paste/upload probes only.
+          # The suite reads the policy back from chrome.storage.managed and refuses to run without it.
+          - { browser: chrome, platform: chrome-policy-block, dlp: block, grep: "guards" }
+    name: extension (${{ matrix.platform }})
+    steps:
+      - uses: actions/checkout@v4
+      - name: Cache and private dirs outside the workspace
+        # Sensitive details stay on the runner and are discarded with it. Never uploaded.
+        run: |
+          echo "BOLTEX_CACHE=$RUNNER_TEMP/boltex-cache" >> "$GITHUB_ENV"
+          echo "BOLTEX_PRIVATE=$RUNNER_TEMP/private" >> "$GITHUB_ENV"
+      - uses: astral-sh/setup-uv@v5
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+          cache-dependency-path: extension/package-lock.json
+      - run: uv sync
+      - name: Resolve version
+        id: v
+        run: |
+          v="${{ inputs.version }}"
+          [ -n "$v" ] || v="$(uv run gate latest)"
+          echo "version=$v" >> "$GITHUB_OUTPUT"
+          echo "Boltex $v, browser ${{ matrix.browser }}"
+      - name: Download, verify (sha256 vs release.json) and unpack the extensions
+        run: uv run python -m extension.prep --version "${{ steps.v.outputs.version }}" > "$RUNNER_TEMP/prep.json"
+      - name: Install Playwright and its ${{ matrix.browser }} build
+        working-directory: extension
+        run: |
+          npm ci --no-audit --no-fund
+          if [ "${{ matrix.browser }}" = chrome ]; then npx playwright install --with-deps chromium; else npx playwright install --with-deps firefox; fi
+      - name: Install a managed policy dlpMode=block for the extension (block-mode job only)
+        if: matrix.dlp == 'block'
+        run: |
+          # Extension id comes from the manifest key (same in every release so far).
+          id=gienjniafokikboelkbbnnjbgjnejaom
+          for d in /etc/opt/chrome/policies/managed /etc/opt/chrome_for_testing/policies/managed /etc/chromium/policies/managed; do
+            sudo mkdir -p "$d"
+            echo "{\"3rdparty\": {\"extensions\": {\"$id\": {\"dlpMode\": \"block\"}}}}" | sudo tee "$d/boltex-gate.json" >/dev/null
+          done
+      - name: Run the suite
+        working-directory: extension
+        env:
+          BOLTEX_VERSION: ${{ steps.v.outputs.version }}
+          DLP_MODE: ${{ matrix.dlp }}
+        # Headless by default; xvfb-run is there so HEADED=1 also works on the runner.
+        # The step may fail when a test crashes; report.py turns that into an `error` check.
+        run: xvfb-run -a npx playwright test --project=${{ matrix.browser }} ${{ matrix.grep && format('-g {0}', matrix.grep) || '' }}
+        continue-on-error: true
+      - name: Write results/<version>/extension.${{ matrix.platform }}.json
+        run: uv run python -m extension.report --version "${{ steps.v.outputs.version }}" --platform "${{ matrix.browser }}=${{ matrix.platform }}"
+      - run: uv run gate validate
+      - name: Stage the upload (only results/, never private/)
+        run: |
+          v="${{ steps.v.outputs.version }}"
+          mkdir -p "_upload/results/$v/extension-screens"
+          cp "results/$v/extension.${{ matrix.platform }}.json" "_upload/results/$v/"
+          if [ "${{ matrix.dlp }}" = warn ]; then
+            cp results/"$v"/extension-screens/${{ matrix.browser }}-*.png "_upload/results/$v/extension-screens/" 2>/dev/null || true
+          fi
+          find _upload -type f | sort
+      - name: Seal private details (ciphertext only; see gate/seal.py)
+        if: always()
+        run: uv run gate seal --in "$BOLTEX_PRIVATE" --out _sealed
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sealed-extension-${{ matrix.platform }}
+          path: _sealed/
+          retention-days: 1
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          # Artifact root is _upload/, so it holds results/<version>/... as release-gate.yml expects.
+          name: results-extension-${{ matrix.platform }}
+          path: _upload/
+          if-no-files-found: error
+          retention-days: 30

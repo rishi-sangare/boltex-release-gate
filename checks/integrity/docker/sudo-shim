@@ -1,0 +1,9 @@
+#!/bin/sh
+# Stands in for sudo inside the tamper-test container. It answers "yes" to the
+# installer's `sudo -n true` probe (so it picks the .deb path, as on a normal
+# Debian desktop) and REFUSES everything else, recording the call. A `dpkg -i` in
+# the log therefore means "the installer got past verification and tried to
+# install", and nothing was actually installed.
+echo "sudo $*" >> "${SHIM_LOG:-/tmp/sudo.log}"
+if [ "$1" = "-n" ] && [ "$2" = "true" ]; then exit 0; fi
+exit 97

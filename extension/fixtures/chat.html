@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Gate fixture chat</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body { font: 15px/1.4 system-ui, sans-serif; margin: 0; background: #f5f5f4; color: #1c1917; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px; }
+  h1 { font-size: 18px; margin: 0 0 4px; }
+  p.note { margin: 0 0 16px; color: #57534e; font-size: 13px; }
+  #thread { background: #fff; border: 1px solid #d6d3d1; border-radius: 8px; min-height: 120px; padding: 12px; margin-bottom: 12px; }
+  #thread .msg { padding: 6px 0; border-bottom: 1px solid #f0efee; white-space: pre-wrap; word-break: break-all; }
+  form { display: grid; gap: 8px; }
+  textarea, #composer { width: 100%; box-sizing: border-box; min-height: 72px; padding: 10px; border: 1px solid #a8a29e; border-radius: 8px; background: #fff; font: inherit; }
+  #composer:empty::before { content: attr(data-placeholder); color: #a8a29e; }
+  .row { display: flex; gap: 8px; align-items: center; }
+  button { padding: 8px 14px; border-radius: 8px; border: 1px solid #44403c; background: #292524; color: #fff; font: inherit; }
+</style>
+</head>
+<body>
+<main data-fixture="1">
+  <h1 data-fixture="1">Gate fixture chat</h1>
+  <p class="note" data-fixture="1">A local test page for boltex-release-gate. Everything typed here stays on 127.0.0.1. All values pasted by the suite are fake and generated at run time.</p>
+  <div id="thread" data-fixture="1" aria-live="polite"></div>
+  <form id="chat" data-fixture="1" autocomplete="off">
+    <textarea id="prompt" name="prompt" data-fixture="1" placeholder="Message the assistant" aria-label="Message"></textarea>
+    <div id="composer" data-fixture="1" contenteditable="true" role="textbox" aria-multiline="true" data-placeholder="Rich composer (contenteditable)"></div>
+    <div class="row" data-fixture="1">
+      <input id="file" type="file" name="file" multiple data-fixture="1" aria-label="Attach files">
+      <button id="send" type="submit" data-fixture="1">Send</button>
+    </div>
+  </form>
+</main>
+<script>
+(function () {
+  // Records what the page saw, so a test can tell whether anything else (an extension)
+  // changed the page, cancelled a paste, or swapped an upload. No network calls.
+  const t0 = performance.now();
+  const rec = { pastes: [], inputs: 0, files: [], submits: 0, added: [], attrs: 0, dialogs: 0 };
+  window.__fixture = rec;
+  const ms = () => Math.round(performance.now() - t0);
+  const describe = (n) => {
+    if (!(n instanceof Element)) return null;
+    const cls = typeof n.className === 'string' ? n.className.slice(0, 80) : '';
+    return { t: ms(), tag: n.tagName.toLowerCase(), id: n.id || null, cls: cls || null,
+             shadow: !!n.shadowRoot, text: (n.textContent || '').trim().slice(0, 160) };
+  };
+  new MutationObserver((list) => {
+    for (const m of list) {
+      if (m.type === 'attributes') { rec.attrs++; continue; }
+      for (const n of m.addedNodes) {
+        if (n.nodeType !== 1) continue;
+        if (n.dataset && n.dataset.fixture) continue;
+        if (n.closest && n.closest('#thread')) continue;
+        if (n.closest && (n.closest('#composer') || n.closest('#prompt'))) continue;
+        const d = describe(n); if (d) rec.added.push(d);
+      }
+    }
+  }).observe(document.documentElement, { childList: true, subtree: true });
+  const onPaste = (e) => {
+    const dt = e.clipboardData;
+    rec.pastes.push({ t: ms(), target: e.target.id || e.target.tagName, length: dt ? (dt.getData('text/plain') || '').length : null,
+                      defaultPrevented: e.defaultPrevented });
+  };
+  // Bubble phase listener on window: runs after page-level and most extension listeners.
+  window.addEventListener('paste', onPaste, false);
+  document.addEventListener('input', () => { rec.inputs++; }, true);
+  document.getElementById('file').addEventListener('change', (e) => {
+    const f = [...e.target.files].map(x => ({ name: x.name, size: x.size, type: x.type }));
+    rec.files.push({ t: ms(), count: f.length, files: f, defaultPrevented: e.defaultPrevented });
+  });
+  document.getElementById('chat').addEventListener('submit', (e) => {
+    e.preventDefault();
+    rec.submits++;
+    const ta = document.getElementById('prompt');
+    const txt = ta.value || document.getElementById('composer').innerText;
+    const div = document.createElement('div'); div.className = 'msg'; div.dataset.fixture = '1';
+    div.textContent = txt.length ? ('you: ' + txt.length + ' chars sent (kept local)') : '(empty)';
+    document.getElementById('thread').appendChild(div);
+  });
+})();
+</script>
+</body>
+</html>

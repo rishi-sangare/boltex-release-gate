@@ -1,0 +1,186 @@
+{
+  "schema": "boltex-gate/result@1",
+  "fixture": true,
+  "suite": "masking",
+  "version": "1.0.12",
+  "platform": "any",
+  "started_at": "2026-12-27T10:22:00Z",
+  "finished_at": "2026-12-27T10:28:30Z",
+  "duration_s": 390.0,
+  "gate_commit": "fixture-0000000000000000000000000000000000",
+  "runner": {
+    "os": "linux",
+    "os_release": "6.8.0-1017-azure",
+    "arch": "x86_64",
+    "ci": true,
+    "runner_name": "fixture-ubuntu-24.04",
+    "run_url": null
+  },
+  "summary": {
+    "pass": 7,
+    "fail": 0,
+    "warn": 3,
+    "skip": 0,
+    "manual": 0,
+    "error": 0
+  },
+  "checks": [
+    {
+      "id": "masking.recall.aws-access-key",
+      "title": "Masking recall for aws-access-key",
+      "status": "pass",
+      "asset": null,
+      "expected": ">= 0.95",
+      "actual": 1.0,
+      "metrics": {
+        "recall": 1.0,
+        "count": 120
+      },
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.recall.github-pat",
+      "title": "Masking recall for github-pat",
+      "status": "pass",
+      "asset": null,
+      "expected": ">= 0.95",
+      "actual": 0.98,
+      "metrics": {
+        "recall": 0.98,
+        "count": 120
+      },
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.recall.jwt",
+      "title": "Masking recall for jwt",
+      "status": "warn",
+      "asset": null,
+      "expected": ">= 0.95",
+      "actual": 0.917,
+      "metrics": {
+        "recall": 0.917,
+        "count": 120
+      },
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.recall.openai-key",
+      "title": "Masking recall for openai-key",
+      "status": "pass",
+      "asset": null,
+      "expected": ">= 0.95",
+      "actual": 1.0,
+      "metrics": {
+        "recall": 1.0,
+        "count": 120
+      },
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.recall.private-key-pem",
+      "title": "Masking recall for private-key-pem",
+      "status": "pass",
+      "asset": null,
+      "expected": ">= 0.95",
+      "actual": 1.0,
+      "metrics": {
+        "recall": 1.0,
+        "count": 120
+      },
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.recall.slack-token",
+      "title": "Masking recall for slack-token",
+      "status": "pass",
+      "asset": null,
+      "expected": ">= 0.95",
+      "actual": 0.96,
+      "metrics": {
+        "recall": 0.96,
+        "count": 120
+      },
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.recall.stripe-key",
+      "title": "Masking recall for stripe-key",
+      "status": "pass",
+      "asset": null,
+      "expected": ">= 0.95",
+      "actual": 1.0,
+      "metrics": {
+        "recall": 1.0,
+        "count": 120
+      },
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.recall.generic-password",
+      "title": "Masking recall for generic-password",
+      "status": "warn",
+      "asset": null,
+      "expected": ">= 0.95",
+      "actual": 0.94,
+      "metrics": {
+        "recall": 0.94,
+        "count": 120
+      },
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.fpr",
+      "title": "False positive rate on benign look-alikes",
+      "status": "pass",
+      "asset": null,
+      "expected": "<= 0.02",
+      "actual": 0.008,
+      "metrics": {
+        "fpr": 0.008,
+        "count": 500
+      },
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "masking.leak.fixture-placeholder",
+      "status": "warn",
+      "title": "Withheld pending coordinated disclosure",
+      "sensitive": true,
+      "notes": "Details are kept private and reported to Sparcle's security contact only.",
+      "asset": null,
+      "expected": null,
+      "actual": null,
+      "metrics": {},
+      "evidence": [],
+      "duration_ms": null
+    }
+  ]
+}

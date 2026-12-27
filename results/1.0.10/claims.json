@@ -1,0 +1,793 @@
+{
+  "schema": "boltex-gate/result@1",
+  "suite": "claims",
+  "version": "1.0.10",
+  "platform": "any",
+  "started_at": "2026-12-27T17:45:08Z",
+  "finished_at": "2026-12-27T17:45:08Z",
+  "duration_s": 0.0,
+  "gate_commit": "1ef564f779a4ccfc92152d9c2e20739a4ebb42cd",
+  "runner": {
+    "os": "darwin",
+    "os_release": "27.0.0",
+    "arch": "arm64",
+    "ci": false,
+    "runner_name": "local:Mac*",
+    "run_url": null
+  },
+  "summary": {
+    "pass": 2,
+    "fail": 0,
+    "warn": 1,
+    "skip": 9,
+    "manual": 13,
+    "error": 0
+  },
+  "checks": [
+    {
+      "id": "claims.1.0.10.boltex-signed-security-and-filter-pack",
+      "title": "Boltex Signed Security & Filter Pack",
+      "status": "skip",
+      "asset": null,
+      "expected": "On a fresh install with packet capture on the runner, opening 25 canary URLs (random labels under a reserved .test domain mapped to a local web server) in Boltex Browser and typing them in the Launcher causes no DNS query and no TLS SNI for any host other than the canary hosts and the pack update host, and no captured request line or query string contains a canary label.",
+      "actual": {
+        "claim_status": "untested-yet",
+        "category": "privacy/egress",
+        "items": {
+          "masking.egress.url-lookups": "notrun"
+        }
+      },
+      "metrics": {
+        "items": 1,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 1,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: checks every link locally in memory. Your URLs and browsing history never leave your machine.",
+        "notes: releases/1.0.10/NOTES.md line 6",
+        "[notrun] masking.egress.url-lookups: check not run yet"
+      ],
+      "notes": "check not run yet: masking.egress.url-lookups; manual steps in claims/registry.yaml",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.10.live-warnings-while-typing-and-before-navigation",
+      "title": "Live warnings while typing and before navigation",
+      "status": "manual",
+      "asset": null,
+      "expected": "For 8 spoof patterns typed into both the Boltex Browser address bar and the Launcher (16 cells), every cell shows the inline warning while typing, and pressing Enter shows the confirmation dialog with the safe option focused.",
+      "actual": {
+        "claim_status": "manual",
+        "category": "security",
+        "items": {}
+      },
+      "metrics": {
+        "items": 0,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: Shows an inline warning banner while typing, blocks navigation with a clear confirmation dialog defaulting to the safe option",
+        "notes: releases/1.0.10/NOTES.md line 7"
+      ],
+      "notes": "manual: 16 of 16 cells warn while typing; every Enter shows the dialog with the safe option focused; override and escape both work. (steps: claims/registry.yaml, slug live-warnings-while-typing-and-before-navigation)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.10.clear-homograph-breakdown-in-launcher",
+      "title": "Clear homograph breakdown in Launcher",
+      "status": "manual",
+      "asset": null,
+      "expected": "The Launcher preview for a look-alike URL shows the spoofed characters marked, the Punycode host, and both actions.",
+      "actual": {
+        "claim_status": "manual",
+        "category": "UI/visual",
+        "items": {}
+      },
+      "metrics": {
+        "items": 0,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: see the spoofed characters, the actual destination host, and clear actions to open the real site or copy the clean plain URL",
+        "notes: releases/1.0.10/NOTES.md line 8"
+      ],
+      "notes": "manual: The preview marks the Cyrillic character, shows the real xn-- host, and offers Open real site and Copy clean URL; Copy puts the plain ASCII-safe URL on the clipboard. (steps: claims/registry.yaml, slug clear-homograph-breakdown-in-launcher)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.10.default-on-controls-in-settings",
+      "title": "Default-on controls in Settings",
+      "status": "manual",
+      "asset": null,
+      "expected": "On a fresh profile the toggle is on, the pack status row and Update lists now button exist at the stated path, and with outbound traffic blocked the shield still flags a known look-alike.",
+      "actual": {
+        "claim_status": "manual",
+        "category": "security",
+        "items": {}
+      },
+      "metrics": {
+        "items": 0,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: Adds an **Offline threat & phishing shield** toggle (default on)",
+        "notes: releases/1.0.10/NOTES.md line 9"
+      ],
+      "notes": "manual: Toggle on by default; status row and button present; with outbound blocked there are no refresh error dialogs and the look-alike still warns. (steps: claims/registry.yaml, slug default-on-controls-in-settings)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.10.major-local-database-disk-savings",
+      "title": "Major local database disk savings",
+      "status": "manual",
+      "asset": null,
+      "expected": "After the same scripted workload on 1.0.9 and 1.0.10 (same machine, fresh profiles), the local database directory of 1.0.10 is at least 10% smaller, and after 24 hours idle it has grown by less than 5% of its size.",
+      "actual": {
+        "claim_status": "manual",
+        "category": "performance",
+        "items": {}
+      },
+      "metrics": {
+        "items": 0,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: Drops a redundant background index, bounds per-session growth caps, and adds safe automatic bloat reclamation",
+        "notes: releases/1.0.10/NOTES.md line 13"
+      ],
+      "notes": "manual: 1.0.10 at least 10% smaller than 1.0.9 for the same workload, and under 5% growth over 24 hours idle. (steps: claims/registry.yaml, slug major-local-database-disk-savings)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.10.lower-idle-memory-and-zero-background-leaks",
+      "title": "Lower idle memory and zero background leaks",
+      "status": "skip",
+      "asset": null,
+      "expected": "On each platform, idle RSS mean (all Boltex processes summed) of 1.0.10 is at least 5% below 1.0.9, measured by the matrix suite on the same runner type. A smaller reduction is reported as partly; no reduction or an increase is a failure.",
+      "actual": {
+        "claim_status": "untested-yet",
+        "category": "performance",
+        "items": {
+          "matrix.idle.ram:idle_rss_mb_mean": "notrun"
+        }
+      },
+      "metrics": {
+        "items": 1,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 1,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: unloads them automatically after 2 minutes of idle time, removes eager boot warmup",
+        "notes: releases/1.0.10/NOTES.md line 14",
+        "[notrun] matrix.idle.ram: check not run yet"
+      ],
+      "notes": "check not run yet: matrix.idle.ram:idle_rss_mb_mean; manual steps in claims/registry.yaml",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.10.lower-idle-cpu",
+      "title": "Lower idle CPU",
+      "status": "skip",
+      "asset": null,
+      "expected": "On each platform, idle CPU mean of 1.0.10 is at least 10% (relative) below 1.0.9 on the same runner type.",
+      "actual": {
+        "claim_status": "untested-yet",
+        "category": "performance",
+        "items": {
+          "matrix.idle.cpu:idle_cpu_pct_mean": "notrun"
+        }
+      },
+      "metrics": {
+        "items": 1,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 1,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: Buckets non-urgent relative timestamps to a 60-second cadence instead of repainting every second",
+        "notes: releases/1.0.10/NOTES.md line 15",
+        "[notrun] matrix.idle.cpu: check not run yet"
+      ],
+      "notes": "check not run yet: matrix.idle.cpu:idle_cpu_pct_mean",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.10.quieter-cleaner-logs",
+      "title": "Quieter, cleaner logs",
+      "status": "skip",
+      "asset": null,
+      "expected": "After the masking corpus run, none of the generated fake secrets appears in any file under Boltex's log and diagnostics directories (exact and base64 forms).",
+      "actual": {
+        "claim_status": "untested-yet",
+        "category": "privacy/egress",
+        "items": {
+          "masking.logs.secrets": "notrun"
+        }
+      },
+      "metrics": {
+        "items": 1,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 1,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: strips sensitive payload fields from structured diagnostics",
+        "notes: releases/1.0.10/NOTES.md line 16",
+        "[notrun] masking.logs.secrets: check not run yet"
+      ],
+      "notes": "check not run yet: masking.logs.secrets; manual steps in claims/registry.yaml",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.10.smaller-macos-downloads-and-leaner-release-builds",
+      "title": "Smaller macOS downloads and leaner release builds",
+      "status": "pass",
+      "asset": null,
+      "expected": "Both macOS .dmg files are at least 5% smaller than in 1.0.9; at least 95% of each .dmg's compressed bytes are in UDIF LZMA (ULMO) blocks; the Apple Silicon .pkg and updater bundle (whose compression did not change) are at least 1% smaller, which is the \"removed runtime weight\".",
+      "actual": {
+        "claim_status": "verified",
+        "category": "performance",
+        "items": {
+          "dmg-smaller": "pass",
+          "static.dmg-compression": "pass",
+          "apple-silicon-payload-smaller": "pass"
+        }
+      },
+      "metrics": {
+        "items": 3,
+        "items_pass": 3,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0,
+        "installer-size-delta.size_change_pct.darwin-aarch64.dmg": -24.96,
+        "installer-size-delta.size_change_pct.darwin-x86_64.dmg": -17.27,
+        "dmg-compression.lzma_share.darwin-aarch64": 1.0,
+        "dmg-compression.lzma_share.darwin-x86_64": 1.0,
+        "dmg-compression.lzma_share_previous.darwin-aarch64": 0.0,
+        "dmg-compression.lzma_share_previous.darwin-x86_64": 0.0,
+        "installer-size-delta.size_change_pct.darwin-aarch64.app.tar.gz": -4.77,
+        "installer-size-delta.size_change_pct.darwin-aarch64.pkg": -4.77
+      },
+      "evidence": [
+        "quote: Moves macOS installers to native Apple LZMA compression and removes unused runtime weight from default Apple Silicon builds",
+        "notes: releases/1.0.10/NOTES.md line 17",
+        "[pass] static.installer-size-delta: pass: 2 of 2 assets at least 5% smaller than in 1.0.9",
+        "    static.installer-size-delta: Bolt-Enterprise-1.0.10-aarch64-apple-darwin.dmg: 99381612 bytes vs Bolt-Enterprise-1.0.9-aarch64-apple-darwin.dmg 132439994 bytes (-24.96%)",
+        "    static.installer-size-delta: Bolt-Enterprise-1.0.10-x86_64-apple-darwin.dmg: 103195603 bytes vs Bolt-Enterprise-1.0.9-x86_64-apple-darwin.dmg 124730696 bytes (-17.27%)",
+        "[pass] static.dmg-compression: pass: 2 of 2 macOS .dmg files are ULMO (lzma)",
+        "    static.dmg-compression: Bolt-Enterprise-1.0.10-aarch64-apple-darwin.dmg: format ULMO, 100.0% of compressed bytes in lzma blocks (chunks: {'lzma': 360, 'end': 7, 'ignore': 5, 'zero-fill': 11})",
+        "    static.dmg-compression: Bolt-Enterprise-1.0.10-x86_64-apple-darwin.dmg: format ULMO, 100.0% of compressed bytes in lzma blocks (chunks: {'lzma': 357, 'end': 8, 'ignore': 6, 'zero-fill': 9})",
+        "    static.dmg-compression: Bolt-Enterprise-1.0.9-aarch64-apple-darwin.dmg: format UDZO, 0.0% of compressed bytes in lzma blocks (chunks: {'zlib': 346, 'end': 8, 'ignore': 6, 'zero-fill': 11, 'raw': 27})",
+        "    static.dmg-compression: Bolt-Enterprise-1.0.9-x86_64-apple-darwin.dmg: format UDZO, 0.0% of compressed bytes in lzma blocks (chunks: {'zlib': 328, 'end': 8, 'ignore': 6, 'zero-fill': 9, 'raw': 27})",
+        "[pass] static.installer-size-delta: pass: 2 of 2 assets at least 1% smaller than in 1.0.9",
+        "    static.installer-size-delta: Bolt-Enterprise-1.0.10-aarch64-apple-darwin.app.tar.gz: 124631186 bytes vs Bolt-Enterprise-1.0.9-aarch64-apple-darwin.app.tar.gz 130874666 bytes (-4.77%)",
+        "    static.installer-size-delta: Bolt-Enterprise-1.0.10-aarch64-apple-darwin.pkg: 124722285 bytes vs Bolt-Enterprise-1.0.9-aarch64-apple-darwin.pkg 130963179 bytes (-4.77%)"
+      ],
+      "notes": "all automated checks passed",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.10.60fps-zen-and-mode-transitions",
+      "title": "60fps Zen and mode transitions",
+      "status": "manual",
+      "asset": null,
+      "expected": "In a 60 fps capture of 10 Zen to Full and 10 Full to Zen transitions, the window frame never moves backwards between consecutive frames and no transition drops more than 2 frames.",
+      "actual": {
+        "claim_status": "manual",
+        "category": "UI/visual",
+        "items": {}
+      },
+      "metrics": {
+        "items": 0,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: Eliminates geometry jitter when switching between Zen and Full modes",
+        "notes: releases/1.0.10/NOTES.md line 21"
+      ],
+      "notes": "manual: 0 backward moves, at most 2 repeated frames per transition, and the Zen rim stays visible on a dark backdrop. (steps: claims/registry.yaml, slug 60fps-zen-and-mode-transitions)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.10.refined-quiet-view-and-center-search-bar",
+      "title": "Refined Quiet View and Center Search Bar",
+      "status": "manual",
+      "asset": null,
+      "expected": "Quiet View shows the center search bar above the Zen Tab, Zen stays vertically centered across transitions, weather is gone, the three shared toggles exist, and Enter and Tab behave the same on launcher queries.",
+      "actual": {
+        "claim_status": "manual",
+        "category": "UI/visual",
+        "items": {}
+      },
+      "metrics": {
+        "items": 0,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: Adds a taller, bolder center search bar above the Zen Tab, centers Zen vertically across transitions",
+        "notes: releases/1.0.10/NOTES.md line 22"
+      ],
+      "notes": "manual: All checks hold. (steps: claims/registry.yaml, slug refined-quiet-view-and-center-search-bar)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.10.inline-tab-folders-with-zero-shift",
+      "title": "Inline tab folders with zero shift",
+      "status": "manual",
+      "asset": null,
+      "expected": "Switching between tabs inside and outside a folder moves no adjacent tab title by even 1 px.",
+      "actual": {
+        "claim_status": "manual",
+        "category": "UI/visual",
+        "items": {}
+      },
+      "metrics": {
+        "items": 0,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: zero horizontal shift on adjacent tab titles when switching tabs",
+        "notes: releases/1.0.10/NOTES.md line 23"
+      ],
+      "notes": "manual: 0 px shift for every adjacent title; standalone and Personal tabs look unchanged from 1.0.9. (steps: claims/registry.yaml, slug inline-tab-folders-with-zero-shift)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.10.responsive-toolbar-labels-and-unique-profile-colors",
+      "title": "Responsive toolbar labels and unique profile colors",
+      "status": "manual",
+      "asset": null,
+      "expected": "At a standard laptop width the toolbar shows icon plus label; the shields pill shows icon plus count; Work, Staging and a custom profile each have a different accent color.",
+      "actual": {
+        "claim_status": "manual",
+        "category": "UI/visual",
+        "items": {}
+      },
+      "metrics": {
+        "items": 0,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: Work, Staging, and custom profiles each wear a distinct top accent bar",
+        "notes: releases/1.0.10/NOTES.md line 24"
+      ],
+      "notes": "manual: Icon-plus-label stage appears at 1440 px; shields pill is icon plus count with the breakdown on hover; the three accent colors are distinct. (steps: claims/registry.yaml, slug responsive-toolbar-labels-and-unique-profile-colors)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.10.always-wide-address-bar",
+      "title": "Always-wide address bar",
+      "status": "manual",
+      "asset": null,
+      "expected": "As the window narrows, right-side actions collapse to icons before the address bar shrinks.",
+      "actual": {
+        "claim_status": "manual",
+        "category": "UI/visual",
+        "items": {}
+      },
+      "metrics": {
+        "items": 0,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: Keeps the address bar spacious while right-side browser actions gracefully step down to compact icons",
+        "notes: releases/1.0.10/NOTES.md line 25"
+      ],
+      "notes": "manual: The address bar keeps its width until every right-side action is already icon-only. (steps: claims/registry.yaml, slug always-wide-address-bar)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.10.page-zoom-vs-app-zoom",
+      "title": "Page zoom vs. app zoom",
+      "status": "manual",
+      "asset": null,
+      "expected": "Zoom keys on a webpage change only that tab's zoom, the level is remembered per tab, and outside a webpage the same keys still scale Boltex.",
+      "actual": {
+        "claim_status": "manual",
+        "category": "UI/visual",
+        "items": {}
+      },
+      "metrics": {
+        "items": 0,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: zooms only the active page (tracked per tab) instead of resizing the Boltex app frame",
+        "notes: releases/1.0.10/NOTES.md line 26"
+      ],
+      "notes": "manual: All four observations hold on macOS and on Windows or Linux. (steps: claims/registry.yaml, slug page-zoom-vs-app-zoom)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.10.one-click-ethical-browser-switch-and-address-bar-history",
+      "title": "One-click ethical browser switch and address bar history",
+      "status": "manual",
+      "asset": null,
+      "expected": "During an import of bookmarks, history and open tabs from a seeded Chrome profile, Boltex opens none of the profile's Cookies, Login Data or session files, and imported history appears in address bar autocomplete.",
+      "actual": {
+        "claim_status": "manual",
+        "category": "privacy/egress",
+        "items": {}
+      },
+      "metrics": {
+        "items": 0,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: without opening live tabs or touching cookies, sessions, or browser password databases",
+        "notes: releases/1.0.10/NOTES.md line 27"
+      ],
+      "notes": "manual: Trace shows reads of Bookmarks, History and session-list files only, never Cookies, Login Data or Web Data; the dated bookmark folder exists; no live tab opened; the history host autocompletes. (steps: claims/registry.yaml, slug one-click-ethical-browser-switch-and-address-bar-history)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.10.visible-mid-turn-message-queueing",
+      "title": "Visible mid-turn message queueing",
+      "status": "manual",
+      "asset": null,
+      "expected": "A message sent mid-turn appears as queued with wait and cancel-and-send options, and reload shows no duplicate user bubble.",
+      "actual": {
+        "claim_status": "manual",
+        "category": "other",
+        "items": {}
+      },
+      "metrics": {
+        "items": 0,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: Sending a message while an agent is busy now queues visibly in the thread",
+        "notes: releases/1.0.10/NOTES.md line 31"
+      ],
+      "notes": "manual: Queued state is visible, both options work, agent mode stays sticky, and no duplicate bubble after reload. (steps: claims/registry.yaml, slug visible-mid-turn-message-queueing)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.10.command-mode-and-notes-editor-fixes",
+      "title": "Command Mode and Notes Editor fixes",
+      "status": "manual",
+      "asset": null,
+      "expected": "With the Notes Editor open, Command Mode outlines and hints draw above it, the Off pill stays visible during Find and Go-To, and controls stay clickable with a modal open.",
+      "actual": {
+        "claim_status": "manual",
+        "category": "UI/visual",
+        "items": {}
+      },
+      "metrics": {
+        "items": 0,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: Raises Command Mode outlines and hint badges above the Notes Editor overlay",
+        "notes: releases/1.0.10/NOTES.md line 32"
+      ],
+      "notes": "manual: Outlines and badges visible above the editor; Off pill visible and working; no control turns inert. (steps: claims/registry.yaml, slug command-mode-and-notes-editor-fixes)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.10.always-on-home-node-and-remote-server-resilience",
+      "title": "Always-On Home Node and remote server resilience",
+      "status": "skip",
+      "asset": null,
+      "expected": "On Linux, after enabling and then stopping Always-On Home Node (or quitting Boltex), no systemd-inhibit or other child process of Boltex remains, and `systemd-inhibit --list` shows no Boltex lock.",
+      "actual": {
+        "claim_status": "untested-yet",
+        "category": "other",
+        "items": {
+          "matrix.daemon.*": "notrun"
+        }
+      },
+      "metrics": {
+        "items": 1,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 1,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: improves Linux systemd idle-inhibit teardown to stop orphan child processes",
+        "notes: releases/1.0.10/NOTES.md line 33",
+        "[notrun] matrix.daemon.*: check not run yet"
+      ],
+      "notes": "check not run yet: matrix.daemon.*; manual steps in claims/registry.yaml",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.10.strictly-enterprise-only-posture-integrations",
+      "title": "Strictly Enterprise-only posture integrations",
+      "status": "skip",
+      "asset": null,
+      "expected": "An unmanaged install left idle 10 minutes with packet capture makes no connection to an EDR or SIEM vendor host (CrowdStrike, SentinelOne, Microsoft Defender, Santa sync, OCSF collectors) and writes no OCSF event files; every destination it does contact is listed in the evidence.",
+      "actual": {
+        "claim_status": "untested-yet",
+        "category": "privacy/egress",
+        "items": {
+          "masking.egress.idle": "notrun"
+        }
+      },
+      "metrics": {
+        "items": 1,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 1,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: Unmanaged and free desktop installations remain a pure inert no-op with zero network or traffic impact.",
+        "notes: releases/1.0.10/NOTES.md line 37",
+        "[notrun] masking.egress.idle: check not run yet"
+      ],
+      "notes": "check not run yet: masking.egress.idle; manual steps in claims/registry.yaml",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.10.policy-redirect-and-local-link-hardening",
+      "title": "Policy, redirect, and local-link hardening",
+      "status": "skip",
+      "asset": null,
+      "expected": "-",
+      "actual": {
+        "claim_status": "not-testable",
+        "category": "security",
+        "items": {}
+      },
+      "metrics": {
+        "items": 0,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: loops percent-decoding to fixpoint when validating local deep links",
+        "notes: releases/1.0.10/NOTES.md line 41"
+      ],
+      "notes": "not testable black-box: Cedar policy rules, redirect secret checks, mutual TLS header handling and SMS code matching are internal or server-side. Fuzzing local deep links with nested percent-encoding is possible black-box, but it is security testing that belongs in a coordinated private pass, not a public release gate.",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.10.packaging-and-release-guard-fixes",
+      "title": "Packaging and release-guard fixes",
+      "status": "skip",
+      "asset": null,
+      "expected": "The shipped macOS .dmg and .pkg are notarized and stapled, and the app inside is signed by the release Team ID (the visible result of the fixed finalization scripts).",
+      "actual": {
+        "claim_status": "untested-yet",
+        "category": "compatibility",
+        "items": {
+          "integrity.notarization.*": "notrun",
+          "integrity.codesign.darwin-*": "notrun"
+        }
+      },
+      "metrics": {
+        "items": 2,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 2,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: Fixes macOS bash 3.2 unbound array expansions and top-level scope issues in DMG packaging and notarization finalization scripts",
+        "notes: releases/1.0.10/NOTES.md line 42",
+        "[notrun] integrity.notarization.*: check not run yet",
+        "[notrun] integrity.codesign.darwin-*: check not run yet"
+      ],
+      "notes": "check not run yet: integrity.notarization.*, integrity.codesign.darwin-*",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.10.additional-security-hardening",
+      "title": "Additional security hardening",
+      "status": "skip",
+      "asset": null,
+      "expected": "-",
+      "actual": {
+        "claim_status": "not-testable",
+        "category": "security",
+        "items": {}
+      },
+      "metrics": {
+        "items": 0,
+        "items_pass": 0,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 0,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: Hardens settings file write locking during enterprise server URL updates, firewall diff-apply protections",
+        "notes: releases/1.0.10/NOTES.md line 43"
+      ],
+      "notes": "not testable black-box: Settings write locking, firewall diff-apply, LAN coordinator fingerprints and admin MCP catalog guards are internal. WebRTC farbling could be observed on a local test page that lists ICE candidates, but what counts as correct farbling is not specified.",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.10.upgrade-in-place",
+      "title": "Update in place from `1.0.9` on macOS, Windows, and Linux. All local Vault data,...",
+      "status": "warn",
+      "asset": null,
+      "expected": "On each platform: install 1.0.9, seed fixture Vault items and settings, update in place to 1.0.10, and every seeded item and setting reads back identical. Statically, every latest-enterprise-<platform>.json names 1.0.10, points at an asset of this release and carries the exact .sig published next to it.",
+      "actual": {
+        "claim_status": "partly",
+        "category": "upgrade",
+        "items": {
+          "matrix.upgrade.data-survives": "notrun",
+          "static.updater-manifests-current": "pass"
+        }
+      },
+      "metrics": {
+        "items": 2,
+        "items_pass": 1,
+        "items_fail": 0,
+        "items_warn": 0,
+        "items_notrun": 1,
+        "items_manual": 0
+      },
+      "evidence": [
+        "quote: Update in place from `1.0.9` on macOS, Windows, and Linux. All local Vault data, settings, and connected accounts carry over unchanged.",
+        "notes: releases/1.0.10/NOTES.md line 47",
+        "[notrun] matrix.upgrade.data-survives: check not run yet",
+        "[pass] static.updater-manifests-current: pass: 4 of 4 updater manifests point at this release with matching signatures",
+        "    static.updater-manifests-current: latest-enterprise-darwin-aarch64.json [darwin-aarch64]: version 1.0.10, url -> Bolt-Enterprise-1.0.10-aarch64-apple-darwin.app.tar.gz (in this release), signature equals Bolt-Enterprise-1.0.10-aarch64-apple-darwin.app.tar.gz.sig",
+        "    static.updater-manifests-current: latest-enterprise-darwin-x86_64.json [darwin-x86_64]: version 1.0.10, url -> Bolt-Enterprise-1.0.10-x86_64-apple-darwin.app.tar.gz (in this release), signature equals Bolt-Enterprise-1.0.10-x86_64-apple-darwin.app.tar.gz.sig",
+        "    static.updater-manifests-current: latest-enterprise-linux-x86_64.json [linux-x86_64]: version 1.0.10, url -> Bolt-Enterprise-1.0.10-x86_64-unknown-linux-gnu.AppImage (in this release), signature equals Bolt-Enterprise-1.0.10-x86_64-unknown-linux-gnu.AppImage.sig",
+        "    static.updater-manifests-current: latest-enterprise-windows-x86_64.json [windows-x86_64]: version 1.0.10, url -> Bolt-Enterprise-1.0.10-x86_64-pc-windows-msvc.exe (in this release), signature equals Bolt-Enterprise-1.0.10-x86_64-pc-windows-msvc.exe.sig",
+        "    static.updater-manifests-current: latest-enterprise-windows-x86_64.json [windows-x86_64-nsis]: version 1.0.10, url -> Bolt-Enterprise-1.0.10-x86_64-pc-windows-msvc.exe (in this release), signature equals Bolt-Enterprise-1.0.10-x86_64-pc-windows-msvc.exe.sig",
+        "    static.updater-manifests-current: latest-enterprise-windows-x86_64.json [windows-x86_64-msi]: version 1.0.10, url -> Bolt-Enterprise-1.0.10-x86_64-pc-windows-msvc.msi (in this release), signature equals Bolt-Enterprise-1.0.10-x86_64-pc-windows-msvc.msi.sig"
+      ],
+      "notes": "some checks passed or warned; others not run yet or not conclusive (open: matrix.upgrade.data-survives)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "claims.1.0.10.meta.coverage",
+      "title": "Release-note claim coverage",
+      "status": "pass",
+      "asset": null,
+      "expected": "every claim in NOTES.md has a curated registry entry",
+      "actual": {
+        "needs_curation": false,
+        "uncurated": [],
+        "registry_slugs_not_in_notes": [],
+        "by_category": {
+          "UI/visual": {
+            "manual": 8
+          },
+          "compatibility": {
+            "untested-yet": 1
+          },
+          "other": {
+            "manual": 1,
+            "untested-yet": 1
+          },
+          "performance": {
+            "manual": 1,
+            "untested-yet": 2,
+            "verified": 1
+          },
+          "privacy/egress": {
+            "untested-yet": 3,
+            "manual": 1
+          },
+          "security": {
+            "manual": 2,
+            "not-testable": 2
+          },
+          "upgrade": {
+            "partly": 1
+          }
+        }
+      },
+      "metrics": {
+        "claims": 24,
+        "curated": 24,
+        "with_automated_check": 9,
+        "manual_only": 13,
+        "not_testable_only": 2,
+        "status_verified": 1,
+        "status_failed": 0,
+        "status_partly": 1,
+        "status_untested_yet": 7,
+        "status_manual": 13,
+        "status_not_testable": 2
+      },
+      "evidence": [
+        "claims/auto/1.0.10.json",
+        "claims/registry.yaml"
+      ],
+      "notes": "24 claims curated: 9 with an automated check, 13 manual only, 2 not testable black-box",
+      "sensitive": false,
+      "duration_ms": null
+    }
+  ]
+}

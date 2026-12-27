@@ -1,0 +1,31 @@
+{
+  "first_seen_version": "1.0.0",
+  "source": "install.sh as published in release 1.0.0",
+  "updater_current": "RWRy5b3tvpm+7D6NivaAYoCh3DmRxotJEYxoInIC2BEmEPdz6s7G21Dc",
+  "updater_current_key_id": "ECBE99BEEDBDE572",
+  "ladder": [
+    {
+      "key": "RWRy5b3tvpm+7D6NivaAYoCh3DmRxotJEYxoInIC2BEmEPdz6s7G21Dc",
+      "first": "0.1.165",
+      "last": "",
+      "forgeable": false,
+      "key_id": "ECBE99BEEDBDE572"
+    },
+    {
+      "key": "RWR2ScxIU/+LI0lDeKbGHojohQzWQYg3xVfeih2GyYptecMoow1+GWMz",
+      "first": "0.1.163",
+      "last": "0.1.164",
+      "forgeable": false,
+      "key_id": "238BFF5348CC4976"
+    },
+    {
+      "key": "RWSd12rmLcdOLGl9yZ2hL7tigihN0ZGT923La8KNXaLQfW3lsSsPom0Q",
+      "first": "0.1.48",
+      "last": "0.1.162",
+      "forgeable": true,
+      "key_id": "2C4EC72DE66AD79D"
+    }
+  ],
+  "release_sums": "RWQBt+ogkSEKs9EHr6yPmogrPedM92bneMQlz4SZS2bpSfzhABNpJ7vk",
+  "release_sums_key_id": "B30A219120EAB701"
+}

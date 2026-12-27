@@ -1,0 +1,194 @@
+# Integrity suite: signatures, checksums, updater manifests, SBOM diff, extension
+# manifests, installer tamper tests (Linux and Windows) and macOS code signing.
+#
+# Logs and artifacts may be public: the suite prints only public-view counts, sensitive details
+# stay in $RUNNER_TEMP/private on the runner and are discarded, and only results/
+# is uploaded, as results-integrity-<platform> artifacts holding results/<version>/...
+name: integrity
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Boltex version (default: latest recorded)"
+        type: string
+        required: false
+        default: ""
+  workflow_call:
+    inputs:
+      version:
+        type: string
+        required: false
+        default: ""
+permissions:
+  contents: read
+env:
+  BOLTEX_CACHE: ${{ github.workspace }}/../boltex-cache
+  PYTHONUNBUFFERED: "1"
+
+jobs:
+  # Checks 1-9: keys, SHA256SUMS (minisign + Sigstore), every asset's sha256 and GitHub
+  # digest, Tauri .sig files, updater manifests, SBOM diff, extension manifests, and the
+  # install.sh / install-cli.sh tamper tests in a linux/amd64 container.
+  linux:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync --group sigstore
+      - id: v
+        name: Resolve version
+        run: |
+          v="${{ inputs.version }}"
+          [ -n "$v" ] || v="$(uv run gate latest)"
+          echo "version=$v" >> "$GITHUB_OUTPUT"
+      - name: Integrity checks
+        env:
+          BOLTEX_PRIVATE: ${{ runner.temp }}/private
+        run: uv run --group sigstore python -m checks.integrity --version "${{ steps.v.outputs.version }}" --installer
+      - run: uv run gate validate
+      - name: Stage results
+        if: always()
+        run: |
+          v="${{ steps.v.outputs.version }}"
+          mkdir -p "_upload/results/$v"
+          for f in integrity.json sbom-diff.json; do
+            [ -f "results/$v/$f" ] && cp "results/$v/$f" "_upload/results/$v/"
+          done
+          ls -R _upload
+      - name: Seal private details (ciphertext only; see gate/seal.py)
+        if: always()
+        shell: bash
+        run: uv run gate seal --in "${{ runner.temp }}/private" --out _sealed
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sealed-integrity-any
+          path: _sealed/
+          retention-days: 1
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: results-integrity-any
+          path: _upload/
+          if-no-files-found: error
+          retention-days: 30
+
+  # Check 10: Apple signing, notarization and Gatekeeper on the arm64 .dmg, .pkg and
+  # updater bundle. Mounted read-only; nothing is installed or launched.
+  macos:
+    runs-on: macos-15
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync
+      - id: v
+        name: Resolve version
+        run: |
+          v="${{ inputs.version }}"
+          [ -n "$v" ] || v="$(uv run gate latest)"
+          echo "version=$v" >> "$GITHUB_OUTPUT"
+      - name: macOS signing checks
+        env:
+          BOLTEX_PRIVATE: ${{ runner.temp }}/private
+        run: uv run python -m checks.integrity --version "${{ steps.v.outputs.version }}" --platform darwin-aarch64
+      - name: Stage results
+        if: always()
+        run: |
+          v="${{ steps.v.outputs.version }}"
+          mkdir -p "_upload/results/$v"
+          [ -f "results/$v/integrity.darwin-aarch64.json" ] && cp "results/$v/integrity.darwin-aarch64.json" "_upload/results/$v/"
+          ls -R _upload
+      - name: Seal private details (ciphertext only; see gate/seal.py)
+        if: always()
+        shell: bash
+        run: uv run gate seal --in "${{ runner.temp }}/private" --out _sealed
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sealed-integrity-darwin-aarch64
+          path: _sealed/
+          retention-days: 1
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: results-integrity-darwin-aarch64
+          path: _upload/
+          if-no-files-found: error
+          retention-days: 30
+
+  # install.ps1 tamper test. Edits the runner's hosts file and machine trust store
+  # (both restored at the end); the runner is thrown away afterwards anyway.
+  windows:
+    runs-on: windows-2022
+    timeout-minutes: 60
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync
+      - id: v
+        name: Resolve version
+        run: |
+          v="${{ inputs.version }}"
+          [ -n "$v" ] || v="$(uv run gate latest)"
+          echo "version=$v" >> "$GITHUB_OUTPUT"
+          echo "python=$(uv python find)" >> "$GITHUB_OUTPUT"
+      - name: Fetch the genuine assets (before github.com is redirected)
+        run: |
+          uv run python - "${{ steps.v.outputs.version }}" <<'EOF'
+          import sys
+          from checks.integrity import assets, fam_installer
+          from gate import config
+          v = sys.argv[1]
+          exe = f"Bolt-Enterprise-{v}-x86_64-pc-windows-msvc.exe"
+          for n in ("install.ps1", "SHA256SUMS", "SHA256SUMS.minisig", exe, exe + ".sig"):
+              assets.fetch(v, n)
+          url = "https://github.com/jedisct1/minisign/releases/download/0.12/minisign-0.12-win64.zip"
+          assets.download(url, config.CACHE_DIR / "_external" / "minisign-0.12" / "minisign-0.12-win64.zip")
+          print("assets cached")
+          EOF
+      - name: install.ps1 tamper test
+        shell: pwsh
+        run: |
+          $v = "${{ steps.v.outputs.version }}"
+          $cache = (Resolve-Path "$env:BOLTEX_CACHE").Path
+          & ./checks/integrity/windows/tamper.ps1 -Version $v -Release "$cache\$v" `
+            -Minisign "$cache\_external\minisign-0.12\minisign-0.12-win64.zip" `
+            -Out "$env:RUNNER_TEMP\tamper" -Python "${{ steps.v.outputs.python }}"
+          Write-Host "cases written: $((Get-Content "$env:RUNNER_TEMP\tamper\cases.jsonl").Count)"
+      - name: Results
+        env:
+          BOLTEX_PRIVATE: ${{ runner.temp }}/private
+        run: |
+          uv run python -m checks.integrity --version "${{ steps.v.outputs.version }}" \
+            --platform windows-x86_64 --cases "$RUNNER_TEMP/tamper/cases.jsonl"
+      - name: Seal private details (ciphertext only; see gate/seal.py)
+        if: always()
+        run: uv run gate seal --in "${{ runner.temp }}/private" --out _sealed
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sealed-integrity-windows-x86_64
+          path: _sealed/
+          retention-days: 1
+          if-no-files-found: error
+      - name: Stage results
+        if: always()
+        run: |
+          v="${{ steps.v.outputs.version }}"
+          mkdir -p "_upload/results/$v"
+          [ -f "results/$v/integrity.windows-x86_64.json" ] && cp "results/$v/integrity.windows-x86_64.json" "_upload/results/$v/"
+          ls -R _upload
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: results-integrity-windows-x86_64
+          path: _upload/
+          if-no-files-found: error
+          retention-days: 30

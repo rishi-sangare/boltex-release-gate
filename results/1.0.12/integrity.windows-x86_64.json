@@ -1,0 +1,122 @@
+{
+  "schema": "boltex-gate/result@1",
+  "suite": "integrity",
+  "version": "1.0.12",
+  "platform": "windows-x86_64",
+  "started_at": "2026-12-27T17:57:16Z",
+  "finished_at": "2026-12-27T17:57:16Z",
+  "duration_s": 0.0,
+  "gate_commit": "d25f0722f5e59dc50292d1ce27f4cda9dd91fb83",
+  "runner": {
+    "os": "windows",
+    "os_release": "2022Server",
+    "arch": "amd64",
+    "ci": true,
+    "runner_name": "GitHub Actions 1000001335",
+    "run_url": "https://github.com/rishi-sangare/boltex-release-gate/actions/runs/52147518665"
+  },
+  "summary": {
+    "pass": 1,
+    "fail": 0,
+    "warn": 0,
+    "skip": 0,
+    "manual": 0,
+    "error": 0
+  },
+  "checks": [
+    {
+      "id": "integrity.installer.tamper.install.ps1",
+      "title": "Published install.ps1 refuses a tampered Bolt-Enterprise-1.0.12-x86_64-pc-windows-msvc.exe before installing",
+      "status": "pass",
+      "asset": "install.ps1",
+      "expected": {
+        "control": "verifies, then reaches the install step (which the test blocks)",
+        "tampered-asset": "refused (checksum_failed), nothing installed, download deleted",
+        "tampered-asset-and-sums": "refused (signature_failed), nothing installed, download deleted",
+        "withheld-sums-signature": "refused (refused), nothing installed, download deleted"
+      },
+      "actual": [
+        {
+          "script": "install.ps1",
+          "case": "control",
+          "asset": "Bolt-Enterprise-1.0.12-x86_64-pc-windows-msvc.exe",
+          "flipped_offset": "",
+          "exit": 1,
+          "seconds": 132,
+          "verified_line": "yes",
+          "checksum_failed_line": "no",
+          "signature_failed_line": "no",
+          "refused_line": "no",
+          "reached_install_step": "yes",
+          "installer_launch_attempted": "yes",
+          "dpkg_install_attempted": "n/a",
+          "cli_installed": "no",
+          "download_left_in_cache": "yes",
+          "sudo_calls": 0
+        },
+        {
+          "script": "install.ps1",
+          "case": "tampered-asset",
+          "asset": "Bolt-Enterprise-1.0.12-x86_64-pc-windows-msvc.exe",
+          "flipped_offset": "59062716",
+          "exit": 1,
+          "seconds": 126,
+          "verified_line": "no",
+          "checksum_failed_line": "yes",
+          "signature_failed_line": "no",
+          "refused_line": "no",
+          "reached_install_step": "no",
+          "installer_launch_attempted": "no",
+          "dpkg_install_attempted": "n/a",
+          "cli_installed": "no",
+          "download_left_in_cache": "no",
+          "sudo_calls": 0
+        },
+        {
+          "script": "install.ps1",
+          "case": "tampered-asset-and-sums",
+          "asset": "Bolt-Enterprise-1.0.12-x86_64-pc-windows-msvc.exe",
+          "flipped_offset": "59062716",
+          "exit": 1,
+          "seconds": 127,
+          "verified_line": "no",
+          "checksum_failed_line": "no",
+          "signature_failed_line": "yes",
+          "refused_line": "no",
+          "reached_install_step": "no",
+          "installer_launch_attempted": "no",
+          "dpkg_install_attempted": "n/a",
+          "cli_installed": "no",
+          "download_left_in_cache": "no",
+          "sudo_calls": 0
+        },
+        {
+          "script": "install.ps1",
+          "case": "withheld-sums-signature",
+          "asset": "Bolt-Enterprise-1.0.12-x86_64-pc-windows-msvc.exe",
+          "flipped_offset": "",
+          "exit": 1,
+          "seconds": 127,
+          "verified_line": "no",
+          "checksum_failed_line": "no",
+          "signature_failed_line": "no",
+          "refused_line": "yes",
+          "reached_install_step": "no",
+          "installer_launch_attempted": "no",
+          "dpkg_install_attempted": "n/a",
+          "cli_installed": "no",
+          "download_left_in_cache": "no",
+          "sudo_calls": 0
+        }
+      ],
+      "metrics": {},
+      "evidence": [
+        "GitHub Actions Windows runner; github.com pointed at a local HTTPS mirror (hosts file, test CA in the machine root store, both removed afterwards)",
+        "harness: checks/integrity/windows/tamper.ps1; install.ps1 run unmodified with BOLT_VERSION pinned; Start-Process shadowed so nothing is installed"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    }
+  ]
+}

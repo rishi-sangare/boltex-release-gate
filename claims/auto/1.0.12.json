@@ -1,0 +1,432 @@
+{
+  "schema": "boltex-gate/claims-auto@1",
+  "release": "1.0.12",
+  "notes_path": "releases/1.0.12/NOTES.md",
+  "notes_sha256": "0d6127fd2b5da10017f9d4d469663c03400af85d3d18ba7780e608040e81128c",
+  "extractor_version": 1,
+  "summary": "Boltex by Sparcle 1.0.12 is a major security, anti-phishing, sovereignty, speed, and keyboard-accessibility release across macOS, Windows, Linux, and browser extensions. It brings offline security decoders and a ClickFix malicious-paste shield to the Launcher, adds a one-click Browser Security Posture drawer with live TLS and header inspection, introduces a verifiable Local Egress Ledger with a Hard Air-Gap switch, delivers an instant offline-ready Extension New Tab with a shared Calm and Zen studio, adds a unified 3-tab Boltex Apps gallery with one-click signed pack installs, refines Whisper clipboard handoff, makes the Launcher's Send to bar full-width and responsive, eliminates the macOS Zen summon edge-rim flash, and closes keyboard-accessibility gaps across the app.",
+  "sections": [
+    "Highlights",
+    "Highlights > Security, Anti-Phishing, and Verifiable Sovereignty",
+    "Highlights > Faster, Calmer Launcher, Boltex Apps, and Instant Extension New Tab",
+    "Highlights > Built-in Browser Polish and Zero-Mouse Keyboard Accessibility",
+    "Upgrading"
+  ],
+  "claims": [
+    {
+      "slug": "offline-security-decoders-in-the-launcher",
+      "release": "1.0.12",
+      "section": "Highlights",
+      "subsection": "Security, Anti-Phishing, and Verifiable Sovereignty",
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Offline security decoders in the Launcher",
+      "text": "Paste JWTs, SAML XML, X.509 PEM/DER certificates, OAuth2/OIDC redirect URLs, CSP policies, CVSS scores, or CIDR blocks into the Launcher for instant, zero-egress inspection and risk checks (including weak signing algorithms, missing SAML signatures, expired certificates, and PKCE gaps).",
+      "quote": "**Offline security decoders in the Launcher:** Paste JWTs, SAML XML, X.509 PEM/DER certificates, OAuth2/OIDC redirect URLs, CSP policies, CVSS scores, or CIDR blocks into the Launcher for instant, zero-egress inspection and risk checks (including weak signing algorithms, missing SAML signatures, expired certificates, and PKCE gaps).",
+      "sentences": [
+        "Paste JWTs, SAML XML, X.509 PEM/DER certificates, OAuth2/OIDC redirect URLs, CSP policies, CVSS scores, or CIDR blocks into the Launcher for instant, zero-egress inspection and risk checks (including weak signing algorithms, missing SAML signatures, expired certificates, and PKCE gaps)."
+      ],
+      "line": 7,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "one-click-browser-security-posture-drawer",
+      "release": "1.0.12",
+      "section": "Highlights",
+      "subsection": "Security, Anti-Phishing, and Verifiable Sovereignty",
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "One-click Browser Security Posture drawer",
+      "text": "Click the Lock, Warning, or Globe icon before any address, or open the Security Posture tab in the Library panel, to inspect the active tab's live TLS certificate chain (SANs, expiry, key strength, corporate inspection detection), passive security headers (`HSTS`, `CSP`, `COOP`/`COEP`/`CORP`, `Referrer-Policy`, `Permissions-Policy`), and `Set-Cookie` security flags. Its header folds cleanly into one compact responsive bar with clear severity counts (`Crit 0`, `High 0`, `Med 0`, `Low 0`, `Pass 0`). Threat-intelligence freshness indicators keep protection status transparent.",
+      "quote": "**One-click Browser Security Posture drawer:** Click the Lock, Warning, or Globe icon before any address, or open the Security Posture tab in the Library panel, to inspect the active tab's live TLS certificate chain (SANs, expiry, key strength, corporate inspection detection), passive security headers (`HSTS`, `CSP`, `COOP`/`COEP`/`CORP`, `Referrer-Policy`, `Permissions-Policy`), and `Set-Cookie` security flags. Its header folds cleanly into one compact responsive bar with clear severity counts (`Crit 0`, `High 0`, `Med 0`, `Low 0`, `Pass 0`). Threat-intelligence freshness indicators keep protection status transparent.",
+      "sentences": [
+        "Click the Lock, Warning, or Globe icon before any address, or open the Security Posture tab in the Library panel, to inspect the active tab's live TLS certificate chain (SANs, expiry, key strength, corporate inspection detection), passive security headers (`HSTS`, `CSP`, `COOP`/`COEP`/`CORP`, `Referrer-Policy`, `Permissions-Policy`), and `Set-Cookie` security flags.",
+        "Its header folds cleanly into one compact responsive bar with clear severity counts (`Crit 0`, `High 0`, `Med 0`, `Low 0`, `Pass 0`).",
+        "Threat-intelligence freshness indicators keep protection status transparent."
+      ],
+      "line": 8,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "anti-phishing-and-password-reuse-defenses",
+      "release": "1.0.12",
+      "section": "Highlights",
+      "subsection": "Security, Anti-Phishing, and Verifiable Sovereignty",
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Anti-phishing and password-reuse defenses",
+      "text": "",
+      "quote": "**Anti-phishing and password-reuse defenses:**",
+      "sentences": [],
+      "line": 9,
+      "is_claim": true,
+      "children": [
+        "local-brand-clone-detection-flags-lookalike",
+        "vault-off-origin-password-reuse-warnings-catch",
+        "download-risk-badges-inspect-downloaded"
+      ]
+    },
+    {
+      "slug": "local-brand-clone-detection-flags-lookalike",
+      "release": "1.0.12",
+      "section": "Highlights",
+      "subsection": "Security, Anti-Phishing, and Verifiable Sovereignty",
+      "kind": "sub-bullet",
+      "parent": "anti-phishing-and-password-reuse-defenses",
+      "lead_in": null,
+      "text": "Local brand-clone detection flags lookalike login pages hosted on abused cloud storage or shared hosting domains.",
+      "quote": "Local brand-clone detection flags lookalike login pages hosted on abused cloud storage or shared hosting domains.",
+      "sentences": [
+        "Local brand-clone detection flags lookalike login pages hosted on abused cloud storage or shared hosting domains."
+      ],
+      "line": 10,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "vault-off-origin-password-reuse-warnings-catch",
+      "release": "1.0.12",
+      "section": "Highlights",
+      "subsection": "Security, Anti-Phishing, and Verifiable Sovereignty",
+      "kind": "sub-bullet",
+      "parent": "anti-phishing-and-password-reuse-defenses",
+      "lead_in": null,
+      "text": "Vault off-origin password-reuse warnings catch attempts to enter saved corporate or personal passwords on untrusted domains using on-device comparisons.",
+      "quote": "Vault off-origin password-reuse warnings catch attempts to enter saved corporate or personal passwords on untrusted domains using on-device comparisons.",
+      "sentences": [
+        "Vault off-origin password-reuse warnings catch attempts to enter saved corporate or personal passwords on untrusted domains using on-device comparisons."
+      ],
+      "line": 11,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "download-risk-badges-inspect-downloaded",
+      "release": "1.0.12",
+      "section": "Highlights",
+      "subsection": "Security, Anti-Phishing, and Verifiable Sovereignty",
+      "kind": "sub-bullet",
+      "parent": "anti-phishing-and-password-reuse-defenses",
+      "lead_in": null,
+      "text": "Download risk badges inspect downloaded filenames for deceptive double extensions, bidirectional text spoofing, high-risk executables, and suspicious files inside compressed archives.",
+      "quote": "Download risk badges inspect downloaded filenames for deceptive double extensions, bidirectional text spoofing, high-risk executables, and suspicious files inside compressed archives.",
+      "sentences": [
+        "Download risk badges inspect downloaded filenames for deceptive double extensions, bidirectional text spoofing, high-risk executables, and suspicious files inside compressed archives."
+      ],
+      "line": 12,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "clickfix-malicious-paste-shield-and-shape-aware-pasteblock",
+      "release": "1.0.12",
+      "section": "Highlights",
+      "subsection": "Security, Anti-Phishing, and Verifiable Sovereignty",
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "ClickFix malicious-paste shield and shape-aware PasteBlock",
+      "text": "Pasting suspicious one-liners (such as obfuscated PowerShell, piped shell scripts, or scripting-host commands) triggers an immediate local warning with redacted previews instead of encouraging unsafe execution. PasteBlock and the Drop Sheet now route multi-line payloads straight to offline decoders, redact secrets and `.env` values, and refuse to echo sensitive private keys (`.key`, `.p12`, `.pfx`).",
+      "quote": "**ClickFix malicious-paste shield and shape-aware PasteBlock:** Pasting suspicious one-liners (such as obfuscated PowerShell, piped shell scripts, or scripting-host commands) triggers an immediate local warning with redacted previews instead of encouraging unsafe execution. PasteBlock and the Drop Sheet now route multi-line payloads straight to offline decoders, redact secrets and `.env` values, and refuse to echo sensitive private keys (`.key`, `.p12`, `.pfx`).",
+      "sentences": [
+        "Pasting suspicious one-liners (such as obfuscated PowerShell, piped shell scripts, or scripting-host commands) triggers an immediate local warning with redacted previews instead of encouraging unsafe execution.",
+        "PasteBlock and the Drop Sheet now route multi-line payloads straight to offline decoders, redact secrets and `.env` values, and refuse to echo sensitive private keys (`.key`, `.p12`, `.pfx`)."
+      ],
+      "line": 13,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "hard-air-gap-switch-and-verifiable-local-egress-ledger",
+      "release": "1.0.12",
+      "section": "Highlights",
+      "subsection": "Security, Anti-Phishing, and Verifiable Sovereignty",
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Hard Air-Gap switch and verifiable Local Egress Ledger",
+      "text": "Enterprises and privacy-focused users can enable a hard air-gap mode that blocks outbound network traffic before DNS resolution, and review a local, zero-PII Egress Ledger (with SIEM-ready JSON export) showing exactly which outbound attempts were permitted or blocked.",
+      "quote": "**Hard Air-Gap switch and verifiable Local Egress Ledger:** Enterprises and privacy-focused users can enable a hard air-gap mode that blocks outbound network traffic before DNS resolution, and review a local, zero-PII Egress Ledger (with SIEM-ready JSON export) showing exactly which outbound attempts were permitted or blocked.",
+      "sentences": [
+        "Enterprises and privacy-focused users can enable a hard air-gap mode that blocks outbound network traffic before DNS resolution, and review a local, zero-PII Egress Ledger (with SIEM-ready JSON export) showing exactly which outbound attempts were permitted or blocked."
+      ],
+      "line": 14,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "os-concealed-clipboard-protection",
+      "release": "1.0.12",
+      "section": "Highlights",
+      "subsection": "Security, Anti-Phishing, and Verifiable Sovereignty",
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "OS concealed clipboard protection",
+      "text": "Sensitive copies from Boltex now attach macOS and Windows clipboard concealment and exclude-from-history flags alongside hash-only deduplication, explicit clear handling, and automatic TTL clearing so copied secrets stay out of clipboard history and cloud sync.",
+      "quote": "**OS concealed clipboard protection:** Sensitive copies from Boltex now attach macOS and Windows clipboard concealment and exclude-from-history flags alongside hash-only deduplication, explicit clear handling, and automatic TTL clearing so copied secrets stay out of clipboard history and cloud sync.",
+      "sentences": [
+        "Sensitive copies from Boltex now attach macOS and Windows clipboard concealment and exclude-from-history flags alongside hash-only deduplication, explicit clear handling, and automatic TTL clearing so copied secrets stay out of clipboard history and cloud sync."
+      ],
+      "line": 15,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "stricter-browser-agent-and-packaging-safeguards",
+      "release": "1.0.12",
+      "section": "Highlights",
+      "subsection": "Security, Anti-Phishing, and Verifiable Sovereignty",
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Stricter browser-agent and packaging safeguards",
+      "text": "AI browser automation sessions that read untrusted web content automatically require explicit human-in-the-loop approval before state-changing actions. Internal browser guard checks and Safari extension signing verification are tightened to fail closed if anything looks tampered with or incomplete.",
+      "quote": "**Stricter browser-agent and packaging safeguards:** AI browser automation sessions that read untrusted web content automatically require explicit human-in-the-loop approval before state-changing actions. Internal browser guard checks and Safari extension signing verification are tightened to fail closed if anything looks tampered with or incomplete.",
+      "sentences": [
+        "AI browser automation sessions that read untrusted web content automatically require explicit human-in-the-loop approval before state-changing actions.",
+        "Internal browser guard checks and Safari extension signing verification are tightened to fail closed if anything looks tampered with or incomplete."
+      ],
+      "line": 16,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "unified-boltex-apps-gallery-with-one-click-signed-pack",
+      "release": "1.0.12",
+      "section": "Highlights",
+      "subsection": "Faster, Calmer Launcher, Boltex Apps, and Instant Extension New Tab",
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Unified Boltex Apps gallery with one-click signed pack install",
+      "text": "Settings -> Boltex Apps now organizes **Boltex packs** (20 curated, signature-verified packs with inline per-row status), **Gallery**, and **Apps on this device** into three clean tabs. The Stripe catalog pack uses `=stripe-billing` so it installs cleanly alongside the built-in Stripe admin chip.",
+      "quote": "**Unified Boltex Apps gallery with one-click signed pack install:** Settings -> Boltex Apps now organizes **Boltex packs** (20 curated, signature-verified packs with inline per-row status), **Gallery**, and **Apps on this device** into three clean tabs. The Stripe catalog pack uses `=stripe-billing` so it installs cleanly alongside the built-in Stripe admin chip.",
+      "sentences": [
+        "Settings -> Boltex Apps now organizes **Boltex packs** (20 curated, signature-verified packs with inline per-row status), **Gallery**, and **Apps on this device** into three clean tabs.",
+        "The Stripe catalog pack uses `=stripe-billing` so it installs cleanly alongside the built-in Stripe admin chip."
+      ],
+      "line": 19,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "safer-whisper-open-in-boltex-handoff",
+      "release": "1.0.12",
+      "section": "Highlights",
+      "subsection": "Faster, Calmer Launcher, Boltex Apps, and Instant Extension New Tab",
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Safer Whisper `Open in Boltex` handoff",
+      "text": "Opening a clipboard suggestion in Boltex now hands off the exact matching clipboard content (routing sensitive items safely to PasteBlock and keeping error traces and minified JSON on `/ai`), shows clear feedback if the clipboard changed or could not be read, and never falls back to generic card subtitles.",
+      "quote": "**Safer Whisper `Open in Boltex` handoff:** Opening a clipboard suggestion in Boltex now hands off the exact matching clipboard content (routing sensitive items safely to PasteBlock and keeping error traces and minified JSON on `/ai`), shows clear feedback if the clipboard changed or could not be read, and never falls back to generic card subtitles.",
+      "sentences": [
+        "Opening a clipboard suggestion in Boltex now hands off the exact matching clipboard content (routing sensitive items safely to PasteBlock and keeping error traces and minified JSON on `/ai`), shows clear feedback if the clipboard changed or could not be read, and never falls back to generic card subtitles."
+      ],
+      "line": 20,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "universal-bulk-select-across-files-clips-notes-and-chats",
+      "release": "1.0.12",
+      "section": "Highlights",
+      "subsection": "Faster, Calmer Launcher, Boltex Apps, and Instant Extension New Tab",
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Universal bulk select across `/files`, `/clips`, `/notes`, and `/chats`",
+      "text": "Hover any row icon to check items, press `Cmd+A` / `Ctrl+A` (only when the search box is empty or focus is inside the list, never hijacking text selection), `Space` to toggle, and `Esc` to peel cleanly, with bulk previews and docked actions (Drop into Boltex, Stage to AI, Copy paths, Pin/Unpin, Mark sensitive, Delete).",
+      "quote": "**Universal bulk select across `/files`, `/clips`, `/notes`, and `/chats`:** Hover any row icon to check items, press `Cmd+A` / `Ctrl+A` (only when the search box is empty or focus is inside the list, never hijacking text selection), `Space` to toggle, and `Esc` to peel cleanly, with bulk previews and docked actions (Drop into Boltex, Stage to AI, Copy paths, Pin/Unpin, Mark sensitive, Delete).",
+      "sentences": [
+        "Hover any row icon to check items, press `Cmd+A` / `Ctrl+A` (only when the search box is empty or focus is inside the list, never hijacking text selection), `Space` to toggle, and `Esc` to peel cleanly, with bulk previews and docked actions (Drop into Boltex, Stage to AI, Copy paths, Pin/Unpin, Mark sensitive, Delete)."
+      ],
+      "line": 21,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "files-rename-button-and-drag-out-onto-boltex",
+      "release": "1.0.12",
+      "section": "Highlights",
+      "subsection": "Faster, Calmer Launcher, Boltex Apps, and Instant Extension New Tab",
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "`/files` Rename button and drag-out onto Boltex",
+      "text": "Local items in `/files` now include a visible **Rename** button in the preview footer, and you can drag selected files directly out of the `/files` dropdown onto Boltex to open them in the Drop flow with bounded reads and clear error feedback.",
+      "quote": "**`/files` Rename button and drag-out onto Boltex:** Local items in `/files` now include a visible **Rename** button in the preview footer, and you can drag selected files directly out of the `/files` dropdown onto Boltex to open them in the Drop flow with bounded reads and clear error feedback.",
+      "sentences": [
+        "Local items in `/files` now include a visible **Rename** button in the preview footer, and you can drag selected files directly out of the `/files` dropdown onto Boltex to open them in the Drop flow with bounded reads and clear error feedback."
+      ],
+      "line": 22,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "instant-offline-ready-extension-new-tab",
+      "release": "1.0.12",
+      "section": "Highlights",
+      "subsection": "Faster, Calmer Launcher, Boltex Apps, and Instant Extension New Tab",
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Instant offline-ready Extension New Tab",
+      "text": "Eliminated multi-second startup stalls and visual clock or input ghosting so opening a new tab paints a matched backdrop immediately on frame 1 while verifying session state in parallel. Signing out or losing a session immediately clears the cached visual snapshot.",
+      "quote": "**Instant offline-ready Extension New Tab:** Eliminated multi-second startup stalls and visual clock or input ghosting so opening a new tab paints a matched backdrop immediately on frame 1 while verifying session state in parallel. Signing out or losing a session immediately clears the cached visual snapshot.",
+      "sentences": [
+        "Eliminated multi-second startup stalls and visual clock or input ghosting so opening a new tab paints a matched backdrop immediately on frame 1 while verifying session state in parallel.",
+        "Signing out or losing a session immediately clears the cached visual snapshot."
+      ],
+      "line": 23,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "shared-calm-and-zen-studio-in-the-extension-new-tab",
+      "release": "1.0.12",
+      "section": "Highlights",
+      "subsection": "Faster, Calmer Launcher, Boltex Apps, and Instant Extension New Tab",
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Shared Calm and Zen Studio in the Extension New Tab",
+      "text": "The browser extension New Tab now includes the same concentric `Calm | Zen | Settings` pill and Customize Studio (curated landscapes, ambient meshes, scrim slider, local photo upload, and frosted or solid card surfaces) with the full Launcher bar on top and crisp bottom-right placement for backdrop and privacy pills. Extension preferences stay independent from the built-in Boltex Browser and redact personal items whenever Privacy Mode is active.",
+      "quote": "**Shared Calm and Zen Studio in the Extension New Tab:** The browser extension New Tab now includes the same concentric `Calm | Zen | Settings` pill and Customize Studio (curated landscapes, ambient meshes, scrim slider, local photo upload, and frosted or solid card surfaces) with the full Launcher bar on top and crisp bottom-right placement for backdrop and privacy pills. Extension preferences stay independent from the built-in Boltex Browser and redact personal items whenever Privacy Mode is active.",
+      "sentences": [
+        "The browser extension New Tab now includes the same concentric `Calm | Zen | Settings` pill and Customize Studio (curated landscapes, ambient meshes, scrim slider, local photo upload, and frosted or solid card surfaces) with the full Launcher bar on top and crisp bottom-right placement for backdrop and privacy pills.",
+        "Extension preferences stay independent from the built-in Boltex Browser and redact personal items whenever Privacy Mode is active."
+      ],
+      "line": 24,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "full-width-responsive-send-to-switcher-rail",
+      "release": "1.0.12",
+      "section": "Highlights",
+      "subsection": "Faster, Calmer Launcher, Boltex Apps, and Instant Extension New Tab",
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Full-width, responsive `Send to` switcher rail",
+      "text": "The `Send to` rail under the Launcher now stays clean and quiet at rest, removes cramped truncation when horizontal space is available, and shows connectors, `Ask AI`, and enabled AI assistants inline with smooth horizontal scrolling only on narrow windows.",
+      "quote": "**Full-width, responsive `Send to` switcher rail:** The `Send to` rail under the Launcher now stays clean and quiet at rest, removes cramped truncation when horizontal space is available, and shows connectors, `Ask AI`, and enabled AI assistants inline with smooth horizontal scrolling only on narrow windows.",
+      "sentences": [
+        "The `Send to` rail under the Launcher now stays clean and quiet at rest, removes cramped truncation when horizontal space is available, and shows connectors, `Ask AI`, and enabled AI assistants inline with smooth horizontal scrolling only on narrow windows."
+      ],
+      "line": 25,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "quick-google-search-and-zero-jitter-launcher-stability",
+      "release": "1.0.12",
+      "section": "Highlights",
+      "subsection": "Faster, Calmer Launcher, Boltex Apps, and Instant Extension New Tab",
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Quick Google search and zero-jitter Launcher stability",
+      "text": "Press `Cmd+G` (macOS) or `Ctrl+G` (Windows and Linux) to send the typed query straight to Google search through the same DLP screening flow, with a subtle shortcut hint on the Google chip. Search-engine previews now include proper footer actions, typing retains matching rows without flicker or jumping, the new `Images` filter joins `All`, `/channels` filter bars stay on a single row with clamped tooltips, and `All`-scope bucket counts deduplicate images deterministically. True UTF-8 byte lengths now back PasteBlock truncation limits.",
+      "quote": "**Quick Google search and zero-jitter Launcher stability:** Press `Cmd+G` (macOS) or `Ctrl+G` (Windows and Linux) to send the typed query straight to Google search through the same DLP screening flow, with a subtle shortcut hint on the Google chip. Search-engine previews now include proper footer actions, typing retains matching rows without flicker or jumping, the new `Images` filter joins `All`, `/channels` filter bars stay on a single row with clamped tooltips, and `All`-scope bucket counts deduplicate images deterministically. True UTF-8 byte lengths now back PasteBlock truncation limits.",
+      "sentences": [
+        "Press `Cmd+G` (macOS) or `Ctrl+G` (Windows and Linux) to send the typed query straight to Google search through the same DLP screening flow, with a subtle shortcut hint on the Google chip.",
+        "Search-engine previews now include proper footer actions, typing retains matching rows without flicker or jumping, the new `Images` filter joins `All`, `/channels` filter bars stay on a single row with clamped tooltips, and `All`-scope bucket counts deduplicate images deterministically.",
+        "True UTF-8 byte lengths now back PasteBlock truncation limits."
+      ],
+      "line": 26,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "compact-resizable-browser-library-panel-and-smart-responsive",
+      "release": "1.0.12",
+      "section": "Highlights",
+      "subsection": "Built-in Browser Polish and Zero-Mouse Keyboard Accessibility",
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Compact, resizable Browser Library panel and smart responsive tab actions",
+      "text": "Downloads, History, Bookmarks (with clean right-pane scrolling and unclipped import/export buttons), Vault, and Permissions share a vertically efficient, drag-to-resize panel with compact controls and Privacy Mode redaction. Tab actions display full icons and labels when space fits and collapse progressively on narrower windows, the Bookmarks bar off toggle shows a clean diagonal-slash bookmark icon, and onboarding Welcome `Not now` button contrast is fixed.",
+      "quote": "**Compact, resizable Browser Library panel and smart responsive tab actions:** Downloads, History, Bookmarks (with clean right-pane scrolling and unclipped import/export buttons), Vault, and Permissions share a vertically efficient, drag-to-resize panel with compact controls and Privacy Mode redaction. Tab actions display full icons and labels when space fits and collapse progressively on narrower windows, the Bookmarks bar off toggle shows a clean diagonal-slash bookmark icon, and onboarding Welcome `Not now` button contrast is fixed.",
+      "sentences": [
+        "Downloads, History, Bookmarks (with clean right-pane scrolling and unclipped import/export buttons), Vault, and Permissions share a vertically efficient, drag-to-resize panel with compact controls and Privacy Mode redaction.",
+        "Tab actions display full icons and labels when space fits and collapse progressively on narrower windows, the Bookmarks bar off toggle shows a clean diagonal-slash bookmark icon, and onboarding Welcome `Not now` button contrast is fixed."
+      ],
+      "line": 29,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "fewer-false-positive-alerts-on-non-ai-websites",
+      "release": "1.0.12",
+      "section": "Highlights",
+      "subsection": "Built-in Browser Polish and Zero-Mouse Keyboard Accessibility",
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Fewer false-positive alerts on non-AI websites",
+      "text": "Background page requests and telemetry payloads on ordinary websites no longer trigger non-blocking sensitive-data banners; ordinary-site nudges fire only when you actively type or paste a high-confidence secret.",
+      "quote": "**Fewer false-positive alerts on non-AI websites:** Background page requests and telemetry payloads on ordinary websites no longer trigger non-blocking sensitive-data banners; ordinary-site nudges fire only when you actively type or paste a high-confidence secret.",
+      "sentences": [
+        "Background page requests and telemetry payloads on ordinary websites no longer trigger non-blocking sensitive-data banners; ordinary-site nudges fire only when you actively type or paste a high-confidence secret."
+      ],
+      "line": 30,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "flicker-free-macos-zen-summon-and-lower-background-overhead",
+      "release": "1.0.12",
+      "section": "Highlights",
+      "subsection": "Built-in Browser Polish and Zero-Mouse Keyboard Accessibility",
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Flicker-free macOS Zen summon and lower background overhead",
+      "text": "Disabled macOS automatic show and hide window animations on the main window so summoning Zen no longer flashes a grey side rim or bounces, and tightened idle scheduling across pinned shortcuts, tooltips, and update notices.",
+      "quote": "**Flicker-free macOS Zen summon and lower background overhead:** Disabled macOS automatic show and hide window animations on the main window so summoning Zen no longer flashes a grey side rim or bounces, and tightened idle scheduling across pinned shortcuts, tooltips, and update notices.",
+      "sentences": [
+        "Disabled macOS automatic show and hide window animations on the main window so summoning Zen no longer flashes a grey side rim or bounces, and tightened idle scheduling across pinned shortcuts, tooltips, and update notices."
+      ],
+      "line": 31,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "conflict-free-zero-mouse-keyboard-reachability",
+      "release": "1.0.12",
+      "section": "Highlights",
+      "subsection": "Built-in Browser Polish and Zero-Mouse Keyboard Accessibility",
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Conflict-free, zero-mouse keyboard reachability",
+      "text": "Audited and fixed keyboard navigation across the Launcher, Settings search, Browser Library and tab actions, Toasts (`Alt+Shift+N`), Banners, Dialogs (with reliable focus restoration on `Escape` and close), Menus, and SFTP file transfers so every control can be reached and operated cleanly without a mouse.",
+      "quote": "**Conflict-free, zero-mouse keyboard reachability:** Audited and fixed keyboard navigation across the Launcher, Settings search, Browser Library and tab actions, Toasts (`Alt+Shift+N`), Banners, Dialogs (with reliable focus restoration on `Escape` and close), Menus, and SFTP file transfers so every control can be reached and operated cleanly without a mouse.",
+      "sentences": [
+        "Audited and fixed keyboard navigation across the Launcher, Settings search, Browser Library and tab actions, Toasts (`Alt+Shift+N`), Banners, Dialogs (with reliable focus restoration on `Escape` and close), Menus, and SFTP file transfers so every control can be reached and operated cleanly without a mouse."
+      ],
+      "line": 32,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "upgrade-in-place",
+      "release": "1.0.12",
+      "section": "Upgrading",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": null,
+      "text": "Update in place from `1.0.11` on macOS, Windows, and Linux. All local Vault data, settings, and connected accounts carry over unchanged.",
+      "quote": "Update in place from `1.0.11` on macOS, Windows, and Linux. All local Vault data, settings, and connected accounts carry over unchanged.",
+      "sentences": [
+        "Update in place from `1.0.11` on macOS, Windows, and Linux.",
+        "All local Vault data, settings, and connected accounts carry over unchanged."
+      ],
+      "line": 36,
+      "is_claim": true,
+      "children": []
+    }
+  ],
+  "curated": true,
+  "needs_curation": false,
+  "uncurated_slugs": [],
+  "registry_slugs_not_in_notes": [],
+  "counts": {
+    "claims": 23,
+    "top_level": 20,
+    "sub_bullets": 3,
+    "not_claims": 0,
+    "curated": 23
+  }
+}

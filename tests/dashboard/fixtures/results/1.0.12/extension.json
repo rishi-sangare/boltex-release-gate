@@ -1,0 +1,111 @@
+{
+  "schema": "boltex-gate/result@1",
+  "fixture": true,
+  "suite": "extension",
+  "version": "1.0.12",
+  "platform": "any",
+  "started_at": "2026-12-27T10:22:00Z",
+  "finished_at": "2026-12-27T10:28:30Z",
+  "duration_s": 390.0,
+  "gate_commit": "fixture-0000000000000000000000000000000000",
+  "runner": {
+    "os": "linux",
+    "os_release": "6.8.0-1017-azure",
+    "arch": "x86_64",
+    "ci": true,
+    "runner_name": "fixture-ubuntu-24.04",
+    "run_url": null
+  },
+  "summary": {
+    "pass": 5,
+    "fail": 0,
+    "warn": 1,
+    "skip": 0,
+    "manual": 0,
+    "error": 0
+  },
+  "checks": [
+    {
+      "id": "extension.load.chrome",
+      "title": "Shipped Chrome extension loads",
+      "status": "pass",
+      "asset": null,
+      "expected": null,
+      "actual": null,
+      "metrics": {},
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "extension.newtab.chrome",
+      "title": "New Tab first paint (Chrome)",
+      "status": "pass",
+      "asset": null,
+      "expected": "<= 300 ms",
+      "actual": "180 ms",
+      "metrics": {
+        "first_paint_ms": 180
+      },
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "extension.paste-warning.chrome",
+      "title": "Paste warning fires on a fake secret (Chrome)",
+      "status": "pass",
+      "asset": null,
+      "expected": null,
+      "actual": null,
+      "metrics": {},
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "extension.load.firefox",
+      "title": "Shipped Firefox extension loads",
+      "status": "pass",
+      "asset": null,
+      "expected": null,
+      "actual": null,
+      "metrics": {},
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "extension.newtab.firefox",
+      "title": "New Tab first paint (Firefox)",
+      "status": "warn",
+      "asset": null,
+      "expected": "<= 300 ms",
+      "actual": "420 ms",
+      "metrics": {
+        "first_paint_ms": 420
+      },
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "extension.paste-warning.firefox",
+      "title": "Paste warning fires on a fake secret (Firefox)",
+      "status": "pass",
+      "asset": null,
+      "expected": null,
+      "actual": null,
+      "metrics": {},
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    }
+  ]
+}

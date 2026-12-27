@@ -1,0 +1,464 @@
+{
+  "schema": "boltex-gate/result@1",
+  "fixture": true,
+  "suite": "integrity",
+  "version": "1.0.12",
+  "platform": "any",
+  "started_at": "2026-12-27T10:02:00Z",
+  "finished_at": "2026-12-27T10:08:30Z",
+  "duration_s": 390.0,
+  "gate_commit": "fixture-0000000000000000000000000000000000",
+  "runner": {
+    "os": "linux",
+    "os_release": "6.8.0-1017-azure",
+    "arch": "x86_64",
+    "ci": true,
+    "runner_name": "fixture-ubuntu-24.04",
+    "run_url": null
+  },
+  "summary": {
+    "pass": 25,
+    "fail": 1,
+    "warn": 3,
+    "skip": 1,
+    "manual": 0,
+    "error": 0
+  },
+  "checks": [
+    {
+      "id": "integrity.sums.minisig",
+      "title": "SHA256SUMS.minisig verifies with the pinned release key",
+      "status": "pass",
+      "asset": "SHA256SUMS.minisig",
+      "expected": "valid",
+      "actual": "valid",
+      "metrics": {},
+      "evidence": [
+        "evidence/1.0.12/integrity/minisig.txt"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.sums.sigstore",
+      "title": "SHA256SUMS.sigstore.json verifies (Sigstore bundle v0.3)",
+      "status": "pass",
+      "asset": "SHA256SUMS.sigstore.json",
+      "expected": "valid",
+      "actual": "valid",
+      "metrics": {},
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.keys.pinned",
+      "title": "Release keys in install.sh match the keys first seen",
+      "status": "pass",
+      "asset": null,
+      "expected": "unchanged since 1.0.0",
+      "actual": "unchanged",
+      "metrics": {},
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.sha256.bolt-enterprise-1.0.12-aarch64-apple-darwin.app.tar.gz",
+      "title": "Bolt-Enterprise-1.0.12-aarch64-apple-darwin.app.tar.gz is listed in SHA256SUMS",
+      "status": "warn",
+      "asset": "Bolt-Enterprise-1.0.12-aarch64-apple-darwin.app.tar.gz",
+      "expected": "listed",
+      "actual": "not listed",
+      "metrics": {},
+      "evidence": [],
+      "notes": "Covered by its Tauri .sig only. Fixture text.",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.tauri-sig.bolt-enterprise-1.0.12-aarch64-apple-darwin.app.tar.gz",
+      "title": "Tauri updater signature of Bolt-Enterprise-1.0.12-aarch64-apple-darwin.app.tar.gz verifies",
+      "status": "pass",
+      "asset": "Bolt-Enterprise-1.0.12-aarch64-apple-darwin.app.tar.gz",
+      "expected": "valid",
+      "actual": "valid",
+      "metrics": {},
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.sha256.bolt-enterprise-1.0.12-aarch64-apple-darwin.dmg",
+      "title": "sha256 of Bolt-Enterprise-1.0.12-aarch64-apple-darwin.dmg matches SHA256SUMS",
+      "status": "pass",
+      "asset": "Bolt-Enterprise-1.0.12-aarch64-apple-darwin.dmg",
+      "expected": "3abd74697de907e6b9f5b052157a5437cc6f61ef64650956897a451babd975e5",
+      "actual": "3abd74697de907e6b9f5b052157a5437cc6f61ef64650956897a451babd975e5",
+      "metrics": {},
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.sha256.bolt-enterprise-1.0.12-aarch64-apple-darwin.pkg",
+      "title": "sha256 of Bolt-Enterprise-1.0.12-aarch64-apple-darwin.pkg matches SHA256SUMS",
+      "status": "pass",
+      "asset": "Bolt-Enterprise-1.0.12-aarch64-apple-darwin.pkg",
+      "expected": "80b8cf5ccd1d404f875a7fda19d8df9ab5bfb2b18957c35bbe301b3872a8afe5",
+      "actual": "80b8cf5ccd1d404f875a7fda19d8df9ab5bfb2b18957c35bbe301b3872a8afe5",
+      "metrics": {},
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.sha256.bolt-enterprise-1.0.12-x86_64-apple-darwin.app.tar.gz",
+      "title": "Bolt-Enterprise-1.0.12-x86_64-apple-darwin.app.tar.gz is listed in SHA256SUMS",
+      "status": "warn",
+      "asset": "Bolt-Enterprise-1.0.12-x86_64-apple-darwin.app.tar.gz",
+      "expected": "listed",
+      "actual": "not listed",
+      "metrics": {},
+      "evidence": [],
+      "notes": "Covered by its Tauri .sig only. Fixture text.",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.tauri-sig.bolt-enterprise-1.0.12-x86_64-apple-darwin.app.tar.gz",
+      "title": "Tauri updater signature of Bolt-Enterprise-1.0.12-x86_64-apple-darwin.app.tar.gz verifies",
+      "status": "pass",
+      "asset": "Bolt-Enterprise-1.0.12-x86_64-apple-darwin.app.tar.gz",
+      "expected": "valid",
+      "actual": "valid",
+      "metrics": {},
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.sha256.bolt-enterprise-1.0.12-x86_64-apple-darwin.dmg",
+      "title": "sha256 of Bolt-Enterprise-1.0.12-x86_64-apple-darwin.dmg matches SHA256SUMS",
+      "status": "pass",
+      "asset": "Bolt-Enterprise-1.0.12-x86_64-apple-darwin.dmg",
+      "expected": "7bff55fa38ef4a339e0ca50d9427e2de1c0416deede9b669b6246ab723932ed2",
+      "actual": "7bff55fa38ef4a339e0ca50d9427e2de1c0416deede9b669b6246ab723932ed2",
+      "metrics": {},
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.sha256.bolt-enterprise-1.0.12-x86_64-apple-darwin.pkg",
+      "title": "sha256 of Bolt-Enterprise-1.0.12-x86_64-apple-darwin.pkg matches SHA256SUMS",
+      "status": "pass",
+      "asset": "Bolt-Enterprise-1.0.12-x86_64-apple-darwin.pkg",
+      "expected": "7525f617c02e58183ab8ee3cb0858fd289ba2cc8e506c6fef180594b4ee578bf",
+      "actual": "7525f617c02e58183ab8ee3cb0858fd289ba2cc8e506c6fef180594b4ee578bf",
+      "metrics": {},
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.sha256.bolt-enterprise-1.0.12-x86_64-pc-windows-msvc.exe",
+      "title": "sha256 of Bolt-Enterprise-1.0.12-x86_64-pc-windows-msvc.exe matches SHA256SUMS",
+      "status": "pass",
+      "asset": "Bolt-Enterprise-1.0.12-x86_64-pc-windows-msvc.exe",
+      "expected": "ab7f3d8fbd5bfb4c69af8b8a03a604dba46fd8a3709426f9c27cdafb329a7308",
+      "actual": "ab7f3d8fbd5bfb4c69af8b8a03a604dba46fd8a3709426f9c27cdafb329a7308",
+      "metrics": {},
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.sha256.bolt-enterprise-1.0.12-x86_64-pc-windows-msvc.msi",
+      "title": "sha256 of Bolt-Enterprise-1.0.12-x86_64-pc-windows-msvc.msi matches SHA256SUMS",
+      "status": "pass",
+      "asset": "Bolt-Enterprise-1.0.12-x86_64-pc-windows-msvc.msi",
+      "expected": "ebd08e2686c747de21d9e496e9a9784aece1a15d596ed22c4f2c7c8cb1fac375",
+      "actual": "ebd08e2686c747de21d9e496e9a9784aece1a15d596ed22c4f2c7c8cb1fac375",
+      "metrics": {},
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.sha256.bolt-enterprise-1.0.12-x86_64-unknown-linux-gnu.appimage",
+      "title": "sha256 of Bolt-Enterprise-1.0.12-x86_64-unknown-linux-gnu.AppImage matches SHA256SUMS",
+      "status": "pass",
+      "asset": "Bolt-Enterprise-1.0.12-x86_64-unknown-linux-gnu.AppImage",
+      "expected": "2d5e2373090a23db48123ec9372f0e0a840876e00af41cdaee0428b4e0732f9d",
+      "actual": "2d5e2373090a23db48123ec9372f0e0a840876e00af41cdaee0428b4e0732f9d",
+      "metrics": {},
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.sha256.bolt-enterprise-1.0.12-x86_64-unknown-linux-gnu.deb",
+      "title": "sha256 of Bolt-Enterprise-1.0.12-x86_64-unknown-linux-gnu.deb matches SHA256SUMS",
+      "status": "pass",
+      "asset": "Bolt-Enterprise-1.0.12-x86_64-unknown-linux-gnu.deb",
+      "expected": "88d6a5a26aed202e6f6a447fde7976ea14b4a35e3f9a0b11e3c27c8745ddea49",
+      "actual": "88d6a5a26aed202e6f6a447fde7976ea14b4a35e3f9a0b11e3c27c8745ddea49",
+      "metrics": {},
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.sha256.bolt-cli-1.0.12-aarch64-apple-darwin",
+      "title": "sha256 of bolt-cli-1.0.12-aarch64-apple-darwin matches SHA256SUMS",
+      "status": "pass",
+      "asset": "bolt-cli-1.0.12-aarch64-apple-darwin",
+      "expected": "afbe37cbde7142df16dfc8aaab277e7a476e5e027c4c2d400b418c23bf3701d7",
+      "actual": "afbe37cbde7142df16dfc8aaab277e7a476e5e027c4c2d400b418c23bf3701d7",
+      "metrics": {},
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.sha256.bolt-cli-1.0.12-x86_64-apple-darwin",
+      "title": "sha256 of bolt-cli-1.0.12-x86_64-apple-darwin matches SHA256SUMS",
+      "status": "pass",
+      "asset": "bolt-cli-1.0.12-x86_64-apple-darwin",
+      "expected": "cbeb2aeefe8feeacfc8dfe16be87ee50a2944b99caaf328ebde652dc1fd2bd4e",
+      "actual": "cbeb2aeefe8feeacfc8dfe16be87ee50a2944b99caaf328ebde652dc1fd2bd4e",
+      "metrics": {},
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.sha256.bolt-cli-1.0.12-x86_64-pc-windows-msvc.exe",
+      "title": "sha256 of bolt-cli-1.0.12-x86_64-pc-windows-msvc.exe matches SHA256SUMS",
+      "status": "pass",
+      "asset": "bolt-cli-1.0.12-x86_64-pc-windows-msvc.exe",
+      "expected": "17719a16f7ef09f7bf2165d87df9805a81ec333bd7c9fec8d41be2536f3a5cdc",
+      "actual": "17719a16f7ef09f7bf2165d87df9805a81ec333bd7c9fec8d41be2536f3a5cdc",
+      "metrics": {},
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.sha256.bolt-cli-1.0.12-x86_64-unknown-linux-gnu",
+      "title": "sha256 of bolt-cli-1.0.12-x86_64-unknown-linux-gnu matches SHA256SUMS",
+      "status": "pass",
+      "asset": "bolt-cli-1.0.12-x86_64-unknown-linux-gnu",
+      "expected": "821fcb794c4b660993d47d6eec0e7a578a0186ba433bfdc77eb6c997d4150e79",
+      "actual": "821fcb794c4b660993d47d6eec0e7a578a0186ba433bfdc77eb6c997d4150e79",
+      "metrics": {},
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.updater-manifest.darwin-aarch64",
+      "title": "latest-enterprise-darwin-aarch64.json points at this release and its signature matches",
+      "status": "pass",
+      "asset": "latest-enterprise-darwin-aarch64.json",
+      "expected": {
+        "version": "1.0.12"
+      },
+      "actual": {
+        "version": "1.0.12"
+      },
+      "metrics": {},
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.updater-manifest.darwin-x86_64",
+      "title": "latest-enterprise-darwin-x86_64.json points at this release and its signature matches",
+      "status": "pass",
+      "asset": "latest-enterprise-darwin-x86_64.json",
+      "expected": {
+        "version": "1.0.12"
+      },
+      "actual": {
+        "version": "1.0.12"
+      },
+      "metrics": {},
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.updater-manifest.linux-x86_64",
+      "title": "latest-enterprise-linux-x86_64.json points at this release and its signature matches",
+      "status": "pass",
+      "asset": "latest-enterprise-linux-x86_64.json",
+      "expected": {
+        "version": "1.0.12"
+      },
+      "actual": {
+        "version": "1.0.12"
+      },
+      "metrics": {},
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.updater-manifest.windows-x86_64",
+      "title": "latest-enterprise-windows-x86_64.json points at this release and its signature matches",
+      "status": "pass",
+      "asset": "latest-enterprise-windows-x86_64.json",
+      "expected": {
+        "version": "1.0.12"
+      },
+      "actual": {
+        "version": "1.0.12"
+      },
+      "metrics": {},
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.sbom.diff",
+      "title": "CycloneDX SBOM parses; component diff against previous release",
+      "status": "pass",
+      "asset": "bolt-1.0.12.cdx.json",
+      "expected": null,
+      "actual": {
+        "added": 14,
+        "removed": 2,
+        "changed": 37
+      },
+      "metrics": {
+        "count": 1431,
+        "added": 14,
+        "removed": 2,
+        "changed": 37
+      },
+      "evidence": [
+        "evidence/1.0.12/integrity/sbom-diff.json"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.extension.permissions.chrome",
+      "title": "Chrome extension permissions unchanged from previous",
+      "status": "pass",
+      "asset": null,
+      "expected": [
+        "storage",
+        "tabs",
+        "clipboardRead"
+      ],
+      "actual": [
+        "storage",
+        "tabs",
+        "clipboardRead"
+      ],
+      "metrics": {},
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.extension.permissions.firefox",
+      "title": "Firefox extension permissions unchanged from previous",
+      "status": "pass",
+      "asset": null,
+      "expected": [
+        "storage",
+        "tabs",
+        "clipboardRead"
+      ],
+      "actual": [
+        "storage",
+        "tabs",
+        "clipboardRead"
+      ],
+      "metrics": {},
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.extension.compat",
+      "title": "bolt-extension-compat.json lists this release's extension version",
+      "status": "pass",
+      "asset": null,
+      "expected": null,
+      "actual": null,
+      "metrics": {},
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.firefox-updates",
+      "title": "bolt-firefox-updates.json offers this release's xpi",
+      "status": "fail",
+      "asset": null,
+      "expected": "1.0.95",
+      "actual": "1.0.91",
+      "metrics": {},
+      "evidence": [],
+      "notes": "Fixture: the update manifest still offers the previous xpi.",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.codesign.darwin-aarch64.bolt",
+      "title": "codesign --verify --deep on the app bundle",
+      "status": "skip",
+      "asset": null,
+      "expected": null,
+      "actual": null,
+      "metrics": {},
+      "evidence": [],
+      "notes": "Runs in the darwin-aarch64 matrix job, not here.",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.installer.tamper.install-sh",
+      "status": "warn",
+      "title": "Withheld pending coordinated disclosure",
+      "sensitive": true,
+      "notes": "Details are kept private and reported to Sparcle's security contact only.",
+      "asset": null,
+      "expected": null,
+      "actual": null,
+      "metrics": {},
+      "evidence": [],
+      "duration_ms": null
+    }
+  ]
+}

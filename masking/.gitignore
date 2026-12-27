@@ -1,0 +1,13 @@
+# Generated data never belongs in the repo (fake secrets look real to scanners)
+*.jsonl
+corpus*
+!corpus.py
+captures/
+tls/
+recordings/
+chrome-profile/
+*.pem
+*.key
+*.crt
+*.pcap
+*.pcapng

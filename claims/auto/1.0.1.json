@@ -1,0 +1,173 @@
+{
+  "schema": "boltex-gate/claims-auto@1",
+  "release": "1.0.1",
+  "notes_path": "releases/1.0.1/NOTES.md",
+  "notes_sha256": "a2e13323febe10339e6c7d7019f52a16bf4bbf594d5ed030ce9652ced56d1dcf",
+  "extractor_version": 1,
+  "summary": "Boltex by Sparcle 1.0.1 completes the transition to native **Boltex** app bundles, OS installers, Homebrew cask (`boltex`), and `boltex://` links while migrating existing installations in place with zero data or account loss.",
+  "sections": [
+    "New features",
+    "Improvements",
+    "Security and compliance",
+    "Upgrading"
+  ],
+  "claims": [
+    {
+      "slug": "native-boltex-bundles-and-os-installers",
+      "release": "1.0.1",
+      "section": "New features",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Native Boltex bundles and OS installers",
+      "text": "macOS builds now ship as `Boltex.app` (with `Boltex` Finder/DMG icon labels and volume titles), Windows installs use the `Boltex` application folder and Start Menu entry, and Linux desktops show `Boltex` in app search and menus.",
+      "quote": "**Native Boltex bundles and OS installers.** macOS builds now ship as `Boltex.app` (with `Boltex` Finder/DMG icon labels and volume titles), Windows installs use the `Boltex` application folder and Start Menu entry, and Linux desktops show `Boltex` in app search and menus.",
+      "sentences": [
+        "macOS builds now ship as `Boltex.app` (with `Boltex` Finder/DMG icon labels and volume titles), Windows installs use the `Boltex` application folder and Start Menu entry, and Linux desktops show `Boltex` in app search and menus."
+      ],
+      "line": 6,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "dual-custom-url-schemes-boltex-and-bolt",
+      "release": "1.0.1",
+      "section": "New features",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Dual custom URL schemes (`boltex://` and `bolt://`)",
+      "text": "Registered `boltex://` and `bolt://` deep-link schemes alongside existing `app.sparcle.bolt*` links for opening Boltex and handling shared links.",
+      "quote": "**Dual custom URL schemes (`boltex://` and `bolt://`).** Registered `boltex://` and `bolt://` deep-link schemes alongside existing `app.sparcle.bolt*` links for opening Boltex and handling shared links.",
+      "sentences": [
+        "Registered `boltex://` and `bolt://` deep-link schemes alongside existing `app.sparcle.bolt*` links for opening Boltex and handling shared links."
+      ],
+      "line": 7,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "renamed-homebrew-tap-cask-sparclehq-tap-boltex",
+      "release": "1.0.1",
+      "section": "New features",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Renamed Homebrew tap cask (`sparclehq/tap/boltex`)",
+      "text": "Renamed the tap cask from `bolt` to `boltex` with automatic `brew upgrade` migration and Trash cleanup for legacy `Bolt.app` and `Bolt Enterprise.app` bundles.",
+      "quote": "**Renamed Homebrew tap cask (`sparclehq/tap/boltex`).** Renamed the tap cask from `bolt` to `boltex` with automatic `brew upgrade` migration and Trash cleanup for legacy `Bolt.app` and `Bolt Enterprise.app` bundles.",
+      "sentences": [
+        "Renamed the tap cask from `bolt` to `boltex` with automatic `brew upgrade` migration and Trash cleanup for legacy `Bolt.app` and `Bolt Enterprise.app` bundles."
+      ],
+      "line": 8,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "updated-macos-system-permission-prompts-and-services-menu",
+      "release": "1.0.1",
+      "section": "Improvements",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Updated macOS system permission prompts and Services menu",
+      "text": "Updated macOS privacy usage descriptions (`Boltex reads your calendar...`, etc.) and right-click Services menu items (`Search in Boltex`, `Chat with Boltex about this`, `Open in Boltex`, `Send to Boltex`, `Note it in Boltex`) to match Boltex.",
+      "quote": "**Updated macOS system permission prompts and Services menu.** Updated macOS privacy usage descriptions (`Boltex reads your calendar...`, etc.) and right-click Services menu items (`Search in Boltex`, `Chat with Boltex about this`, `Open in Boltex`, `Send to Boltex`, `Note it in Boltex`) to match Boltex.",
+      "sentences": [
+        "Updated macOS privacy usage descriptions (`Boltex reads your calendar...`, etc.) and right-click Services menu items (`Search in Boltex`, `Chat with Boltex about this`, `Open in Boltex`, `Send to Boltex`, `Note it in Boltex`) to match Boltex."
+      ],
+      "line": 12,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "full-boltex-desktop-agent-and-extension-copy",
+      "release": "1.0.1",
+      "section": "Improvements",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Full Boltex desktop, agent, and extension copy",
+      "text": "Updated remaining in-app views, tray tooltip, About dialog, menu bar, AI assistant personas, browser extension (`1.0.63`), and personal advisory instructions (automatically carrying over existing instructions files) to Boltex.",
+      "quote": "**Full Boltex desktop, agent, and extension copy.** Updated remaining in-app views, tray tooltip, About dialog, menu bar, AI assistant personas, browser extension (`1.0.63`), and personal advisory instructions (automatically carrying over existing instructions files) to Boltex.",
+      "sentences": [
+        "Updated remaining in-app views, tray tooltip, About dialog, menu bar, AI assistant personas, browser extension (`1.0.63`), and personal advisory instructions (automatically carrying over existing instructions files) to Boltex."
+      ],
+      "line": 13,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "boltex-naming-across-public-release-feeds",
+      "release": "1.0.1",
+      "section": "Improvements",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Boltex naming across public release feeds",
+      "text": "Updated GitHub release titles, installer scripts, and package metadata to consistently use **Boltex**.",
+      "quote": "**Boltex naming across public release feeds.** Updated GitHub release titles, installer scripts, and package metadata to consistently use **Boltex**.",
+      "sentences": [
+        "Updated GitHub release titles, installer scripts, and package metadata to consistently use **Boltex**."
+      ],
+      "line": 14,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "consistent-bundle-identity-and-casa-continuity",
+      "release": "1.0.1",
+      "section": "Security and compliance",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Consistent bundle identity and CASA continuity",
+      "text": "The internal bundle identifier (`app.sparcle.bolt.enterprise`), embedded database storage, Vault encryption keys, Keychain items, and OAuth/CASA identity stay unchanged across the rename.",
+      "quote": "**Consistent bundle identity and CASA continuity.** The internal bundle identifier (`app.sparcle.bolt.enterprise`), embedded database storage, Vault encryption keys, Keychain items, and OAuth/CASA identity stay unchanged across the rename.",
+      "sentences": [
+        "The internal bundle identifier (`app.sparcle.bolt.enterprise`), embedded database storage, Vault encryption keys, Keychain items, and OAuth/CASA identity stay unchanged across the rename."
+      ],
+      "line": 18,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "upgrade-in-place",
+      "release": "1.0.1",
+      "section": "Upgrading",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": null,
+      "text": "Update in place from `1.0.0` or earlier `0.1.x` builds. On macOS, existing `Bolt.app` installations atomically relocate to `/Applications/Boltex.app` on first launch; macOS will ask once to confirm system privacy permissions for the renamed `.app` path while all data, Vault secrets, and sync settings carry over unchanged.",
+      "quote": "Update in place from `1.0.0` or earlier `0.1.x` builds. On macOS, existing `Bolt.app` installations atomically relocate to `/Applications/Boltex.app` on first launch; macOS will ask once to confirm system privacy permissions for the renamed `.app` path while all data, Vault secrets, and sync settings carry over unchanged.",
+      "sentences": [
+        "Update in place from `1.0.0` or earlier `0.1.x` builds.",
+        "On macOS, existing `Bolt.app` installations atomically relocate to `/Applications/Boltex.app` on first launch; macOS will ask once to confirm system privacy permissions for the renamed `.app` path while all data, Vault secrets, and sync settings carry over unchanged."
+      ],
+      "line": 22,
+      "is_claim": true,
+      "children": []
+    }
+  ],
+  "curated": false,
+  "needs_curation": true,
+  "uncurated_slugs": [
+    "native-boltex-bundles-and-os-installers",
+    "dual-custom-url-schemes-boltex-and-bolt",
+    "renamed-homebrew-tap-cask-sparclehq-tap-boltex",
+    "updated-macos-system-permission-prompts-and-services-menu",
+    "full-boltex-desktop-agent-and-extension-copy",
+    "boltex-naming-across-public-release-feeds",
+    "consistent-bundle-identity-and-casa-continuity",
+    "upgrade-in-place"
+  ],
+  "registry_slugs_not_in_notes": [],
+  "counts": {
+    "claims": 8,
+    "top_level": 8,
+    "sub_bullets": 0,
+    "not_claims": 0,
+    "curated": 0
+  }
+}

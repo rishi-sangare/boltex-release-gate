@@ -1,0 +1,1938 @@
+{
+  "schema": "boltex-gate/result@1",
+  "suite": "integrity",
+  "version": "1.0.9",
+  "platform": "any",
+  "started_at": "2026-12-27T14:52:18Z",
+  "finished_at": "2026-12-27T14:52:19Z",
+  "duration_s": 0.8,
+  "gate_commit": "93fd6586167cdee230b9ea85e14e8425197c5609",
+  "runner": {
+    "os": "darwin",
+    "os_release": "27.0.0",
+    "arch": "arm64",
+    "ci": false,
+    "runner_name": "local:Mac*",
+    "run_url": null
+  },
+  "summary": {
+    "pass": 60,
+    "fail": 0,
+    "warn": 3,
+    "skip": 21,
+    "manual": 0,
+    "error": 0
+  },
+  "checks": [
+    {
+      "id": "integrity.keys.agree",
+      "title": "install.sh, install.ps1, install-cli.sh and install-cli.ps1 pin the same keys",
+      "status": "pass",
+      "asset": "install.sh",
+      "expected": "identical updater key, key ladder and release-sums key in all installer scripts",
+      "actual": {
+        "updater_current": "ECBE99BEEDBDE572",
+        "release_sums": "B30A219120EAB701",
+        "ladder": [
+          "ECBE99BEEDBDE572 0.1.165..(open)",
+          "238BFF5348CC4976 0.1.163..0.1.164",
+          "2C4EC72DE66AD79D 0.1.48..0.1.162 forgeable"
+        ]
+      },
+      "metrics": {},
+      "evidence": [
+        "scripts read: install.sh, install.ps1, install-cli.sh, install-cli.ps1",
+        "key ids named in install.sh comments: ['238BFF5348CC4976', '2C4EC72DE66AD79D', 'B30A219120EAB701', 'ECBE99BEEDBDE572']",
+        "ladder rows covering 1.0.9: ['ECBE99BEEDBDE572']"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.keys.pinned",
+      "title": "Installer keys match the values pinned when first seen",
+      "status": "pass",
+      "asset": "install.sh",
+      "expected": {
+        "pinned_in": "1.0.0",
+        "updater_current": "ECBE99BEEDBDE572",
+        "release_sums": "B30A219120EAB701"
+      },
+      "actual": {
+        "updater_current": "ECBE99BEEDBDE572",
+        "release_sums": "B30A219120EAB701"
+      },
+      "metrics": {},
+      "evidence": [
+        "checks/integrity/pinned_keys.json"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.sums.minisig",
+      "title": "SHA256SUMS.minisig verifies with the release-sums key from this release's install.sh",
+      "status": "pass",
+      "asset": "SHA256SUMS",
+      "expected": "Ed25519 signature by key B30A219120EAB701, file and trusted comment both valid",
+      "actual": "alg=ED sig_key_id=B30A219120EAB701 pub_key_id=B30A219120EAB701 key_id_match=True file_sig=True trusted_comment_sig=True",
+      "metrics": {},
+      "evidence": [
+        "trusted comment: Sparcle release SHA256SUMS 2026-12-24T09:21:37Z",
+        "verifier: checks/integrity/minisign.py (PyNaCl)"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.sha256.bolt-enterprise-1.0.9-aarch64-apple-darwin.dmg",
+      "title": "sha256 of Bolt-Enterprise-1.0.9-aarch64-apple-darwin.dmg matches SHA256SUMS",
+      "status": "skip",
+      "asset": "Bolt-Enterprise-1.0.9-aarch64-apple-darwin.dmg",
+      "expected": null,
+      "actual": null,
+      "metrics": {},
+      "evidence": [],
+      "notes": "metadata-only run: big asset not downloaded (full runs cover the latest two releases)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.sha256.bolt-enterprise-1.0.9-aarch64-apple-darwin.pkg",
+      "title": "sha256 of Bolt-Enterprise-1.0.9-aarch64-apple-darwin.pkg matches SHA256SUMS",
+      "status": "skip",
+      "asset": "Bolt-Enterprise-1.0.9-aarch64-apple-darwin.pkg",
+      "expected": null,
+      "actual": null,
+      "metrics": {},
+      "evidence": [],
+      "notes": "metadata-only run: big asset not downloaded (full runs cover the latest two releases)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.sha256.bolt-enterprise-1.0.9-x86_64-apple-darwin.dmg",
+      "title": "sha256 of Bolt-Enterprise-1.0.9-x86_64-apple-darwin.dmg matches SHA256SUMS",
+      "status": "skip",
+      "asset": "Bolt-Enterprise-1.0.9-x86_64-apple-darwin.dmg",
+      "expected": null,
+      "actual": null,
+      "metrics": {},
+      "evidence": [],
+      "notes": "metadata-only run: big asset not downloaded (full runs cover the latest two releases)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.sha256.bolt-enterprise-1.0.9-x86_64-apple-darwin.pkg",
+      "title": "sha256 of Bolt-Enterprise-1.0.9-x86_64-apple-darwin.pkg matches SHA256SUMS",
+      "status": "skip",
+      "asset": "Bolt-Enterprise-1.0.9-x86_64-apple-darwin.pkg",
+      "expected": null,
+      "actual": null,
+      "metrics": {},
+      "evidence": [],
+      "notes": "metadata-only run: big asset not downloaded (full runs cover the latest two releases)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.sha256.bolt-enterprise-1.0.9-x86_64-pc-windows-msvc.exe",
+      "title": "sha256 of Bolt-Enterprise-1.0.9-x86_64-pc-windows-msvc.exe matches SHA256SUMS",
+      "status": "skip",
+      "asset": "Bolt-Enterprise-1.0.9-x86_64-pc-windows-msvc.exe",
+      "expected": null,
+      "actual": null,
+      "metrics": {},
+      "evidence": [],
+      "notes": "metadata-only run: big asset not downloaded (full runs cover the latest two releases)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.sha256.bolt-enterprise-1.0.9-x86_64-pc-windows-msvc.msi",
+      "title": "sha256 of Bolt-Enterprise-1.0.9-x86_64-pc-windows-msvc.msi matches SHA256SUMS",
+      "status": "skip",
+      "asset": "Bolt-Enterprise-1.0.9-x86_64-pc-windows-msvc.msi",
+      "expected": null,
+      "actual": null,
+      "metrics": {},
+      "evidence": [],
+      "notes": "metadata-only run: big asset not downloaded (full runs cover the latest two releases)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.sha256.bolt-enterprise-1.0.9-x86_64-unknown-linux-gnu.appimage",
+      "title": "sha256 of Bolt-Enterprise-1.0.9-x86_64-unknown-linux-gnu.AppImage matches SHA256SUMS",
+      "status": "skip",
+      "asset": "Bolt-Enterprise-1.0.9-x86_64-unknown-linux-gnu.AppImage",
+      "expected": null,
+      "actual": null,
+      "metrics": {},
+      "evidence": [],
+      "notes": "metadata-only run: big asset not downloaded (full runs cover the latest two releases)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.sha256.bolt-enterprise-1.0.9-x86_64-unknown-linux-gnu.deb",
+      "title": "sha256 of Bolt-Enterprise-1.0.9-x86_64-unknown-linux-gnu.deb matches SHA256SUMS",
+      "status": "skip",
+      "asset": "Bolt-Enterprise-1.0.9-x86_64-unknown-linux-gnu.deb",
+      "expected": null,
+      "actual": null,
+      "metrics": {},
+      "evidence": [],
+      "notes": "metadata-only run: big asset not downloaded (full runs cover the latest two releases)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.sha256.bolt-cli-1.0.9-aarch64-apple-darwin",
+      "title": "sha256 of bolt-cli-1.0.9-aarch64-apple-darwin matches SHA256SUMS",
+      "status": "skip",
+      "asset": "bolt-cli-1.0.9-aarch64-apple-darwin",
+      "expected": null,
+      "actual": null,
+      "metrics": {},
+      "evidence": [],
+      "notes": "metadata-only run: big asset not downloaded (full runs cover the latest two releases)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.sha256.bolt-cli-1.0.9-x86_64-apple-darwin",
+      "title": "sha256 of bolt-cli-1.0.9-x86_64-apple-darwin matches SHA256SUMS",
+      "status": "skip",
+      "asset": "bolt-cli-1.0.9-x86_64-apple-darwin",
+      "expected": null,
+      "actual": null,
+      "metrics": {},
+      "evidence": [],
+      "notes": "metadata-only run: big asset not downloaded (full runs cover the latest two releases)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.sha256.bolt-cli-1.0.9-x86_64-pc-windows-msvc.exe",
+      "title": "sha256 of bolt-cli-1.0.9-x86_64-pc-windows-msvc.exe matches SHA256SUMS",
+      "status": "skip",
+      "asset": "bolt-cli-1.0.9-x86_64-pc-windows-msvc.exe",
+      "expected": null,
+      "actual": null,
+      "metrics": {},
+      "evidence": [],
+      "notes": "metadata-only run: big asset not downloaded (full runs cover the latest two releases)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.sha256.bolt-cli-1.0.9-x86_64-unknown-linux-gnu",
+      "title": "sha256 of bolt-cli-1.0.9-x86_64-unknown-linux-gnu matches SHA256SUMS",
+      "status": "skip",
+      "asset": "bolt-cli-1.0.9-x86_64-unknown-linux-gnu",
+      "expected": null,
+      "actual": null,
+      "metrics": {},
+      "evidence": [],
+      "notes": "metadata-only run: big asset not downloaded (full runs cover the latest two releases)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.github-digest.bolt-enterprise-1.0.9-aarch64-apple-darwin.app.tar.gz",
+      "title": "GitHub digest of Bolt-Enterprise-1.0.9-aarch64-apple-darwin.app.tar.gz matches SHA256SUMS and our hash",
+      "status": "skip",
+      "asset": "Bolt-Enterprise-1.0.9-aarch64-apple-darwin.app.tar.gz",
+      "expected": null,
+      "actual": "40c3fd01ec401f6a7ba763709248d29f35d77c013238387ea69cd37a6f58c9b2",
+      "metrics": {},
+      "evidence": [],
+      "notes": "not listed in SHA256SUMS and not hashed in this run (metadata-only)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.github-digest.bolt-enterprise-1.0.9-aarch64-apple-darwin.app.tar.gz.sig",
+      "title": "GitHub digest of Bolt-Enterprise-1.0.9-aarch64-apple-darwin.app.tar.gz.sig matches own hash (cache)",
+      "status": "pass",
+      "asset": "Bolt-Enterprise-1.0.9-aarch64-apple-darwin.app.tar.gz.sig",
+      "expected": "9a9af32dfe499b060e4b7483686abe6ee710f4efb48d00b48feef34f59aa7e24",
+      "actual": "9a9af32dfe499b060e4b7483686abe6ee710f4efb48d00b48feef34f59aa7e24",
+      "metrics": {},
+      "evidence": [
+        "compared with: own hash (cache)"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.github-digest.bolt-enterprise-1.0.9-aarch64-apple-darwin.dmg",
+      "title": "GitHub digest of Bolt-Enterprise-1.0.9-aarch64-apple-darwin.dmg matches SHA256SUMS",
+      "status": "pass",
+      "asset": "Bolt-Enterprise-1.0.9-aarch64-apple-darwin.dmg",
+      "expected": "35e0a8ebb108b0cc75ea26a439881ff02ed3ff7ad785f34448eeb7452aecaa4a",
+      "actual": "35e0a8ebb108b0cc75ea26a439881ff02ed3ff7ad785f34448eeb7452aecaa4a",
+      "metrics": {},
+      "evidence": [
+        "compared with: SHA256SUMS"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.github-digest.bolt-enterprise-1.0.9-aarch64-apple-darwin.pkg",
+      "title": "GitHub digest of Bolt-Enterprise-1.0.9-aarch64-apple-darwin.pkg matches SHA256SUMS",
+      "status": "pass",
+      "asset": "Bolt-Enterprise-1.0.9-aarch64-apple-darwin.pkg",
+      "expected": "7f12990fd4ecd2c75f455964e3ce2f7e677b9d156076d1450be81ab779e47081",
+      "actual": "7f12990fd4ecd2c75f455964e3ce2f7e677b9d156076d1450be81ab779e47081",
+      "metrics": {},
+      "evidence": [
+        "compared with: SHA256SUMS"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.github-digest.bolt-enterprise-1.0.9-x86_64-apple-darwin.app.tar.gz",
+      "title": "GitHub digest of Bolt-Enterprise-1.0.9-x86_64-apple-darwin.app.tar.gz matches SHA256SUMS and our hash",
+      "status": "skip",
+      "asset": "Bolt-Enterprise-1.0.9-x86_64-apple-darwin.app.tar.gz",
+      "expected": null,
+      "actual": "684591750020931fa55be7b53ff4d1b84c17acbe5f14948210994074380c2103",
+      "metrics": {},
+      "evidence": [],
+      "notes": "not listed in SHA256SUMS and not hashed in this run (metadata-only)",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.github-digest.bolt-enterprise-1.0.9-x86_64-apple-darwin.app.tar.gz.sig",
+      "title": "GitHub digest of Bolt-Enterprise-1.0.9-x86_64-apple-darwin.app.tar.gz.sig matches own hash (cache)",
+      "status": "pass",
+      "asset": "Bolt-Enterprise-1.0.9-x86_64-apple-darwin.app.tar.gz.sig",
+      "expected": "fedfe7546e247f6fab9d342dd05faa5c19dbe99bb2ef9f9a9e426cd3fb0a35a2",
+      "actual": "fedfe7546e247f6fab9d342dd05faa5c19dbe99bb2ef9f9a9e426cd3fb0a35a2",
+      "metrics": {},
+      "evidence": [
+        "compared with: own hash (cache)"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.github-digest.bolt-enterprise-1.0.9-x86_64-apple-darwin.dmg",
+      "title": "GitHub digest of Bolt-Enterprise-1.0.9-x86_64-apple-darwin.dmg matches SHA256SUMS",
+      "status": "pass",
+      "asset": "Bolt-Enterprise-1.0.9-x86_64-apple-darwin.dmg",
+      "expected": "57bfaff219ee03306211523424652258849c329df750b5f76873d9b2c6e6cc5d",
+      "actual": "57bfaff219ee03306211523424652258849c329df750b5f76873d9b2c6e6cc5d",
+      "metrics": {},
+      "evidence": [
+        "compared with: SHA256SUMS"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.github-digest.bolt-enterprise-1.0.9-x86_64-apple-darwin.pkg",
+      "title": "GitHub digest of Bolt-Enterprise-1.0.9-x86_64-apple-darwin.pkg matches SHA256SUMS",
+      "status": "pass",
+      "asset": "Bolt-Enterprise-1.0.9-x86_64-apple-darwin.pkg",
+      "expected": "68db974dc6d91ec26cd4795616244ed11d5e1df94cd728892bc46437391ccc5d",
+      "actual": "68db974dc6d91ec26cd4795616244ed11d5e1df94cd728892bc46437391ccc5d",
+      "metrics": {},
+      "evidence": [
+        "compared with: SHA256SUMS"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.github-digest.bolt-enterprise-1.0.9-x86_64-pc-windows-msvc.exe",
+      "title": "GitHub digest of Bolt-Enterprise-1.0.9-x86_64-pc-windows-msvc.exe matches SHA256SUMS",
+      "status": "pass",
+      "asset": "Bolt-Enterprise-1.0.9-x86_64-pc-windows-msvc.exe",
+      "expected": "01667caffb3724144cd264f17e2c00b8f8291574b338580e07d354a3f3c45813",
+      "actual": "01667caffb3724144cd264f17e2c00b8f8291574b338580e07d354a3f3c45813",
+      "metrics": {},
+      "evidence": [
+        "compared with: SHA256SUMS"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.github-digest.bolt-enterprise-1.0.9-x86_64-pc-windows-msvc.exe.sig",
+      "title": "GitHub digest of Bolt-Enterprise-1.0.9-x86_64-pc-windows-msvc.exe.sig matches own hash (cache)",
+      "status": "pass",
+      "asset": "Bolt-Enterprise-1.0.9-x86_64-pc-windows-msvc.exe.sig",
+      "expected": "31a09f9d997de7a4d56f14d06a6833c2346d26b4efc0997bbba742565584ac6b",
+      "actual": "31a09f9d997de7a4d56f14d06a6833c2346d26b4efc0997bbba742565584ac6b",
+      "metrics": {},
+      "evidence": [
+        "compared with: own hash (cache)"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.github-digest.bolt-enterprise-1.0.9-x86_64-pc-windows-msvc.msi",
+      "title": "GitHub digest of Bolt-Enterprise-1.0.9-x86_64-pc-windows-msvc.msi matches SHA256SUMS",
+      "status": "pass",
+      "asset": "Bolt-Enterprise-1.0.9-x86_64-pc-windows-msvc.msi",
+      "expected": "5cac51e54a9d5fbc09e99d81a38eaaceb1b8f921db5d922ce90ae00136e2a250",
+      "actual": "5cac51e54a9d5fbc09e99d81a38eaaceb1b8f921db5d922ce90ae00136e2a250",
+      "metrics": {},
+      "evidence": [
+        "compared with: SHA256SUMS"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.github-digest.bolt-enterprise-1.0.9-x86_64-pc-windows-msvc.msi.sig",
+      "title": "GitHub digest of Bolt-Enterprise-1.0.9-x86_64-pc-windows-msvc.msi.sig matches own hash (cache)",
+      "status": "pass",
+      "asset": "Bolt-Enterprise-1.0.9-x86_64-pc-windows-msvc.msi.sig",
+      "expected": "37975174e3d4690de0c2d7f29a7db9b75005117d5641889db1e47fb791c80c7c",
+      "actual": "37975174e3d4690de0c2d7f29a7db9b75005117d5641889db1e47fb791c80c7c",
+      "metrics": {},
+      "evidence": [
+        "compared with: own hash (cache)"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.github-digest.bolt-enterprise-1.0.9-x86_64-unknown-linux-gnu.appimage",
+      "title": "GitHub digest of Bolt-Enterprise-1.0.9-x86_64-unknown-linux-gnu.AppImage matches SHA256SUMS",
+      "status": "pass",
+      "asset": "Bolt-Enterprise-1.0.9-x86_64-unknown-linux-gnu.AppImage",
+      "expected": "7bd7e00a46e6133aaf880d6d2df557d8c3853dbead899ca01f6ccb3b627b03ea",
+      "actual": "7bd7e00a46e6133aaf880d6d2df557d8c3853dbead899ca01f6ccb3b627b03ea",
+      "metrics": {},
+      "evidence": [
+        "compared with: SHA256SUMS"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.github-digest.bolt-enterprise-1.0.9-x86_64-unknown-linux-gnu.appimage.sig",
+      "title": "GitHub digest of Bolt-Enterprise-1.0.9-x86_64-unknown-linux-gnu.AppImage.sig matches own hash (cache)",
+      "status": "pass",
+      "asset": "Bolt-Enterprise-1.0.9-x86_64-unknown-linux-gnu.AppImage.sig",
+      "expected": "ed102a46c5957a4fa3aa5fffc4cd20f0f5668be750ef179ad78e2041f24c9468",
+      "actual": "ed102a46c5957a4fa3aa5fffc4cd20f0f5668be750ef179ad78e2041f24c9468",
+      "metrics": {},
+      "evidence": [
+        "compared with: own hash (cache)"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.github-digest.bolt-enterprise-1.0.9-x86_64-unknown-linux-gnu.deb",
+      "title": "GitHub digest of Bolt-Enterprise-1.0.9-x86_64-unknown-linux-gnu.deb matches SHA256SUMS",
+      "status": "pass",
+      "asset": "Bolt-Enterprise-1.0.9-x86_64-unknown-linux-gnu.deb",
+      "expected": "16ea980cd3da1635fb75aecb4ec91b1bc79d9bc34cea1a9d7567aa37c4b89b50",
+      "actual": "16ea980cd3da1635fb75aecb4ec91b1bc79d9bc34cea1a9d7567aa37c4b89b50",
+      "metrics": {},
+      "evidence": [
+        "compared with: SHA256SUMS"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.github-digest.bolt-enterprise-1.0.9-x86_64-unknown-linux-gnu.deb.sig",
+      "title": "GitHub digest of Bolt-Enterprise-1.0.9-x86_64-unknown-linux-gnu.deb.sig matches own hash (cache)",
+      "status": "pass",
+      "asset": "Bolt-Enterprise-1.0.9-x86_64-unknown-linux-gnu.deb.sig",
+      "expected": "a3d41bd152cf4f7736d86c107e88342ef4122f0a09524f632ecb1e2cae50413f",
+      "actual": "a3d41bd152cf4f7736d86c107e88342ef4122f0a09524f632ecb1e2cae50413f",
+      "metrics": {},
+      "evidence": [
+        "compared with: own hash (cache)"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.github-digest.sha256sums",
+      "title": "GitHub digest of SHA256SUMS matches own hash (cache)",
+      "status": "pass",
+      "asset": "SHA256SUMS",
+      "expected": "f9f4046a6791d6fa9dc836e478c1217f99d872cf4c919e0ef0a6f89e5e3936db",
+      "actual": "f9f4046a6791d6fa9dc836e478c1217f99d872cf4c919e0ef0a6f89e5e3936db",
+      "metrics": {},
+      "evidence": [
+        "compared with: own hash (cache)"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.github-digest.sha256sums.minisig",
+      "title": "GitHub digest of SHA256SUMS.minisig matches own hash (cache)",
+      "status": "pass",
+      "asset": "SHA256SUMS.minisig",
+      "expected": "738a165b7fb360d600e09072ddb5114004e7035e8580a53b9c697db777b2ee71",
+      "actual": "738a165b7fb360d600e09072ddb5114004e7035e8580a53b9c697db777b2ee71",
+      "metrics": {},
+      "evidence": [
+        "compared with: own hash (cache)"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.github-digest.sha256sums.sigstore.json",
+      "title": "GitHub digest of SHA256SUMS.sigstore.json matches own hash (cache)",
+      "status": "pass",
+      "asset": "SHA256SUMS.sigstore.json",
+      "expected": "4910834d41dea006a5d8e2b60b0c93060c5313669d2a83a2b7e0899a09d194a7",
+      "actual": "4910834d41dea006a5d8e2b60b0c93060c5313669d2a83a2b7e0899a09d194a7",
+      "metrics": {},
+      "evidence": [
+        "compared with: own hash (cache)"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.github-digest.virustotal.md",
+      "title": "GitHub digest of VIRUSTOTAL.md matches own hash (cache)",
+      "status": "pass",
+      "asset": "VIRUSTOTAL.md",
+      "expected": "35b0ad28df6a5ae2d388e71d4fd15c7a11982467c765063e937ae59e3e91a135",
+      "actual": "35b0ad28df6a5ae2d388e71d4fd15c7a11982467c765063e937ae59e3e91a135",
+      "metrics": {},
+      "evidence": [
+        "compared with: own hash (cache)"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.github-digest.bolt-1.0.9-allowlist-aarch64.zip",
+      "title": "GitHub digest of bolt-1.0.9-allowlist-aarch64.zip matches own hash (cache)",
+      "status": "pass",
+      "asset": "bolt-1.0.9-allowlist-aarch64.zip",
+      "expected": "1e46028a8d44a8c852dfe500ed74c858854d36fd86fe5205575e76b442ed9955",
+      "actual": "1e46028a8d44a8c852dfe500ed74c858854d36fd86fe5205575e76b442ed9955",
+      "metrics": {},
+      "evidence": [
+        "compared with: own hash (cache)"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.github-digest.bolt-1.0.9-allowlist-x86_64.zip",
+      "title": "GitHub digest of bolt-1.0.9-allowlist-x86_64.zip matches own hash (cache)",
+      "status": "pass",
+      "asset": "bolt-1.0.9-allowlist-x86_64.zip",
+      "expected": "a5286d36314ed8c6c613e05bb9877bc13d02140382cfd0689e397c1fb5c987d2",
+      "actual": "a5286d36314ed8c6c613e05bb9877bc13d02140382cfd0689e397c1fb5c987d2",
+      "metrics": {},
+      "evidence": [
+        "compared with: own hash (cache)"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.github-digest.bolt-1.0.9.cdx.json",
+      "title": "GitHub digest of bolt-1.0.9.cdx.json matches own hash (cache)",
+      "status": "pass",
+      "asset": "bolt-1.0.9.cdx.json",
+      "expected": "cdbd31913767dbe9fbf98fc91933424875b325dda26a1a71cdf9e0009ca6c785",
+      "actual": "cdbd31913767dbe9fbf98fc91933424875b325dda26a1a71cdf9e0009ca6c785",
+      "metrics": {},
+      "evidence": [
+        "compared with: own hash (cache)"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.github-digest.bolt-chrome-1.0.89.zip",
+      "title": "GitHub digest of bolt-chrome-1.0.89.zip matches own hash (cache)",
+      "status": "pass",
+      "asset": "bolt-chrome-1.0.89.zip",
+      "expected": "e8753617454d5ec3f096cfce990f7a8609cf3d94a5e3378f3b950f0a5fb55f79",
+      "actual": "e8753617454d5ec3f096cfce990f7a8609cf3d94a5e3378f3b950f0a5fb55f79",
+      "metrics": {},
+      "evidence": [
+        "compared with: own hash (cache)"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.github-digest.bolt-chrome-1.0.89.zip.minisig",
+      "title": "GitHub digest of bolt-chrome-1.0.89.zip.minisig matches own hash (cache)",
+      "status": "pass",
+      "asset": "bolt-chrome-1.0.89.zip.minisig",
+      "expected": "6336ba3537271c67cc060c99afcd259ae9be1f0250e458a1ecbd85076d81363a",
+      "actual": "6336ba3537271c67cc060c99afcd259ae9be1f0250e458a1ecbd85076d81363a",
+      "metrics": {},
+      "evidence": [
+        "compared with: own hash (cache)"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.github-digest.bolt-cli-1.0.9-aarch64-apple-darwin",
+      "title": "GitHub digest of bolt-cli-1.0.9-aarch64-apple-darwin matches SHA256SUMS",
+      "status": "pass",
+      "asset": "bolt-cli-1.0.9-aarch64-apple-darwin",
+      "expected": "2ef3582d1d9031ebbface6476c120849e3b7ee3330cebf6196b5e17dfc2aeef2",
+      "actual": "2ef3582d1d9031ebbface6476c120849e3b7ee3330cebf6196b5e17dfc2aeef2",
+      "metrics": {},
+      "evidence": [
+        "compared with: SHA256SUMS"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.github-digest.bolt-cli-1.0.9-x86_64-apple-darwin",
+      "title": "GitHub digest of bolt-cli-1.0.9-x86_64-apple-darwin matches SHA256SUMS",
+      "status": "pass",
+      "asset": "bolt-cli-1.0.9-x86_64-apple-darwin",
+      "expected": "27016627c409648c20e84d8dc8cf1fb27d0e59bf2e8f37faa5e8966f24e4daac",
+      "actual": "27016627c409648c20e84d8dc8cf1fb27d0e59bf2e8f37faa5e8966f24e4daac",
+      "metrics": {},
+      "evidence": [
+        "compared with: SHA256SUMS"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.github-digest.bolt-cli-1.0.9-x86_64-pc-windows-msvc.exe",
+      "title": "GitHub digest of bolt-cli-1.0.9-x86_64-pc-windows-msvc.exe matches SHA256SUMS",
+      "status": "pass",
+      "asset": "bolt-cli-1.0.9-x86_64-pc-windows-msvc.exe",
+      "expected": "4c556cce5266289e7a37d875311bbb0f28fa8fbf8304835d4855971f52a9f370",
+      "actual": "4c556cce5266289e7a37d875311bbb0f28fa8fbf8304835d4855971f52a9f370",
+      "metrics": {},
+      "evidence": [
+        "compared with: SHA256SUMS"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.github-digest.bolt-cli-1.0.9-x86_64-unknown-linux-gnu",
+      "title": "GitHub digest of bolt-cli-1.0.9-x86_64-unknown-linux-gnu matches SHA256SUMS",
+      "status": "pass",
+      "asset": "bolt-cli-1.0.9-x86_64-unknown-linux-gnu",
+      "expected": "c98c8ba382e8d0da85369184caafb094aef27742c1bc16c3a80976a619f8caef",
+      "actual": "c98c8ba382e8d0da85369184caafb094aef27742c1bc16c3a80976a619f8caef",
+      "metrics": {},
+      "evidence": [
+        "compared with: SHA256SUMS"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.github-digest.bolt-extension-compat.json",
+      "title": "GitHub digest of bolt-extension-compat.json matches own hash (cache)",
+      "status": "pass",
+      "asset": "bolt-extension-compat.json",
+      "expected": "3ea234e2e4133754304f50c77203b010c43eee0badb6966510837304902d1bef",
+      "actual": "3ea234e2e4133754304f50c77203b010c43eee0badb6966510837304902d1bef",
+      "metrics": {},
+      "evidence": [
+        "compared with: own hash (cache)"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.github-digest.bolt-firefox-1.0.89.xpi",
+      "title": "GitHub digest of bolt-firefox-1.0.89.xpi matches own hash (cache)",
+      "status": "pass",
+      "asset": "bolt-firefox-1.0.89.xpi",
+      "expected": "c16a1ac5d0eafb1a18373a13f68ebae258f667ae015a8da65b7c3fd221c7ef5d",
+      "actual": "c16a1ac5d0eafb1a18373a13f68ebae258f667ae015a8da65b7c3fd221c7ef5d",
+      "metrics": {},
+      "evidence": [
+        "compared with: own hash (cache)"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.github-digest.bolt-firefox-1.0.89.xpi.minisig",
+      "title": "GitHub digest of bolt-firefox-1.0.89.xpi.minisig matches own hash (cache)",
+      "status": "pass",
+      "asset": "bolt-firefox-1.0.89.xpi.minisig",
+      "expected": "7eea7c0cbe673b400c075055fed5af4ad5d0c728c99cd5414431d398e32d28dd",
+      "actual": "7eea7c0cbe673b400c075055fed5af4ad5d0c728c99cd5414431d398e32d28dd",
+      "metrics": {},
+      "evidence": [
+        "compared with: own hash (cache)"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.github-digest.bolt-firefox-updates.json",
+      "title": "GitHub digest of bolt-firefox-updates.json matches own hash (cache)",
+      "status": "pass",
+      "asset": "bolt-firefox-updates.json",
+      "expected": "0735afddcb65a928b2fa93e0d674567c94c948c447e2bf6849113b027b225c74",
+      "actual": "0735afddcb65a928b2fa93e0d674567c94c948c447e2bf6849113b027b225c74",
+      "metrics": {},
+      "evidence": [
+        "compared with: own hash (cache)"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.github-digest.bolt-firefox.xpi",
+      "title": "GitHub digest of bolt-firefox.xpi matches own hash (cache)",
+      "status": "pass",
+      "asset": "bolt-firefox.xpi",
+      "expected": "c16a1ac5d0eafb1a18373a13f68ebae258f667ae015a8da65b7c3fd221c7ef5d",
+      "actual": "c16a1ac5d0eafb1a18373a13f68ebae258f667ae015a8da65b7c3fd221c7ef5d",
+      "metrics": {},
+      "evidence": [
+        "compared with: own hash (cache)"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.github-digest.check-installer-sync.sh",
+      "title": "GitHub digest of check-installer-sync.sh matches own hash (cache)",
+      "status": "pass",
+      "asset": "check-installer-sync.sh",
+      "expected": "62a829b64c9f032ac4e49f1bf66377b5b70b82e07f7eb1dc7e4324fcde4aef91",
+      "actual": "62a829b64c9f032ac4e49f1bf66377b5b70b82e07f7eb1dc7e4324fcde4aef91",
+      "metrics": {},
+      "evidence": [
+        "compared with: own hash (cache)"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.github-digest.check-pg-pin-sync.sh",
+      "title": "GitHub digest of check-pg-pin-sync.sh matches own hash (cache)",
+      "status": "pass",
+      "asset": "check-pg-pin-sync.sh",
+      "expected": "943724e30f76282b087333f60369c953e24890e5c146ebdd0918ae3ace07544a",
+      "actual": "943724e30f76282b087333f60369c953e24890e5c146ebdd0918ae3ace07544a",
+      "metrics": {},
+      "evidence": [
+        "compared with: own hash (cache)"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.github-digest.install-cli.ps1",
+      "title": "GitHub digest of install-cli.ps1 matches own hash (cache)",
+      "status": "pass",
+      "asset": "install-cli.ps1",
+      "expected": "9d0690e99968043c3bc20e1f5d5bba9c18da7a667918a9a7d16537a286fb33c3",
+      "actual": "9d0690e99968043c3bc20e1f5d5bba9c18da7a667918a9a7d16537a286fb33c3",
+      "metrics": {},
+      "evidence": [
+        "compared with: own hash (cache)"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.github-digest.install-cli.sh",
+      "title": "GitHub digest of install-cli.sh matches own hash (cache)",
+      "status": "pass",
+      "asset": "install-cli.sh",
+      "expected": "aff5bf42da1b602fe48b7e86c9b426d65284dcd5a1d723fd38417693d42e1524",
+      "actual": "aff5bf42da1b602fe48b7e86c9b426d65284dcd5a1d723fd38417693d42e1524",
+      "metrics": {},
+      "evidence": [
+        "compared with: own hash (cache)"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.github-digest.install.ps1",
+      "title": "GitHub digest of install.ps1 matches own hash (cache)",
+      "status": "pass",
+      "asset": "install.ps1",
+      "expected": "ef0e3d8ec0aeac6e7a2f5bcf2ee7038dbf649ac1f984be32fd75621b17c06460",
+      "actual": "ef0e3d8ec0aeac6e7a2f5bcf2ee7038dbf649ac1f984be32fd75621b17c06460",
+      "metrics": {},
+      "evidence": [
+        "compared with: own hash (cache)"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.github-digest.install.sh",
+      "title": "GitHub digest of install.sh matches own hash (cache)",
+      "status": "pass",
+      "asset": "install.sh",
+      "expected": "b1f748068a734e2f269df91f1bbb988c0b9d5fefeffe05e0ffa251cba3050376",
+      "actual": "b1f748068a734e2f269df91f1bbb988c0b9d5fefeffe05e0ffa251cba3050376",
+      "metrics": {},
+      "evidence": [
+        "compared with: own hash (cache)"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.github-digest.latest-enterprise-darwin-aarch64.json",
+      "title": "GitHub digest of latest-enterprise-darwin-aarch64.json matches own hash (cache)",
+      "status": "pass",
+      "asset": "latest-enterprise-darwin-aarch64.json",
+      "expected": "68983d2ee6c373ffff235d3f680a41b0d34c5059490047e648b24426e5a2244e",
+      "actual": "68983d2ee6c373ffff235d3f680a41b0d34c5059490047e648b24426e5a2244e",
+      "metrics": {},
+      "evidence": [
+        "compared with: own hash (cache)"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.github-digest.latest-enterprise-darwin-x86_64.json",
+      "title": "GitHub digest of latest-enterprise-darwin-x86_64.json matches own hash (cache)",
+      "status": "pass",
+      "asset": "latest-enterprise-darwin-x86_64.json",
+      "expected": "ccd7a956036d65319f18769988105e40c0d6568aba662efa97d5a8e91209ffff",
+      "actual": "ccd7a956036d65319f18769988105e40c0d6568aba662efa97d5a8e91209ffff",
+      "metrics": {},
+      "evidence": [
+        "compared with: own hash (cache)"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.github-digest.latest-enterprise-linux-x86_64.json",
+      "title": "GitHub digest of latest-enterprise-linux-x86_64.json matches own hash (cache)",
+      "status": "pass",
+      "asset": "latest-enterprise-linux-x86_64.json",
+      "expected": "b45dbb05ec49655397fb7ae302c9fc03632c7d1ef11d347c8e80844eb11c0696",
+      "actual": "b45dbb05ec49655397fb7ae302c9fc03632c7d1ef11d347c8e80844eb11c0696",
+      "metrics": {},
+      "evidence": [
+        "compared with: own hash (cache)"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.github-digest.latest-enterprise-windows-x86_64.json",
+      "title": "GitHub digest of latest-enterprise-windows-x86_64.json matches own hash (cache)",
+      "status": "pass",
+      "asset": "latest-enterprise-windows-x86_64.json",
+      "expected": "77fd2332c9e43bcc13a41d29816768d55675340298d8157921523c3904f9248d",
+      "actual": "77fd2332c9e43bcc13a41d29816768d55675340298d8157921523c3904f9248d",
+      "metrics": {},
+      "evidence": [
+        "compared with: own hash (cache)"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.github-digest.sync-cli-verifier.sh",
+      "title": "GitHub digest of sync-cli-verifier.sh matches own hash (cache)",
+      "status": "pass",
+      "asset": "sync-cli-verifier.sh",
+      "expected": "04442be1bae3a5d1d7e3707540002bf24b0ec9cc8bc83682aad1c982e701ae5d",
+      "actual": "04442be1bae3a5d1d7e3707540002bf24b0ec9cc8bc83682aad1c982e701ae5d",
+      "metrics": {},
+      "evidence": [
+        "compared with: own hash (cache)"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.github-digest.uninstall.sh",
+      "title": "GitHub digest of uninstall.sh matches own hash (cache)",
+      "status": "pass",
+      "asset": "uninstall.sh",
+      "expected": "65cc7ab5838e6bce3ef42893f6773984305de8402cd5c1881a645a1e9e682633",
+      "actual": "65cc7ab5838e6bce3ef42893f6773984305de8402cd5c1881a645a1e9e682633",
+      "metrics": {},
+      "evidence": [
+        "compared with: own hash (cache)"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.sums.coverage",
+      "title": "Which assets SHA256SUMS does not cover, and whether something else does",
+      "status": "warn",
+      "asset": "SHA256SUMS",
+      "expected": "every executable or installable asset is covered by a signature",
+      "actual": {
+        "listed_in_sha256sums": 12,
+        "listed_kinds": [
+          "cli",
+          "desktop-installer"
+        ],
+        "covered_elsewhere": {
+          "checksums": {
+            "assets": [
+              "SHA256SUMS"
+            ],
+            "by": "is the list; signed by SHA256SUMS.minisig and the Sigstore bundle"
+          },
+          "extension": {
+            "assets": [
+              "bolt-chrome-1.0.89.zip",
+              "bolt-firefox-1.0.89.xpi"
+            ],
+            "by": "its own .minisig"
+          },
+          "minisig": {
+            "assets": [
+              "SHA256SUMS.minisig",
+              "bolt-chrome-1.0.89.zip.minisig",
+              "bolt-firefox-1.0.89.xpi.minisig"
+            ],
+            "by": "is itself a signature"
+          },
+          "sigstore-bundle": {
+            "assets": [
+              "SHA256SUMS.sigstore.json"
+            ],
+            "by": "is itself a signature"
+          },
+          "tauri-sig": {
+            "assets": [
+              "Bolt-Enterprise-1.0.9-aarch64-apple-darwin.app.tar.gz.sig",
+              "Bolt-Enterprise-1.0.9-x86_64-apple-darwin.app.tar.gz.sig",
+              "Bolt-Enterprise-1.0.9-x86_64-pc-windows-msvc.exe.sig",
+              "Bolt-Enterprise-1.0.9-x86_64-pc-windows-msvc.msi.sig",
+              "Bolt-Enterprise-1.0.9-x86_64-unknown-linux-gnu.AppImage.sig",
+              "Bolt-Enterprise-1.0.9-x86_64-unknown-linux-gnu.deb.sig"
+            ],
+            "by": "is itself a signature"
+          },
+          "updater-bundle": {
+            "assets": [
+              "Bolt-Enterprise-1.0.9-aarch64-apple-darwin.app.tar.gz",
+              "Bolt-Enterprise-1.0.9-x86_64-apple-darwin.app.tar.gz"
+            ],
+            "by": "its Tauri updater .sig (minisign, updater key), also embedded in the updater manifest"
+          }
+        },
+        "not_covered": {
+          "allowlist": {
+            "assets": [
+              "bolt-1.0.9-allowlist-aarch64.zip",
+              "bolt-1.0.9-allowlist-x86_64.zip"
+            ],
+            "why": "unsigned"
+          },
+          "doc": {
+            "assets": [
+              "VIRUSTOTAL.md"
+            ],
+            "why": "unsigned documentation"
+          },
+          "extension": {
+            "assets": [
+              "bolt-firefox.xpi"
+            ],
+            "why": "no .minisig published for this file name"
+          },
+          "extension-compat": {
+            "assets": [
+              "bolt-extension-compat.json"
+            ],
+            "why": "unsigned compatibility metadata"
+          },
+          "firefox-update-manifest": {
+            "assets": [
+              "bolt-firefox-updates.json"
+            ],
+            "why": "unsigned, but each entry carries an update_hash that Firefox checks"
+          },
+          "sbom": {
+            "assets": [
+              "bolt-1.0.9.cdx.json"
+            ],
+            "why": "unsigned public metadata"
+          },
+          "updater-manifest": {
+            "assets": [
+              "latest-enterprise-darwin-aarch64.json",
+              "latest-enterprise-darwin-x86_64.json",
+              "latest-enterprise-linux-x86_64.json",
+              "latest-enterprise-windows-x86_64.json"
+            ],
+            "why": "the JSON is unsigned, but the signature inside it is what the updater checks"
+          }
+        }
+      },
+      "metrics": {
+        "count": 12
+      },
+      "evidence": [],
+      "notes": "Not covered by any release signature: allowlist (2): unsigned; doc (1): unsigned documentation; extension (1): no .minisig published for this file name; extension-compat (1): unsigned compatibility metadata; firefox-update-manifest (1): unsigned, but each entry carries an update_hash that Firefox checks; sbom (1): unsigned public metadata; updater-manifest (4): the JSON is unsigned, but the signature inside it is what the updater checks. Installer scripts are assessed by a separate check.",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.virustotal.hashes",
+      "title": "The installer hashes VIRUSTOTAL.md links to are the ones in SHA256SUMS",
+      "status": "pass",
+      "asset": "VIRUSTOTAL.md",
+      "expected": 12,
+      "actual": {
+        "listed": 9,
+        "mismatched": [],
+        "not_in_sha256sums": [],
+        "in_sha256sums_but_not_listed": [
+          "bolt-cli-1.0.9-aarch64-apple-darwin",
+          "bolt-cli-1.0.9-x86_64-apple-darwin",
+          "bolt-cli-1.0.9-x86_64-unknown-linux-gnu"
+        ]
+      },
+      "metrics": {
+        "count": 9
+      },
+      "evidence": [],
+      "notes": "3 files in SHA256SUMS have no VirusTotal link: bolt-cli-1.0.9-aarch64-apple-darwin, bolt-cli-1.0.9-x86_64-apple-darwin, bolt-cli-1.0.9-x86_64-unknown-linux-gnu",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.tauri-sig.bolt-enterprise-1.0.9-aarch64-apple-darwin.app.tar.gz",
+      "title": "Bolt-Enterprise-1.0.9-aarch64-apple-darwin.app.tar.gz.sig verifies against the updater key ladder",
+      "status": "skip",
+      "asset": "Bolt-Enterprise-1.0.9-aarch64-apple-darwin.app.tar.gz",
+      "expected": "ECBE99BEEDBDE572",
+      "actual": "ECBE99BEEDBDE572",
+      "metrics": {},
+      "evidence": [
+        "signature key id ECBE99BEEDBDE572 = updater-current",
+        "algorithm ED (prehashed BLAKE2b-512)",
+        "trusted comment: timestamp:1798100404\tfile:Boltex.app.tar.gz"
+      ],
+      "notes": "metadata-only run: key id and trusted-comment signature checked; the file signature needs the asset's BLAKE2b-512, computed only in full runs",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.tauri-sig.bolt-enterprise-1.0.9-x86_64-apple-darwin.app.tar.gz",
+      "title": "Bolt-Enterprise-1.0.9-x86_64-apple-darwin.app.tar.gz.sig verifies against the updater key ladder",
+      "status": "skip",
+      "asset": "Bolt-Enterprise-1.0.9-x86_64-apple-darwin.app.tar.gz",
+      "expected": "ECBE99BEEDBDE572",
+      "actual": "ECBE99BEEDBDE572",
+      "metrics": {},
+      "evidence": [
+        "signature key id ECBE99BEEDBDE572 = updater-current",
+        "algorithm ED (prehashed BLAKE2b-512)",
+        "trusted comment: timestamp:1798100544\tfile:Boltex.app.tar.gz"
+      ],
+      "notes": "metadata-only run: key id and trusted-comment signature checked; the file signature needs the asset's BLAKE2b-512, computed only in full runs",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.tauri-sig.bolt-enterprise-1.0.9-x86_64-pc-windows-msvc.exe",
+      "title": "Bolt-Enterprise-1.0.9-x86_64-pc-windows-msvc.exe.sig verifies against the updater key ladder",
+      "status": "skip",
+      "asset": "Bolt-Enterprise-1.0.9-x86_64-pc-windows-msvc.exe",
+      "expected": "ECBE99BEEDBDE572",
+      "actual": "ECBE99BEEDBDE572",
+      "metrics": {},
+      "evidence": [
+        "signature key id ECBE99BEEDBDE572 = updater-current",
+        "algorithm ED (prehashed BLAKE2b-512)",
+        "trusted comment: timestamp:1798103058\tfile:Bolt-Enterprise-1.0.9-x86_64-pc-windows-msvc.exe"
+      ],
+      "notes": "metadata-only run: key id and trusted-comment signature checked; the file signature needs the asset's BLAKE2b-512, computed only in full runs",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.tauri-sig.bolt-enterprise-1.0.9-x86_64-pc-windows-msvc.msi",
+      "title": "Bolt-Enterprise-1.0.9-x86_64-pc-windows-msvc.msi.sig verifies against the updater key ladder",
+      "status": "skip",
+      "asset": "Bolt-Enterprise-1.0.9-x86_64-pc-windows-msvc.msi",
+      "expected": "ECBE99BEEDBDE572",
+      "actual": "ECBE99BEEDBDE572",
+      "metrics": {},
+      "evidence": [
+        "signature key id ECBE99BEEDBDE572 = updater-current",
+        "algorithm ED (prehashed BLAKE2b-512)",
+        "trusted comment: timestamp:1798103026\tfile:Bolt-Enterprise-1.0.9-x86_64-pc-windows-msvc.msi"
+      ],
+      "notes": "metadata-only run: key id and trusted-comment signature checked; the file signature needs the asset's BLAKE2b-512, computed only in full runs",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.tauri-sig.bolt-enterprise-1.0.9-x86_64-unknown-linux-gnu.appimage",
+      "title": "Bolt-Enterprise-1.0.9-x86_64-unknown-linux-gnu.AppImage.sig verifies against the updater key ladder",
+      "status": "skip",
+      "asset": "Bolt-Enterprise-1.0.9-x86_64-unknown-linux-gnu.AppImage",
+      "expected": "ECBE99BEEDBDE572",
+      "actual": "ECBE99BEEDBDE572",
+      "metrics": {},
+      "evidence": [
+        "signature key id ECBE99BEEDBDE572 = updater-current",
+        "algorithm ED (prehashed BLAKE2b-512)",
+        "trusted comment: timestamp:1798100092\tfile:Boltex_1.0.9_amd64.AppImage"
+      ],
+      "notes": "metadata-only run: key id and trusted-comment signature checked; the file signature needs the asset's BLAKE2b-512, computed only in full runs",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.tauri-sig.bolt-enterprise-1.0.9-x86_64-unknown-linux-gnu.deb",
+      "title": "Bolt-Enterprise-1.0.9-x86_64-unknown-linux-gnu.deb.sig verifies against the updater key ladder",
+      "status": "skip",
+      "asset": "Bolt-Enterprise-1.0.9-x86_64-unknown-linux-gnu.deb",
+      "expected": "ECBE99BEEDBDE572",
+      "actual": "ECBE99BEEDBDE572",
+      "metrics": {},
+      "evidence": [
+        "signature key id ECBE99BEEDBDE572 = updater-current",
+        "algorithm ED (prehashed BLAKE2b-512)",
+        "trusted comment: timestamp:1798100100\tfile:Bolt-Enterprise-1.0.9-x86_64-unknown-linux-gnu.deb"
+      ],
+      "notes": "metadata-only run: key id and trusted-comment signature checked; the file signature needs the asset's BLAKE2b-512, computed only in full runs",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.extension.minisig.bolt-chrome-1.0.89.zip",
+      "title": "bolt-chrome-1.0.89.zip.minisig verifies (signed by the release-sums key)",
+      "status": "pass",
+      "asset": "bolt-chrome-1.0.89.zip",
+      "expected": "valid signature by a pinned key",
+      "actual": "alg=ED sig_key_id=B30A219120EAB701 pub_key_id=B30A219120EAB701 key_id_match=True file_sig=True trusted_comment_sig=True",
+      "metrics": {},
+      "evidence": [
+        "signer identified by key id: release-sums (B30A219120EAB701)",
+        "trusted comment: Sparcle release bolt-chrome-1.0.89.zip 2026-12-24T07:59:45Z"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.extension.minisig.bolt-firefox-1.0.89.xpi",
+      "title": "bolt-firefox-1.0.89.xpi.minisig verifies (signed by the release-sums key)",
+      "status": "pass",
+      "asset": "bolt-firefox-1.0.89.xpi",
+      "expected": "valid signature by a pinned key",
+      "actual": "alg=ED sig_key_id=B30A219120EAB701 pub_key_id=B30A219120EAB701 key_id_match=True file_sig=True trusted_comment_sig=True",
+      "metrics": {},
+      "evidence": [
+        "signer identified by key id: release-sums (B30A219120EAB701)",
+        "trusted comment: Sparcle release bolt-firefox-1.0.89.xpi 2026-12-24T07:59:46Z"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.sums.sigstore",
+      "title": "SHA256SUMS.sigstore.json verifies (Fulcio chain, Rekor inclusion, signer identity pinned)",
+      "status": "pass",
+      "asset": "SHA256SUMS",
+      "expected": {
+        "identity": "team@sparcle.app",
+        "issuer": "https://github.com/login/oauth",
+        "pinned_in": "1.0.0"
+      },
+      "actual": {
+        "san": [
+          "team@sparcle.app"
+        ],
+        "cert_not_before": "2026-12-24T09:19:54+00:00",
+        "cert_not_after": "2026-12-24T09:29:54+00:00",
+        "cert_issuer": "CN=sigstore-intermediate,O=sigstore.dev",
+        "fulcio_extensions": {
+          "issuer (v1)": "https://github.com/login/oauth",
+          "issuer": "https://github.com/login/oauth",
+          "1.3.6.1.4.1.57264.1.24": "CgkyNDk1NDkyNDMSJmh0dHBzOiUyRiUyRmdpdGh1Yi5jb20lMkZsb2dpbiUyRm9hdXRo"
+        },
+        "issuer": "https://github.com/login/oauth",
+        "workflow_ref": null,
+        "bundle_media_type": "application/vnd.dev.sigstore.bundle.v0.3+json"
+      },
+      "metrics": {},
+      "evidence": [
+        "verifier: sigstore-python Verifier.production() with policy.Identity"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.updater-manifest.darwin-aarch64",
+      "title": "latest-enterprise-darwin-aarch64.json: version, URL, asset, signature and pub_date are right",
+      "status": "pass",
+      "asset": "latest-enterprise-darwin-aarch64.json",
+      "expected": {
+        "version": "1.0.9",
+        "url_prefix": "https://github.com/SparcleHQ/sparcle.app/releases/download/v1.0.9/"
+      },
+      "actual": {
+        "version": "1.0.9",
+        "pub_date": "2026-12-24T08:22:12Z",
+        "platform_keys": [
+          "darwin-aarch64"
+        ]
+      },
+      "metrics": {
+        "count": 1
+      },
+      "evidence": [
+        "pub_date 2026-12-24T08:22:12Z; release published 2026-12-24T06:33:39Z; previous release 2026-12-23T11:15:01Z",
+        "darwin-aarch64: Bolt-Enterprise-1.0.9-aarch64-apple-darwin.app.tar.gz, key id ECBE99BEEDBDE572, file signature not checked (metadata-only run)"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.updater-manifest.darwin-x86_64",
+      "title": "latest-enterprise-darwin-x86_64.json: version, URL, asset, signature and pub_date are right",
+      "status": "pass",
+      "asset": "latest-enterprise-darwin-x86_64.json",
+      "expected": {
+        "version": "1.0.9",
+        "url_prefix": "https://github.com/SparcleHQ/sparcle.app/releases/download/v1.0.9/"
+      },
+      "actual": {
+        "version": "1.0.9",
+        "pub_date": "2026-12-24T08:25:19Z",
+        "platform_keys": [
+          "darwin-x86_64"
+        ]
+      },
+      "metrics": {
+        "count": 1
+      },
+      "evidence": [
+        "pub_date 2026-12-24T08:25:19Z; release published 2026-12-24T06:33:39Z; previous release 2026-12-23T11:15:01Z",
+        "darwin-x86_64: Bolt-Enterprise-1.0.9-x86_64-apple-darwin.app.tar.gz, key id ECBE99BEEDBDE572, file signature not checked (metadata-only run)"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.updater-manifest.linux-x86_64",
+      "title": "latest-enterprise-linux-x86_64.json: version, URL, asset, signature and pub_date are right",
+      "status": "pass",
+      "asset": "latest-enterprise-linux-x86_64.json",
+      "expected": {
+        "version": "1.0.9",
+        "url_prefix": "https://github.com/SparcleHQ/sparcle.app/releases/download/v1.0.9/"
+      },
+      "actual": {
+        "version": "1.0.9",
+        "pub_date": "2026-12-24T08:16:42Z",
+        "platform_keys": [
+          "linux-x86_64"
+        ]
+      },
+      "metrics": {
+        "count": 1
+      },
+      "evidence": [
+        "pub_date 2026-12-24T08:16:42Z; release published 2026-12-24T06:33:39Z; previous release 2026-12-23T11:15:01Z",
+        "linux-x86_64: Bolt-Enterprise-1.0.9-x86_64-unknown-linux-gnu.AppImage, key id ECBE99BEEDBDE572, file signature not checked (metadata-only run)"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.updater-manifest.windows-x86_64",
+      "title": "latest-enterprise-windows-x86_64.json: version, URL, asset, signature and pub_date are right",
+      "status": "pass",
+      "asset": "latest-enterprise-windows-x86_64.json",
+      "expected": {
+        "version": "1.0.9",
+        "url_prefix": "https://github.com/SparcleHQ/sparcle.app/releases/download/v1.0.9/"
+      },
+      "actual": {
+        "version": "1.0.9",
+        "pub_date": "2026-12-24T09:07:40Z",
+        "platform_keys": [
+          "windows-x86_64",
+          "windows-x86_64-msi",
+          "windows-x86_64-nsis"
+        ]
+      },
+      "metrics": {
+        "count": 3
+      },
+      "evidence": [
+        "pub_date 2026-12-24T09:07:40Z; release published 2026-12-24T06:33:39Z; previous release 2026-12-23T11:15:01Z",
+        "windows-x86_64: Bolt-Enterprise-1.0.9-x86_64-pc-windows-msvc.exe, key id ECBE99BEEDBDE572, file signature not checked (metadata-only run)",
+        "windows-x86_64-msi: Bolt-Enterprise-1.0.9-x86_64-pc-windows-msvc.msi, key id ECBE99BEEDBDE572, file signature not checked (metadata-only run)",
+        "windows-x86_64-nsis: Bolt-Enterprise-1.0.9-x86_64-pc-windows-msvc.exe, key id ECBE99BEEDBDE572, file signature not checked (metadata-only run)"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.sbom.metadata",
+      "title": "bolt-1.0.9.cdx.json describes 1.0.9 and its artifact hashes agree with SHA256SUMS",
+      "status": "warn",
+      "asset": "bolt-1.0.9.cdx.json",
+      "expected": {
+        "version": "1.0.9",
+        "artifacts": 12
+      },
+      "actual": {
+        "spec": "1.5",
+        "component": {
+          "type": "application",
+          "name": "Bolt Enterprise",
+          "version": "1.0.9"
+        },
+        "artifact_hashes": 0,
+        "components": 2716
+      },
+      "metrics": {
+        "count": 2716
+      },
+      "evidence": [
+        "SBOM lists 0 artifact hashes; 0 match SHA256SUMS"
+      ],
+      "notes": "the SBOM carries no bolt:artifact-sha256 entries, so nothing ties it to the shipped files",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.sbom.diff",
+      "title": "SBOM changes 1.0.8 -> 1.0.9",
+      "status": "pass",
+      "asset": "bolt-1.0.9.cdx.json",
+      "expected": null,
+      "actual": {
+        "components_old": 2898,
+        "components_new": 2716,
+        "packages_old": 2331,
+        "packages_new": 2149,
+        "added": 1,
+        "removed": 183,
+        "version_changed": 10,
+        "license_changed": 0,
+        "added_by_ecosystem": {
+          "npm": 1
+        },
+        "removed_by_ecosystem": {
+          "(no purl: application)": 19,
+          "(no purl: file)": 163,
+          "generic": 1
+        }
+      },
+      "metrics": {
+        "components_old": 2898,
+        "components_new": 2716,
+        "packages_old": 2331,
+        "packages_new": 2149,
+        "added": 1,
+        "removed": 183,
+        "version_changed": 10,
+        "license_changed": 0
+      },
+      "evidence": [
+        "results/1.0.9/sbom-diff.json",
+        "version changes (first 8): library:bolt ['1.0.8']->['1.0.9'], library:bolt-admin-core ['1.0.8']->['1.0.9'], library:bolt-api ['1.0.8']->['1.0.9'], library:bolt-api-core ['1.0.8']->['1.0.9'], library:bolt-audit-proof ['1.0.8']->['1.0.9'], library:bolt-gateway-core ['1.0.8']->['1.0.9'], library:bolt-mcp-import ['1.0.8']->['1.0.9'], library:bolt-prompt-guard ['1.0.8']->['1.0.9']"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.extension.permissions.chrome",
+      "title": "chrome extension 1.0.89 -> 1.0.89: permission surface",
+      "status": "pass",
+      "asset": "bolt-chrome-1.0.89.zip",
+      "expected": "no new permissions, host permissions, content-script matches, CSP or externally_connectable changes",
+      "actual": {
+        "surface": {
+          "manifest_version": 3,
+          "version": "1.0.89",
+          "permissions": [
+            "alarms",
+            "contextMenus",
+            "declarativeNetRequest",
+            "declarativeNetRequestWithHostAccess",
+            "nativeMessaging",
+            "offscreen",
+            "scripting",
+            "sidePanel",
+            "storage",
+            "tabs"
+          ],
+          "host_permissions": [
+            "http://127.0.0.1:13017/*",
+            "http://127.0.0.1:13018/*",
+            "http://127.0.0.1:13019/*",
+            "http://127.0.0.1:13020/*",
+            "http://127.0.0.1:13021/*",
+            "http://127.0.0.1:13022/*",
+            "http://127.0.0.1:13023/*",
+            "http://127.0.0.1:13024/*",
+            "http://127.0.0.1:13025/*",
+            "http://127.0.0.1:13026/*",
+            "http://127.0.0.1:13027/*",
+            "http://localhost:13017/*",
+            "http://localhost:13018/*",
+            "http://localhost:13019/*",
+            "http://localhost:13020/*",
+            "http://localhost:13021/*",
+            "http://localhost:13022/*",
+            "http://localhost:13023/*",
+            "http://localhost:13024/*",
+            "http://localhost:13025/*",
+            "http://localhost:13026/*",
+            "http://localhost:13027/*",
+            "https://127.0.0.1:13017/*",
+            "https://127.0.0.1:13018/*",
+            "https://127.0.0.1:13019/*",
+            "https://127.0.0.1:13020/*",
+            "https://127.0.0.1:13021/*",
+            "https://127.0.0.1:13022/*",
+            "https://127.0.0.1:13023/*",
+            "https://127.0.0.1:13024/*",
+            "https://127.0.0.1:13025/*",
+            "https://127.0.0.1:13026/*",
+            "https://127.0.0.1:13027/*",
+            "https://localhost:13017/*",
+            "https://localhost:13018/*",
+            "https://localhost:13019/*",
+            "https://localhost:13020/*",
+            "https://localhost:13021/*",
+            "https://localhost:13022/*",
+            "https://localhost:13023/*",
+            "https://localhost:13024/*",
+            "https://localhost:13025/*",
+            "https://localhost:13026/*",
+            "https://localhost:13027/*"
+          ],
+          "optional_permissions": [
+            "browsingData"
+          ],
+          "optional_host_permissions": [],
+          "content_scripts_matches": [
+            "http://*/*",
+            "http://localhost:13017/*",
+            "http://localhost:13018/*",
+            "http://localhost:13019/*",
+            "http://localhost:13020/*",
+            "https://*.chat.openai.com/*",
+            "https://*.chatgpt.com/*",
+            "https://*.claude.ai/*",
+            "https://*.copilot.microsoft.com/*",
+            "https://*.gemini.google.com/*",
+            "https://*.perplexity.ai/*",
+            "https://*/*",
+            "https://chat.openai.com/*",
+            "https://chatgpt.com/*",
+            "https://claude.ai/*",
+            "https://copilot.microsoft.com/*",
+            "https://gemini.google.com/*",
+            "https://localhost:13017/*",
+            "https://localhost:13018/*",
+            "https://localhost:13019/*",
+            "https://localhost:13020/*",
+            "https://perplexity.ai/*"
+          ],
+          "content_scripts_exclude_matches": [
+            "http://127.0.0.1:13017/*",
+            "http://127.0.0.1:13018/*",
+            "http://127.0.0.1:13019/*",
+            "http://127.0.0.1:13020/*",
+            "http://127.0.0.1:13021/*",
+            "http://127.0.0.1:13022/*",
+            "http://127.0.0.1:13023/*",
+            "http://127.0.0.1:13024/*",
+            "http://127.0.0.1:13025/*",
+            "http://127.0.0.1:13026/*",
+            "http://127.0.0.1:13027/*",
+            "http://localhost:13017/*",
+            "http://localhost:13018/*",
+            "http://localhost:13019/*",
+            "http://localhost:13020/*",
+            "http://localhost:13021/*",
+            "http://localhost:13022/*",
+            "http://localhost:13023/*",
+            "http://localhost:13024/*",
+            "http://localhost:13025/*",
+            "http://localhost:13026/*",
+            "http://localhost:13027/*",
+            "https://127.0.0.1:13017/*",
+            "https://127.0.0.1:13018/*",
+            "https://127.0.0.1:13019/*",
+            "https://127.0.0.1:13020/*",
+            "https://127.0.0.1:13021/*",
+            "https://127.0.0.1:13022/*",
+            "https://127.0.0.1:13023/*",
+            "https://127.0.0.1:13024/*",
+            "https://127.0.0.1:13025/*",
+            "https://127.0.0.1:13026/*",
+            "https://127.0.0.1:13027/*",
+            "https://localhost:13017/*",
+            "https://localhost:13018/*",
+            "https://localhost:13019/*",
+            "https://localhost:13020/*",
+            "https://localhost:13021/*",
+            "https://localhost:13022/*",
+            "https://localhost:13023/*",
+            "https://localhost:13024/*",
+            "https://localhost:13025/*",
+            "https://localhost:13026/*",
+            "https://localhost:13027/*"
+          ],
+          "content_scripts_all_frames": true,
+          "content_scripts_world": [
+            "ISOLATED",
+            "MAIN"
+          ],
+          "externally_connectable": {
+            "matches": [
+              "http://localhost:13018/*",
+              "https://localhost:13018/*",
+              "http://localhost:13019/*",
+              "https://localhost:13019/*",
+              "http://localhost:13020/*",
+              "https://localhost:13020/*",
+              "http://localhost:4173/*",
+              "https://localhost:4173/*",
+              "http://127.0.0.1:4173/*",
+              "https://127.0.0.1:4173/*",
+              "http://127.0.0.1:13018/*",
+              "https://127.0.0.1:13018/*",
+              "http://localhost:13017/*",
+              "https://localhost:13017/*",
+              "http://127.0.0.1:13017/*",
+              "https://127.0.0.1:13017/*",
+              "http://127.0.0.1:13019/*",
+              "https://127.0.0.1:13019/*",
+              "http://127.0.0.1:13020/*",
+              "https://127.0.0.1:13020/*",
+              "http://localhost:13021/*",
+              "https://localhost:13021/*",
+              "http://127.0.0.1:13021/*",
+              "https://127.0.0.1:13021/*",
+              "http://localhost:13022/*",
+              "https://localhost:13022/*",
+              "http://127.0.0.1:13022/*",
+              "https://127.0.0.1:13022/*",
+              "http://localhost:13023/*",
+              "https://localhost:13023/*",
+              "http://127.0.0.1:13023/*",
+              "https://127.0.0.1:13023/*",
+              "http://localhost:13024/*",
+              "https://localhost:13024/*",
+              "http://127.0.0.1:13024/*",
+              "https://127.0.0.1:13024/*",
+              "http://localhost:13025/*",
+              "https://localhost:13025/*",
+              "http://127.0.0.1:13025/*",
+              "https://127.0.0.1:13025/*",
+              "http://localhost:13026/*",
+              "https://localhost:13026/*",
+              "http://127.0.0.1:13026/*",
+              "https://127.0.0.1:13026/*",
+              "http://localhost:13027/*",
+              "https://localhost:13027/*",
+              "http://127.0.0.1:13027/*",
+              "https://127.0.0.1:13027/*"
+            ]
+          },
+          "web_accessible_resources_matches": [],
+          "content_security_policy": {
+            "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'; frame-src http://localhost:* https://localhost:*; img-src 'self' data: https://i.ytimg.com"
+          },
+          "gecko_id": null,
+          "update_url": null
+        },
+        "diff_vs_previous": {},
+        "files": {
+          "count": 79,
+          "added": [],
+          "removed": [],
+          "added_count": 0,
+          "removed_count": 0
+        }
+      },
+      "metrics": {
+        "count": 79
+      },
+      "evidence": [
+        "previous: 1.0.8/bolt-chrome-1.0.89.zip",
+        "read: manifest.json and the zip file listing only"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.extension.permissions.firefox",
+      "title": "firefox extension 1.0.89 -> 1.0.89: permission surface",
+      "status": "pass",
+      "asset": "bolt-firefox-1.0.89.xpi",
+      "expected": "no new permissions, host permissions, content-script matches, CSP or externally_connectable changes",
+      "actual": {
+        "surface": {
+          "manifest_version": 3,
+          "version": "1.0.89",
+          "permissions": [
+            "alarms",
+            "contextMenus",
+            "nativeMessaging",
+            "scripting",
+            "storage",
+            "tabs"
+          ],
+          "host_permissions": [
+            "http://127.0.0.1:13017/*",
+            "http://127.0.0.1:13018/*",
+            "http://127.0.0.1:13019/*",
+            "http://127.0.0.1:13020/*",
+            "http://127.0.0.1:13021/*",
+            "http://127.0.0.1:13022/*",
+            "http://127.0.0.1:13023/*",
+            "http://127.0.0.1:13024/*",
+            "http://127.0.0.1:13025/*",
+            "http://127.0.0.1:13026/*",
+            "http://127.0.0.1:13027/*",
+            "http://localhost:13017/*",
+            "http://localhost:13018/*",
+            "http://localhost:13019/*",
+            "http://localhost:13020/*",
+            "http://localhost:13021/*",
+            "http://localhost:13022/*",
+            "http://localhost:13023/*",
+            "http://localhost:13024/*",
+            "http://localhost:13025/*",
+            "http://localhost:13026/*",
+            "http://localhost:13027/*",
+            "https://127.0.0.1:13017/*",
+            "https://127.0.0.1:13018/*",
+            "https://127.0.0.1:13019/*",
+            "https://127.0.0.1:13020/*",
+            "https://127.0.0.1:13021/*",
+            "https://127.0.0.1:13022/*",
+            "https://127.0.0.1:13023/*",
+            "https://127.0.0.1:13024/*",
+            "https://127.0.0.1:13025/*",
+            "https://127.0.0.1:13026/*",
+            "https://127.0.0.1:13027/*",
+            "https://localhost:13017/*",
+            "https://localhost:13018/*",
+            "https://localhost:13019/*",
+            "https://localhost:13020/*",
+            "https://localhost:13021/*",
+            "https://localhost:13022/*",
+            "https://localhost:13023/*",
+            "https://localhost:13024/*",
+            "https://localhost:13025/*",
+            "https://localhost:13026/*",
+            "https://localhost:13027/*"
+          ],
+          "optional_permissions": [
+            "browsingData"
+          ],
+          "optional_host_permissions": [],
+          "content_scripts_matches": [
+            "http://*/*",
+            "http://localhost:13017/*",
+            "http://localhost:13018/*",
+            "http://localhost:13019/*",
+            "http://localhost:13020/*",
+            "https://*.chat.openai.com/*",
+            "https://*.chatgpt.com/*",
+            "https://*.claude.ai/*",
+            "https://*.copilot.microsoft.com/*",
+            "https://*.gemini.google.com/*",
+            "https://*.perplexity.ai/*",
+            "https://*/*",
+            "https://chat.openai.com/*",
+            "https://chatgpt.com/*",
+            "https://claude.ai/*",
+            "https://copilot.microsoft.com/*",
+            "https://gemini.google.com/*",
+            "https://localhost:13017/*",
+            "https://localhost:13018/*",
+            "https://localhost:13019/*",
+            "https://localhost:13020/*",
+            "https://perplexity.ai/*"
+          ],
+          "content_scripts_exclude_matches": [
+            "http://127.0.0.1:13017/*",
+            "http://127.0.0.1:13018/*",
+            "http://127.0.0.1:13019/*",
+            "http://127.0.0.1:13020/*",
+            "http://127.0.0.1:13021/*",
+            "http://127.0.0.1:13022/*",
+            "http://127.0.0.1:13023/*",
+            "http://127.0.0.1:13024/*",
+            "http://127.0.0.1:13025/*",
+            "http://127.0.0.1:13026/*",
+            "http://127.0.0.1:13027/*",
+            "http://localhost:13017/*",
+            "http://localhost:13018/*",
+            "http://localhost:13019/*",
+            "http://localhost:13020/*",
+            "http://localhost:13021/*",
+            "http://localhost:13022/*",
+            "http://localhost:13023/*",
+            "http://localhost:13024/*",
+            "http://localhost:13025/*",
+            "http://localhost:13026/*",
+            "http://localhost:13027/*",
+            "https://127.0.0.1:13017/*",
+            "https://127.0.0.1:13018/*",
+            "https://127.0.0.1:13019/*",
+            "https://127.0.0.1:13020/*",
+            "https://127.0.0.1:13021/*",
+            "https://127.0.0.1:13022/*",
+            "https://127.0.0.1:13023/*",
+            "https://127.0.0.1:13024/*",
+            "https://127.0.0.1:13025/*",
+            "https://127.0.0.1:13026/*",
+            "https://127.0.0.1:13027/*",
+            "https://localhost:13017/*",
+            "https://localhost:13018/*",
+            "https://localhost:13019/*",
+            "https://localhost:13020/*",
+            "https://localhost:13021/*",
+            "https://localhost:13022/*",
+            "https://localhost:13023/*",
+            "https://localhost:13024/*",
+            "https://localhost:13025/*",
+            "https://localhost:13026/*",
+            "https://localhost:13027/*"
+          ],
+          "content_scripts_all_frames": true,
+          "content_scripts_world": [
+            "ISOLATED",
+            "MAIN"
+          ],
+          "externally_connectable": null,
+          "web_accessible_resources_matches": [],
+          "content_security_policy": {
+            "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'; frame-src http://localhost:* https://localhost:*; img-src 'self' data: https://i.ytimg.com"
+          },
+          "gecko_id": "bolt@sparcle.app",
+          "update_url": "https://sparcle.app/releases/latest/bolt-firefox-updates.json"
+        },
+        "diff_vs_previous": {},
+        "files": {
+          "count": 79,
+          "added": [],
+          "removed": [],
+          "added_count": 0,
+          "removed_count": 0
+        }
+      },
+      "metrics": {
+        "count": 79
+      },
+      "evidence": [
+        "previous: 1.0.8/bolt-firefox-1.0.89.xpi",
+        "read: manifest.json and the zip file listing only"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.extension.compat",
+      "title": "bolt-extension-compat.json matches the shipped extensions and this release",
+      "status": "pass",
+      "asset": "bolt-extension-compat.json",
+      "expected": {
+        "extVersion": {
+          "chrome": "1.0.89",
+          "firefox": "1.0.89"
+        },
+        "desktopVersion": "1.0.9"
+      },
+      "actual": {
+        "extVersion": "1.0.89",
+        "desktopVersion": "1.0.9",
+        "minExtensionVersion": "1.0.18"
+      },
+      "metrics": {},
+      "evidence": [],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.extension.firefox-alias",
+      "title": "bolt-firefox.xpi is byte-identical to the signed bolt-firefox-1.0.89.xpi",
+      "status": "pass",
+      "asset": "bolt-firefox.xpi",
+      "expected": "c16a1ac5d0eafb1a18373a13f68ebae258f667ae015a8da65b7c3fd221c7ef5d",
+      "actual": "c16a1ac5d0eafb1a18373a13f68ebae258f667ae015a8da65b7c3fd221c7ef5d",
+      "metrics": {},
+      "evidence": [
+        "sha256 of the files (shared cache); bolt-firefox-1.0.89.xpi has a .minisig, bolt-firefox.xpi does not",
+        "second check: shasum -a 256 gave the same hashes"
+      ],
+      "notes": null,
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.firefox-updates",
+      "title": "bolt-firefox-updates.json lists the shipped extension and every entry resolves to a matching file",
+      "status": "warn",
+      "asset": "bolt-firefox-updates.json",
+      "expected": {
+        "gecko_id": "bolt@sparcle.app",
+        "shipped": "1.0.89"
+      },
+      "actual": {
+        "listed_versions": [
+          "1.0.12",
+          "1.0.13",
+          "1.0.15",
+          "1.0.16",
+          "1.0.89"
+        ],
+        "entries": [
+          {
+            "version": "1.0.12",
+            "update_link": "https://github.com/SparcleHQ/sparcle.app/releases/download/v0.1.163/bolt-firefox-1.0.12.xpi",
+            "source": "outside recorded releases, HTTP 200",
+            "sha256_ok": true,
+            "manifest_version": "1.0.12"
+          },
+          {
+            "version": "1.0.13",
+            "update_link": "https://github.com/SparcleHQ/sparcle.app/releases/download/v0.1.164/bolt-firefox-1.0.13.xpi",
+            "source": "outside recorded releases, HTTP 200",
+            "sha256_ok": true,
+            "manifest_version": "1.0.13"
+          },
+          {
+            "version": "1.0.15",
+            "update_link": "https://github.com/SparcleHQ/sparcle.app/releases/download/v0.1.168/bolt-firefox-1.0.15.xpi",
+            "source": "outside recorded releases, HTTP 200",
+            "sha256_ok": true,
+            "manifest_version": "1.0.15"
+          },
+          {
+            "version": "1.0.16",
+            "update_link": "https://github.com/SparcleHQ/sparcle.app/releases/download/v0.1.169/bolt-firefox-1.0.16.xpi",
+            "source": "outside recorded releases, HTTP 200",
+            "sha256_ok": true,
+            "manifest_version": "1.0.16"
+          },
+          {
+            "version": "1.0.89",
+            "update_link": "https://github.com/SparcleHQ/sparcle.app/releases/download/v1.0.9/bolt-firefox-1.0.89.xpi",
+            "source": "recorded release 1.0.9",
+            "sha256_ok": true,
+            "manifest_version": "1.0.89"
+          }
+        ]
+      },
+      "metrics": {
+        "count": 5
+      },
+      "evidence": [
+        "each update_link was fetched and its sha256 compared with update_hash; the version inside each xpi was read from manifest.json"
+      ],
+      "notes": "4 older entries (1.0.12, 1.0.13, 1.0.15, 1.0.16) point at pre-1.0 releases (v0.1.x tags). They resolve and their hashes match, so they are harmless history; Firefox picks the highest version.",
+      "sensitive": false,
+      "duration_ms": null
+    },
+    {
+      "id": "integrity.gate.mode",
+      "title": "Metadata-only run",
+      "status": "skip",
+      "asset": null,
+      "expected": null,
+      "actual": null,
+      "metrics": {},
+      "evidence": [],
+      "notes": "Big assets were not downloaded: no sha256 of installers, no Tauri file signatures, no installer tamper test. Full runs cover the newest two releases.",
+      "sensitive": false,
+      "duration_ms": null
+    }
+  ]
+}

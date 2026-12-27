@@ -1,0 +1,553 @@
+{
+  "schema": "boltex-gate/claims-auto@1",
+  "release": "1.0.0",
+  "notes_path": "releases/1.0.0/NOTES.md",
+  "notes_sha256": "8d301c488b25c1a64c91d4c5e36ff5554add634f847f93155eb422e029505b4f",
+  "extractor_version": 1,
+  "summary": "Bolt is now **Boltex by Sparcle**. Version 1.0.0 introduces the Boltex public identity alongside cross-platform User Apps OS sandboxing, our first Apple Developer ID signed and notarized macOS builds, Shadow-IT upload and drop protection in the browser extension (`1.0.62`), zero-touch MDM deployment across macOS, Windows, and Linux, on-demand encrypted cross-device handoff, end-to-end encrypted Google Drive sharing, visual-first local file previews, Zen Mode dock and home widgets, platform-native Windows Fluent and Linux Adwaita styling, and focus-only identity form fill.",
+  "sections": [
+    "New features",
+    "Improvements",
+    "Security and compliance",
+    "Fixes",
+    "Changes you will notice",
+    "Upgrading"
+  ],
+  "claims": [
+    {
+      "slug": "welcome-to-boltex-by-sparcle",
+      "release": "1.0.0",
+      "section": "New features",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Welcome to Boltex by Sparcle",
+      "text": "Public product naming across the workspace, installer pages, admin interface, and browser extension now uses Boltex by Sparcle, while keeping `Bolt.app` and `app.sparcle.bolt` app identifiers stable so existing installs update seamlessly in place.",
+      "quote": "**Welcome to Boltex by Sparcle.** Public product naming across the workspace, installer pages, admin interface, and browser extension now uses Boltex by Sparcle, while keeping `Bolt.app` and `app.sparcle.bolt` app identifiers stable so existing installs update seamlessly in place.",
+      "sentences": [
+        "Public product naming across the workspace, installer pages, admin interface, and browser extension now uses Boltex by Sparcle, while keeping `Bolt.app` and `app.sparcle.bolt` app identifiers stable so existing installs update seamlessly in place."
+      ],
+      "line": 6,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "cross-platform-user-apps-os-sandboxing",
+      "release": "1.0.0",
+      "section": "New features",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Cross-platform User Apps OS sandboxing",
+      "text": "Declared permissions for `runtime: bridge` User Apps are now confined by the OS across macOS (Seatbelt), Linux (Landlock + seccomp BPF + rlimits), and Windows (AppContainer + Job Object UI limits), blocking access to user profile directories and undeclared network hosts by default.",
+      "quote": "**Cross-platform User Apps OS sandboxing.** Declared permissions for `runtime: bridge` User Apps are now confined by the OS across macOS (Seatbelt), Linux (Landlock + seccomp BPF + rlimits), and Windows (AppContainer + Job Object UI limits), blocking access to user profile directories and undeclared network hosts by default.",
+      "sentences": [
+        "Declared permissions for `runtime: bridge` User Apps are now confined by the OS across macOS (Seatbelt), Linux (Landlock + seccomp BPF + rlimits), and Windows (AppContainer + Job Object UI limits), blocking access to user profile directories and undeclared network hosts by default."
+      ],
+      "line": 7,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "shadow-it-upload-and-drop-protection-in-the-browser",
+      "release": "1.0.0",
+      "section": "New features",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Shadow-IT upload and drop protection in the browser extension (`1.0.62`)",
+      "text": "Now published as **Boltex by Sparcle**, the extension intercepts file uploads and drag-and-drop actions on supported online converters and formatters and routes them cleanly into local Boltex tools, with live appearance sync with the desktop app.",
+      "quote": "**Shadow-IT upload and drop protection in the browser extension (`1.0.62`).** Now published as **Boltex by Sparcle**, the extension intercepts file uploads and drag-and-drop actions on supported online converters and formatters and routes them cleanly into local Boltex tools, with live appearance sync with the desktop app.",
+      "sentences": [
+        "Now published as **Boltex by Sparcle**, the extension intercepts file uploads and drag-and-drop actions on supported online converters and formatters and routes them cleanly into local Boltex tools, with live appearance sync with the desktop app."
+      ],
+      "line": 8,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "role-starter-packs-27-standard-role-agents-and-trigger",
+      "release": "1.0.0",
+      "section": "New features",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Role Starter Packs, 27 Standard Role Agents, and Trigger Templates Gallery",
+      "text": "Install curated role starter packs (Universal, Founder & Exec, Software Engineer, Product Manager, Sales & CS, Finance & Ops, Legal & Security, Recruiting & HR, Research & Study) or pick from 27 mention-only standard role agents and safe starter trigger templates in one click, with inline customization and guides.",
+      "quote": "**Role Starter Packs, 27 Standard Role Agents, and Trigger Templates Gallery.** Install curated role starter packs (Universal, Founder & Exec, Software Engineer, Product Manager, Sales & CS, Finance & Ops, Legal & Security, Recruiting & HR, Research & Study) or pick from 27 mention-only standard role agents and safe starter trigger templates in one click, with inline customization and guides.",
+      "sentences": [
+        "Install curated role starter packs (Universal, Founder & Exec, Software Engineer, Product Manager, Sales & CS, Finance & Ops, Legal & Security, Recruiting & HR, Research & Study) or pick from 27 mention-only standard role agents and safe starter trigger templates in one click, with inline customization and guides."
+      ],
+      "line": 9,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "zero-touch-mdm-enrollment-across-macos-windows-and-linux",
+      "release": "1.0.0",
+      "section": "New features",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Zero-touch MDM enrollment across macOS, Windows, and Linux",
+      "text": "Enterprise IT teams can pre-configure Boltex using macOS MDM profiles, Windows Group Policy, or Linux system configuration, with a new Security and Egress Posture view and IT Approval Kit export in Settings.",
+      "quote": "**Zero-touch MDM enrollment across macOS, Windows, and Linux.** Enterprise IT teams can pre-configure Boltex using macOS MDM profiles, Windows Group Policy, or Linux system configuration, with a new Security and Egress Posture view and IT Approval Kit export in Settings.",
+      "sentences": [
+        "Enterprise IT teams can pre-configure Boltex using macOS MDM profiles, Windows Group Policy, or Linux system configuration, with a new Security and Egress Posture view and IT Approval Kit export in Settings."
+      ],
+      "line": 10,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "on-demand-cross-os-device-handoff",
+      "release": "1.0.0",
+      "section": "New features",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "On-demand cross-OS device handoff",
+      "text": "Send clips and active work directly between your macOS, Windows, and Linux Boltex devices using end-to-end encrypted handoff cards.",
+      "quote": "**On-demand cross-OS device handoff.** Send clips and active work directly between your macOS, Windows, and Linux Boltex devices using end-to-end encrypted handoff cards.",
+      "sentences": [
+        "Send clips and active work directly between your macOS, Windows, and Linux Boltex devices using end-to-end encrypted handoff cards."
+      ],
+      "line": 11,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "end-to-end-encrypted-google-drive-sharing",
+      "release": "1.0.0",
+      "section": "New features",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "End-to-end encrypted Google Drive sharing",
+      "text": "Share encrypted bundles through your own Google Drive without middleman storage, with scoped permissions and one-click revocation.",
+      "quote": "**End-to-end encrypted Google Drive sharing.** Share encrypted bundles through your own Google Drive without middleman storage, with scoped permissions and one-click revocation.",
+      "sentences": [
+        "Share encrypted bundles through your own Google Drive without middleman storage, with scoped permissions and one-click revocation."
+      ],
+      "line": 12,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "visual-first-local-file-previews-and-universal-drop",
+      "release": "1.0.0",
+      "section": "New features",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Visual-first local file previews and universal drop-to-import",
+      "text": "Preview local files visually with offline password unlock support, and drag and drop files or snippets anywhere in Boltex to route them to the right local workspace tool.",
+      "quote": "**Visual-first local file previews and universal drop-to-import.** Preview local files visually with offline password unlock support, and drag and drop files or snippets anywhere in Boltex to route them to the right local workspace tool.",
+      "sentences": [
+        "Preview local files visually with offline password unlock support, and drag and drop files or snippets anywhere in Boltex to route them to the right local workspace tool."
+      ],
+      "line": 13,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "zen-mode-bottom-dock-pinned-home-widgets-and-smart-discovery",
+      "release": "1.0.0",
+      "section": "New features",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Zen Mode bottom dock, pinned home widgets, and smart discovery tips",
+      "text": "Adds progressive bottom dock controls, pinned notes and widgets on the Zen Quiet Home screen, and contextual coaching tips for local workflows.",
+      "quote": "**Zen Mode bottom dock, pinned home widgets, and smart discovery tips.** Adds progressive bottom dock controls, pinned notes and widgets on the Zen Quiet Home screen, and contextual coaching tips for local workflows.",
+      "sentences": [
+        "Adds progressive bottom dock controls, pinned notes and widgets on the Zen Quiet Home screen, and contextual coaching tips for local workflows."
+      ],
+      "line": 14,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "platform-native-windows-fluent-and-linux-adwaita-styling",
+      "release": "1.0.0",
+      "section": "New features",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Platform-native Windows Fluent and Linux Adwaita styling",
+      "text": "Applies native visual styling on Windows 11 and Linux desktops, alongside cleaner single-column layouts on narrow and mobile viewports.",
+      "quote": "**Platform-native Windows Fluent and Linux Adwaita styling.** Applies native visual styling on Windows 11 and Linux desktops, alongside cleaner single-column layouts on narrow and mobile viewports.",
+      "sentences": [
+        "Applies native visual styling on Windows 11 and Linux desktops, alongside cleaner single-column layouts on narrow and mobile viewports."
+      ],
+      "line": 15,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "focus-only-identity-form-fill",
+      "release": "1.0.0",
+      "section": "Improvements",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Focus-only identity form fill",
+      "text": "Embedded browser and extension identity form detection now activates only when you focus or click into an empty form field (matching login and card autofill), ignores hidden modals (`display: none`, `opacity: 0`, `aria-hidden`, `inert`, closed `<dialog>`), and retracts stale form banners automatically on navigation or blur.",
+      "quote": "**Focus-only identity form fill.** Embedded browser and extension identity form detection now activates only when you focus or click into an empty form field (matching login and card autofill), ignores hidden modals (`display: none`, `opacity: 0`, `aria-hidden`, `inert`, closed `<dialog>`), and retracts stale form banners automatically on navigation or blur.",
+      "sentences": [
+        "Embedded browser and extension identity form detection now activates only when you focus or click into an empty form field (matching login and card autofill), ignores hidden modals (`display: none`, `opacity: 0`, `aria-hidden`, `inert`, closed `<dialog>`), and retracts stale form banners automatically on navigation or blur."
+      ],
+      "line": 19,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "unified-enterprise-readiness-without-changing-personal-local",
+      "release": "1.0.0",
+      "section": "Improvements",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Unified enterprise readiness without changing Personal Local setups",
+      "text": "Desktop clients support signed enterprise runtime bundles and cross-OS hardware key custody contracts while keeping Personal Local deployments isolated with zero enterprise banners.",
+      "quote": "**Unified enterprise readiness without changing Personal Local setups.** Desktop clients support signed enterprise runtime bundles and cross-OS hardware key custody contracts while keeping Personal Local deployments isolated with zero enterprise banners.",
+      "sentences": [
+        "Desktop clients support signed enterprise runtime bundles and cross-OS hardware key custody contracts while keeping Personal Local deployments isolated with zero enterprise banners."
+      ],
+      "line": 20,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "reliable-theme-persistence-and-appearance-sync",
+      "release": "1.0.0",
+      "section": "Improvements",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Reliable theme persistence and appearance sync",
+      "text": "Appearance settings default cleanly, persist across restarts, and stay synchronized between the desktop app and the browser extension.",
+      "quote": "**Reliable theme persistence and appearance sync.** Appearance settings default cleanly, persist across restarts, and stay synchronized between the desktop app and the browser extension.",
+      "sentences": [
+        "Appearance settings default cleanly, persist across restarts, and stay synchronized between the desktop app and the browser extension."
+      ],
+      "line": 21,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "apple-developer-id-signed-and-notarized-macos-builds",
+      "release": "1.0.0",
+      "section": "Security and compliance",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Apple Developer ID signed and notarized macOS builds",
+      "text": "Version 1.0.0 ships with full Apple Developer ID code signing and notarization on macOS for both Apple Silicon and Intel Macs.",
+      "quote": "**Apple Developer ID signed and notarized macOS builds.** Version 1.0.0 ships with full Apple Developer ID code signing and notarization on macOS for both Apple Silicon and Intel Macs.",
+      "sentences": [
+        "Version 1.0.0 ships with full Apple Developer ID code signing and notarization on macOS for both Apple Silicon and Intel Macs."
+      ],
+      "line": 25,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "os-enforced-user-apps-sandboxing-across-macos-linux",
+      "release": "1.0.0",
+      "section": "Security and compliance",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "OS-enforced User Apps sandboxing across macOS, Linux, and Windows",
+      "text": "User Apps run with OS-level filesystem and socket restrictions matching their declared manifest permissions.",
+      "quote": "**OS-enforced User Apps sandboxing across macOS, Linux, and Windows.** User Apps run with OS-level filesystem and socket restrictions matching their declared manifest permissions.",
+      "sentences": [
+        "User Apps run with OS-level filesystem and socket restrictions matching their declared manifest permissions."
+      ],
+      "line": 26,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "cleaner-desktop-session-teardown-on-logout",
+      "release": "1.0.0",
+      "section": "Security and compliance",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Cleaner desktop session teardown on logout",
+      "text": "Signing out clears stale desktop owner claims and browser-only sessions cleanly to prevent leftover session state.",
+      "quote": "**Cleaner desktop session teardown on logout.** Signing out clears stale desktop owner claims and browser-only sessions cleanly to prevent leftover session state.",
+      "sentences": [
+        "Signing out clears stale desktop owner claims and browser-only sessions cleanly to prevent leftover session state."
+      ],
+      "line": 27,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "hardened-local-file-preview-fallbacks-and-egress-visibility",
+      "release": "1.0.0",
+      "section": "Security and compliance",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Hardened local file preview fallbacks and egress visibility",
+      "text": "Strengthened local preview refusal safeguards and surfaced clear security and egress posture details in Settings.",
+      "quote": "**Hardened local file preview fallbacks and egress visibility.** Strengthened local preview refusal safeguards and surfaced clear security and egress posture details in Settings.",
+      "sentences": [
+        "Strengthened local preview refusal safeguards and surfaced clear security and egress posture details in Settings."
+      ],
+      "line": 28,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "updated-cryptography-dependencies",
+      "release": "1.0.0",
+      "section": "Security and compliance",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": "Updated cryptography dependencies",
+      "text": "Replaced deprecated transitive cryptography packages with maintained releases.",
+      "quote": "**Updated cryptography dependencies.** Replaced deprecated transitive cryptography packages with maintained releases.",
+      "sentences": [
+        "Replaced deprecated transitive cryptography packages with maintained releases."
+      ],
+      "line": 29,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "fixed-false-positive-fill-this-form-banners",
+      "release": "1.0.0",
+      "section": "Fixes",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": null,
+      "text": "Fixed false-positive \"Fill this form\" banners on unfocused pages with hidden contact modals, and cleared stale banners on document/SPA navigation and field blur.",
+      "quote": "Fixed false-positive \"Fill this form\" banners on unfocused pages with hidden contact modals, and cleared stale banners on document/SPA navigation and field blur.",
+      "sentences": [
+        "Fixed false-positive \"Fill this form\" banners on unfocused pages with hidden contact modals, and cleared stale banners on document/SPA navigation and field blur."
+      ],
+      "line": 33,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "fixed-a-windows-startup-issue-where-inherited",
+      "release": "1.0.0",
+      "section": "Fixes",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": null,
+      "text": "Fixed a Windows startup issue where inherited directory permissions could prevent clean local database initialization, and hid internal system files from user-facing Windows directory listings.",
+      "quote": "Fixed a Windows startup issue where inherited directory permissions could prevent clean local database initialization, and hid internal system files from user-facing Windows directory listings.",
+      "sentences": [
+        "Fixed a Windows startup issue where inherited directory permissions could prevent clean local database initialization, and hid internal system files from user-facing Windows directory listings."
+      ],
+      "line": 34,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "fixed-zen-mode-launch-triggers-and-exit",
+      "release": "1.0.0",
+      "section": "Fixes",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": null,
+      "text": "Fixed Zen Mode launch triggers and exit behavior, restored the Zen notch indicator, and removed duplicate tooltips on note dock chips.",
+      "quote": "Fixed Zen Mode launch triggers and exit behavior, restored the Zen notch indicator, and removed duplicate tooltips on note dock chips.",
+      "sentences": [
+        "Fixed Zen Mode launch triggers and exit behavior, restored the Zen notch indicator, and removed duplicate tooltips on note dock chips."
+      ],
+      "line": 35,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "fixed-embedded-text-input-focus-handling",
+      "release": "1.0.0",
+      "section": "Fixes",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": null,
+      "text": "Fixed embedded text input focus handling on Windows and Linux desktops.",
+      "quote": "Fixed embedded text input focus handling on Windows and Linux desktops.",
+      "sentences": [
+        "Fixed embedded text input focus handling on Windows and Linux desktops."
+      ],
+      "line": 36,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "fixed-vault-button-layout-and-math-preview",
+      "release": "1.0.0",
+      "section": "Fixes",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": null,
+      "text": "Fixed Vault button layout and math preview rendering, right-pane empty preview edge cases, toolbar button heights, and device handoff dialog sizing.",
+      "quote": "Fixed Vault button layout and math preview rendering, right-pane empty preview edge cases, toolbar button heights, and device handoff dialog sizing.",
+      "sentences": [
+        "Fixed Vault button layout and math preview rendering, right-pane empty preview edge cases, toolbar button heights, and device handoff dialog sizing."
+      ],
+      "line": 37,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "fixed-share-flow-icon-scaling-google-drive",
+      "release": "1.0.0",
+      "section": "Fixes",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": null,
+      "text": "Fixed share flow icon scaling, Google Drive reconnection prompts, encrypted Google Drive envelope fetching, and shared note preview and save handling.",
+      "quote": "Fixed share flow icon scaling, Google Drive reconnection prompts, encrypted Google Drive envelope fetching, and shared note preview and save handling.",
+      "sentences": [
+        "Fixed share flow icon scaling, Google Drive reconnection prompts, encrypted Google Drive envelope fetching, and shared note preview and save handling."
+      ],
+      "line": 38,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "public-product-branding-is-now-boltex",
+      "release": "1.0.0",
+      "section": "Changes you will notice",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": null,
+      "text": "Public product branding is now **Boltex by Sparcle** across the workspace, web pages, and browser extension (`1.0.62`).",
+      "quote": "Public product branding is now **Boltex by Sparcle** across the workspace, web pages, and browser extension (`1.0.62`).",
+      "sentences": [
+        "Public product branding is now **Boltex by Sparcle** across the workspace, web pages, and browser extension (`1.0.62`)."
+      ],
+      "line": 42,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "existing-macos-users-upgrading-from-earlier-self",
+      "release": "1.0.0",
+      "section": "Changes you will notice",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": null,
+      "text": "Existing macOS users upgrading from earlier self-signed builds to this Apple Developer ID signed and notarized 1.0.0 release will see a one-time macOS privacy permission prompt.",
+      "quote": "Existing macOS users upgrading from earlier self-signed builds to this Apple Developer ID signed and notarized 1.0.0 release will see a one-time macOS privacy permission prompt.",
+      "sentences": [
+        "Existing macOS users upgrading from earlier self-signed builds to this Apple Developer ID signed and notarized 1.0.0 release will see a one-time macOS privacy permission prompt."
+      ],
+      "line": 43,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "windows-and-linux-desktops-automatically-use",
+      "release": "1.0.0",
+      "section": "Changes you will notice",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": null,
+      "text": "Windows and Linux desktops automatically use native Fluent and Adwaita styling.",
+      "quote": "Windows and Linux desktops automatically use native Fluent and Adwaita styling.",
+      "sentences": [
+        "Windows and Linux desktops automatically use native Fluent and Adwaita styling."
+      ],
+      "line": 44,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "personal-local-installations-continue-running",
+      "release": "1.0.0",
+      "section": "Changes you will notice",
+      "subsection": null,
+      "kind": "bullet",
+      "parent": null,
+      "lead_in": null,
+      "text": "Personal Local installations continue running locally with no enterprise banners or setup changes; managed enterprise devices pick up MDM configuration automatically on launch.",
+      "quote": "Personal Local installations continue running locally with no enterprise banners or setup changes; managed enterprise devices pick up MDM configuration automatically on launch.",
+      "sentences": [
+        "Personal Local installations continue running locally with no enterprise banners or setup changes; managed enterprise devices pick up MDM configuration automatically on launch."
+      ],
+      "line": 45,
+      "is_claim": true,
+      "children": []
+    },
+    {
+      "slug": "upgrade-in-place",
+      "release": "1.0.0",
+      "section": "Upgrading",
+      "subsection": null,
+      "kind": "paragraph",
+      "parent": null,
+      "lead_in": null,
+      "text": "Update in place; existing sync, vault items, settings, and Keychain entries carry over unchanged. On macOS, approve the one-time system privacy prompt after upgrading to the Apple-notarized build.",
+      "quote": "Update in place; existing sync, vault items, settings, and Keychain entries carry over unchanged. On macOS, approve the one-time system privacy prompt after upgrading to the Apple-notarized build.",
+      "sentences": [
+        "Update in place; existing sync, vault items, settings, and Keychain entries carry over unchanged.",
+        "On macOS, approve the one-time system privacy prompt after upgrading to the Apple-notarized build."
+      ],
+      "line": 49,
+      "is_claim": true,
+      "children": []
+    }
+  ],
+  "curated": false,
+  "needs_curation": true,
+  "uncurated_slugs": [
+    "welcome-to-boltex-by-sparcle",
+    "cross-platform-user-apps-os-sandboxing",
+    "shadow-it-upload-and-drop-protection-in-the-browser",
+    "role-starter-packs-27-standard-role-agents-and-trigger",
+    "zero-touch-mdm-enrollment-across-macos-windows-and-linux",
+    "on-demand-cross-os-device-handoff",
+    "end-to-end-encrypted-google-drive-sharing",
+    "visual-first-local-file-previews-and-universal-drop",
+    "zen-mode-bottom-dock-pinned-home-widgets-and-smart-discovery",
+    "platform-native-windows-fluent-and-linux-adwaita-styling",
+    "focus-only-identity-form-fill",
+    "unified-enterprise-readiness-without-changing-personal-local",
+    "reliable-theme-persistence-and-appearance-sync",
+    "apple-developer-id-signed-and-notarized-macos-builds",
+    "os-enforced-user-apps-sandboxing-across-macos-linux",
+    "cleaner-desktop-session-teardown-on-logout",
+    "hardened-local-file-preview-fallbacks-and-egress-visibility",
+    "updated-cryptography-dependencies",
+    "fixed-false-positive-fill-this-form-banners",
+    "fixed-a-windows-startup-issue-where-inherited",
+    "fixed-zen-mode-launch-triggers-and-exit",
+    "fixed-embedded-text-input-focus-handling",
+    "fixed-vault-button-layout-and-math-preview",
+    "fixed-share-flow-icon-scaling-google-drive",
+    "public-product-branding-is-now-boltex",
+    "existing-macos-users-upgrading-from-earlier-self",
+    "windows-and-linux-desktops-automatically-use",
+    "personal-local-installations-continue-running",
+    "upgrade-in-place"
+  ],
+  "registry_slugs_not_in_notes": [],
+  "counts": {
+    "claims": 29,
+    "top_level": 29,
+    "sub_bullets": 0,
+    "not_claims": 0,
+    "curated": 0
+  }
+}
